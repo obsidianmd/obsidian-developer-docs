@@ -43,7 +43,7 @@ Obsidian uses both relative and fixed font sizes depending on the context.
 
 ## Text formatting
 
-As of Obsidian 1.6 `--bold-modifier` is the recommended way to change the weight of bolded text. The bold modifier value stacks on top of other font weights. This allows text which may already be bolded to have an even heavier weight, e.g. `## Bold **bolder**`. Recommended values for `--bold-modifier` are between 100 and 300.
+As of Obsidian 1.6 `--bold-modifier` is the recommended way to change the weight of bolded text. The bold modifier value stacks on top of other font weights. This allows text which may already be bolded to have an even heavier weight, for example `## Bold **bolder**`. Recommended values for `--bold-modifier` are between 100 and 300.
 
 | Variable          | Description                  |
 | ----------------- | ---------------------------- |
