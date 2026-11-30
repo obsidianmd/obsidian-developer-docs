@@ -1,5 +1,6 @@
 ---
 cssclasses: hide-title
+description: "The official Obsidian developer documentation: build and submit plugins and themes, list them in the Community directory, and join the developer community."
 ---
 
 # Obsidian Developer Docs

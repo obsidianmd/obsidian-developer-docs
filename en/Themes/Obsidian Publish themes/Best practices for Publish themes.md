@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: How Obsidian Publish differs from the app as a context for themes, and how to handle app-specific CSS, file size, browser support, and small screens.
 ---
 
 ### Obsidian App and Obsidian Publish are different contexts
