@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style ordered and unordered lists, such as their indentation, spacing, and markers.
 permalink: css/list
 ---
 This page lists CSS variables for ordered and unordered lists.

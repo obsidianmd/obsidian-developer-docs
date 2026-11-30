@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style prompts, such as the Quick switcher and the Command palette, including their width and input height.
 permalink: css/prompt
 ---
 

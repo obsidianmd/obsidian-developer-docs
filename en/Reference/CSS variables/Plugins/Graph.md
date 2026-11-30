@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style the Graph view core plugin, such as the colors of its nodes, lines, and text.
 permalink: css/graph
 ---
 

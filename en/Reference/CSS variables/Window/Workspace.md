@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style the workspace, such as its translucent background.
 permalink: css/workspace
 ---
 

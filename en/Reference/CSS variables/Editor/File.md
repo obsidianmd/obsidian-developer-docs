@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style open files in the editor, such as the readable line width, the margins, and the header font size.
 permalink: css/file
 ---
 

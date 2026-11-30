@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: The Obsidian color palette as CSS variables, from the base and accent colors to the extended, semantic, and text colors.
 permalink: css/colors
 ---
 
