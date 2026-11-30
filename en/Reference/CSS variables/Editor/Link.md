@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style resolved internal links, unresolved internal links, and external links, such as their color and decoration.
 ---
 This page lists CSS variables for links.
 

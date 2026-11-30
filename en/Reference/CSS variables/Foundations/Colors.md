@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: The Obsidian color palette as CSS variables, from the base and accent colors to the extended, semantic, and text colors.
 ---
 
 The Obsidian color palette defines a range of colors used in the app.

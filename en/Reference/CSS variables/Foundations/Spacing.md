@@ -5,6 +5,7 @@ aliases:
   - Padding
   - Margins
   - Size
+description: CSS variables for the 4-pixel grid that Obsidian uses for padding and margins, so layouts scale across screen densities.
 ---
 
 Obsidian uses a 4-pixel grid to structure UI elements. By using multiples of 4 for padding and margin, the grid provides convenient ratios for layouts and allows the interface to scale up and down across high and low DPI screens.

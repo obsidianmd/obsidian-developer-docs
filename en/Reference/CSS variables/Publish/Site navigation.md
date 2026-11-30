@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style the navigation in the left sidebar of an Obsidian Publish site, for top-level and nested items.
 ---
 When activated in Publish settings, navigation is placed in the left sidebar and can be styled with the following variables. Top-level items and folders can be treated differently than nested items.
 

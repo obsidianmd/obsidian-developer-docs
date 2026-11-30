@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style the drag ghost Obsidian shows while the user drags files or tabs.
 ---
 Obsidian displays dragging affordances while the user drag files or tabs.
 

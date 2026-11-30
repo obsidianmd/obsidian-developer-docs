@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style rendered blocks in Live Preview, such as the shadow of an embedded block on hover.
 ---
 
 This page lists CSS variables for rendered blocks in Live Preview.

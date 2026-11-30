@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables for fonts, font sizes, font weights, bold text, line heights, and paragraph spacing in the editor and the interface.
 ---
 ## Fonts
 

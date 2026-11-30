@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style toggles, such as their width, radius, border, and thumb color.
 ---
 
 This page lists CSS variables toggles.

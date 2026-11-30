@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style blockquotes, such as their background, left border, font style, and text color.
 ---
 
 This page lists CSS variables for blockquotes.

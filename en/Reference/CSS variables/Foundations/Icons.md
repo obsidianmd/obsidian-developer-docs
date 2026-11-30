@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style the Lucide icons Obsidian uses, such as their size, stroke width, and color.
 ---
 
 Icons communicate messages at a glance, and draw attention to important information.

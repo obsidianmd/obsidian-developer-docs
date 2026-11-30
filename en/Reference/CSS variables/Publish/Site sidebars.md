@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style the left and right sidebars of an Obsidian Publish site, such as their width, background, and border.
 ---
 The left sidebar is present when [[Site navigation]] is turned on. The right sidebar is present when the **Graph** and/or **Table of Contents** [[Site components]] are turned on. When these components are turned off, the following variables have no effect.
 

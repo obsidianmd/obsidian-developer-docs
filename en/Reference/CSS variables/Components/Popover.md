@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style popovers and file previews, such as their width, height, and font size.
 ---
 
 This page lists CSS variables for popovers and file previews.

@@ -1,6 +1,7 @@
 ---
 cssclasses:
   - reference
+description: CSS variables that style dropdowns and select elements, such as their background, hover state, and arrow position.
 ---
 This page lists CSS variables for dropdowns and `select` elements.
 

@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables for the z-index layers that set the depth of elements, such as popovers, sidebars, and the status bar.
 ---
 
 Layers define the depth, or z-index, of an element.

@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style navigation items, such as files and folders in the file explorer, and collapsible navigation headings.
 ---
 
 This page lists CSS variables for navigational items, such as files and folders in [[File explorer]].

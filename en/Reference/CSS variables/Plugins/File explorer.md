@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style the File explorer core plugin, which shares its variables with the vault profile.
 ---
 
 This page lists CSS variables used by the [File explorer](https://help.obsidian.md/Plugins/File+explorer) plugin. It currently shares the same variables as [[Vault profile]].

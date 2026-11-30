@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style Bases, including the base container, the table view, and the cards view.
 ---
 This page lists CSS variables for [Bases](https://help.obsidian.md/bases). See also [[Properties]], [[Checkbox]], [[Text input]] and [[Multi-select]] for variables related to properties and input types.
 

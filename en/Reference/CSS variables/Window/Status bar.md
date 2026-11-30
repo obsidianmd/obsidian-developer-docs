@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style the status bar, such as its background, border, and font size.
 ---
 
 This page lists CSS variables for the [Status bar](https://help.obsidian.md/User+interface/Workspace/Status+bar).

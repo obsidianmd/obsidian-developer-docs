@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style text inputs, such as their height, radius, border width, and font weight.
 ---
 
 This page lists CSS variables for text inputs.

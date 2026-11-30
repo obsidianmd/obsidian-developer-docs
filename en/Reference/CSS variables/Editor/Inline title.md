@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style the inline title at the top of a note, such as its color, font, and size.
 ---
 
 This page lists CSS variables for inline titles.
