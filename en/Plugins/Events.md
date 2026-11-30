@@ -1,3 +1,6 @@
+---
+description: Subscribe to events across Obsidian, such as file changes, with registerEvent() so the handlers detach on unload, and run code at regular intervals.
+---
 Many of the interfaces in the Obsidian lets you subscribe to events throughout the application, for example when the user makes changes to a file.
 
 Any registered event handlers need to be detached whenever the plugin unloads. The safest way to make sure this happens is to use the [[registerEvent|registerEvent()]] method.

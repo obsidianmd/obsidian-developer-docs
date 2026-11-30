@@ -1,5 +1,6 @@
 ---
 permalink: plugins/guides/lifecycle-management
+description: Clean up event listeners, DOM elements, intervals, and other resources when your plugin unloads, and use Component and its hierarchy to avoid leaks.
 ---
 
 When developing a plugin, you will often create resources such as event listeners, DOM elements, intervals, and workers. While setting these up is straightforward, it is equally important to properly clean them up when your plugin is unloaded. Without proper cleanup, you'll create memory leaks, orphaned event handlers, and bugs that persists even after your plugin is unloaded.

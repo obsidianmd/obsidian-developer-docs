@@ -1,3 +1,6 @@
+---
+description: Add an action to the ribbon, the sidebar on the left of the Obsidian window, with addRibbonIcon().
+---
 The sidebar on the left side of the Obsidian interface is mainly known as the _ribbon_. The purpose of the ribbon is to host actions defined by plugins.
 
 To add an action to the ribbon, use the [[addRibbonIcon|addRibbonIcon()]] method:

@@ -1,3 +1,6 @@
+---
+description: Read and change the active Markdown document in edit mode with the Editor class, for example to insert text at the cursor or replace the selection.
+---
 The [[Reference/TypeScript API/Editor|Editor]] class exposes operations for reading and manipulating an active Markdown document in edit mode.
 
 If you want to access the editor in a command, use the [[Commands#Editor commands|editorCallback]].

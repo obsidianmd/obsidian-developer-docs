@@ -1,3 +1,6 @@
+---
+description: Common review comments on submitted plugins, covering mobile, UI text, security, resource management, commands, the workspace, the vault, and styling.
+---
 This page lists common review comments plugin authors get when submitting their plugin.
 
 While the guidelines on this page are recommendations, depending on their severity, we may still require you to address any violations.

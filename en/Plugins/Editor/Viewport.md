@@ -1,3 +1,6 @@
+---
+description: Why the Obsidian editor renders only the visible part of a document, the viewport, and what that means for your editor extensions.
+---
 The Obsidian editor supports [huge documents](https://codemirror.net/examples/million/) with millions of lines. One of the reasons why this is possible, is because the editor only renders what's visible (and a little bit more).
 
 Imagine that you want to edit a document that is too big to fit on your monitor. The Obsidian editor creates a "window" that moves across the document, only rendering the content within the window (and ignoring what's outside). This window is known as the editor's _viewport_.

@@ -1,5 +1,6 @@
 ---
 aliases: editor extension
+description: What editor extensions are, how they relate to CodeMirror 6 extensions, when your plugin needs one, and how to register it.
 ---
 
 Editor extensions let you customize the experience of editing notes in Obsidian. This page explains what editor extensions are, and when to use them.

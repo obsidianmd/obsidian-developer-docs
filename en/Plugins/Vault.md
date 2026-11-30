@@ -1,3 +1,6 @@
+---
+description: Read, modify, and delete files in the vault with the Vault API, and tell whether a path points to a file or a folder.
+---
 Each collection of notes in Obsidian is known as a Vault. A Vault consists of a folder, and any sub-folders within it.
 
 While your plugin can access the file system like any other Node.js application, the [[Reference/TypeScript API/Vault|Vault]] module aims to make it easier to work with files and folders within a Vault.

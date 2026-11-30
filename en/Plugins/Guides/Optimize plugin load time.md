@@ -2,6 +2,7 @@
 aliases:
   - Plugins/Guides/Optimizing+plugin+load+time
 permalink: plugins/guides/load-time
+description: Measure how long your plugin takes to load at startup, and keep onload() fast by deferring work until the workspace layout is ready.
 ---
 Plugins play an important role in app load time. To ensure that Obsidian behaves correctly, Obsidian loads all plugins before the user can interact with the app.
 

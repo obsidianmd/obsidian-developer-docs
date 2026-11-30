@@ -2,6 +2,7 @@
 aliases:
   - Plugins/Guides/Supporting Pop-Out Windows
 permalink: /plugins/guides/pop-out-windows
+description: Make your plugin work in pop-out windows, which each have their own document and window, by using activeDocument and each element's doc and win.
 ---
 With the release of [Obsidian v0.15.0](https://obsidian.md/changelog/2022-06-14-desktop-v0.15.0/), the pop-out windows feature was added to the desktop version of Obsidian. 
 

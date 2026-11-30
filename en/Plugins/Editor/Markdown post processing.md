@@ -1,3 +1,6 @@
+---
+description: Change how notes render in Reading view with a Markdown post processor that adds, removes, or replaces HTML elements, including in code blocks.
+---
 If you want to change how a Markdown document is rendered in Reading view, you can add your own _Markdown post processor_. As indicated by the name, the post processor runs _after_ the Markdown has been processed into HTML. It lets you add, remove, or replace [[HTML elements]] to the rendered document.
 
 The following example looks for any code block that contains a text between two colons, `:`, and replaces it with an appropriate emoji:
