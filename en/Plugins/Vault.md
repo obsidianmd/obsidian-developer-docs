@@ -148,8 +148,11 @@ Always check the result for `null`. If you need the metadata of a file right aft
 ```ts
 this.registerEvent(
   this.app.metadataCache.on('changed', (file, data, cache) => {
-    // `cache` holds the metadata parsed from the new content of `file`.
-    console.log(file.path, cache.headings?.length ?? 0);
+    // `cache` holds the metadata parsed from `data`, the new content of `file`.
+    // Its positions are offsets into `data`, so you can read each heading's source.
+    const headings = (cache.headings ?? []).map((heading) =>
+      data.slice(heading.position.start.offset, heading.position.end.offset));
+    console.log(file.path, headings);
   })
 );
 ```
