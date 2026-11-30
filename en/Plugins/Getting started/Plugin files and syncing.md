@@ -9,12 +9,14 @@ When a user installs or updates your plugin, Obsidian copies a fixed set of file
 
 Each plugin lives in its own folder, `<vault>/<config folder>/plugins/<plugin id>/`, where the config folder is `.obsidian` by default. Obsidian uses four files in that folder:
 
-| File            | Written by                                    | Contents                                                            |
-| --------------- | --------------------------------------------- | ------------------------------------------------------------------- |
-| `manifest.json` | Obsidian, on install and update               | The plugin's [[Manifest\|manifest]].                                |
-| `main.js`       | Obsidian, on install and update               | All of the plugin's code, bundled into a single file.               |
-| `styles.css`    | Obsidian, on install and update (optional)    | The plugin's styles.                                                |
-| `data.json`     | Your plugin, through [[saveData\|saveData()]] | The plugin's settings and data, read with [[loadData\|loadData()]]. |
+| File            | Written by                                               | Contents                                                            |
+| --------------- | -------------------------------------------------------- | ------------------------------------------------------------------- |
+| `manifest.json` | Obsidian, on install and update                          | The plugin's [[Manifest\|manifest]].                                |
+| `main.js`       | Obsidian, on install and update                          | All of the plugin's code, bundled into a single file.               |
+| `styles.css`    | Obsidian, on install and update (optional)               | The plugin's styles.                                                |
+| `data.json`     | Your plugin, through [[saveData\|saveData()]] (optional) | The plugin's settings and data, read with [[loadData\|loadData()]]. |
+
+`manifest.json` and `main.js` are always there. `styles.css` is there only if your release includes one, and `data.json` only after your plugin first calls `saveData()`. Until then, `loadData()` returns `null`, so fall back to your default settings when it does.
 
 ## Install and update
 
