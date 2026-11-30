@@ -1,21 +1,18 @@
-Several components in the Obsidian API, such as the [[Settings]], expose _container elements_:
+Several components in the Obsidian API, such as [[Modals]] and [[Views]], expose _container elements_:
 
 ```ts
-import { App, PluginSettingTab } from 'obsidian';
+import { Modal } from 'obsidian';
 
-class ExampleSettingTab extends PluginSettingTab {
-  plugin: ExamplePlugin;
-
-  constructor(app: App, plugin: ExamplePlugin) {
-    super(app, plugin);
-    this.plugin = plugin;
-  }
-
-  display(): void {
+class ExampleModal extends Modal {
+  onOpen(): void {
     // highlight-next-line
-    let { containerEl } = this;
+    const { contentEl } = this;
 
     // ...
+  }
+
+  onClose(): void {
+    this.contentEl.empty();
   }
 }
 ```
@@ -29,13 +26,13 @@ Every `HTMLElement`, including the container element, exposes a `createEl()` met
 For example, here's how you can add an `<h1>` heading element inside the container element:
 
 ```ts
-containerEl.createEl('h1', { text: 'Heading 1' });
+contentEl.createEl('h1', { text: 'Heading 1' });
 ```
 
 `createEl()` returns a reference to the new element:
 
 ```ts
-const book = containerEl.createEl('div');
+const book = contentEl.createEl('div');
 book.createEl('div', { text: 'How to Take Smart Notes' });
 book.createEl('small', { text: 'Sönke Ahrens' });
 ```
@@ -65,7 +62,7 @@ You can add custom CSS styles to your plugin by adding a `styles.css` file in th
 To make the HTML elements use the styles, set the `cls` property for the HTML element:
 
 ```ts
-const book = containerEl.createEl('div', { cls: 'book' });
+const book = contentEl.createEl('div', { cls: 'book' });
 book.createEl('div', { text: 'How to Take Smart Notes', cls: 'book__title' });
 book.createEl('small', { text: 'Sönke Ahrens', cls: 'book__author' });
 ```
