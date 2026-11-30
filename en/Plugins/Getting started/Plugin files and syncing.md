@@ -1,6 +1,7 @@
 ---
 aliases:
   - Plugin files
+description: Which files Obsidian installs for a plugin, which files Obsidian Sync carries between devices, and where a plugin should store its data.
 ---
 When a user installs or updates your plugin, Obsidian copies a fixed set of files into the plugin folder. Obsidian Sync carries a similar fixed set of files between devices. Knowing both lists helps you decide how to package your code, your styles, and your data.
 
