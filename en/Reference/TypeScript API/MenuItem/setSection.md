@@ -1,5 +1,6 @@
 ---
 aliases: "MenuItem.setSection"
+description: "Sets the section this menu item should belong in."
 cssclasses: hide-title
 ---
 

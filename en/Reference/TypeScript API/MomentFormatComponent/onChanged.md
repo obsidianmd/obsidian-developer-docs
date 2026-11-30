@@ -1,5 +1,6 @@
 ---
 aliases: "MomentFormatComponent.onChanged"
+description: "The onChanged() method of the MomentFormatComponent class."
 cssclasses: hide-title
 ---
 

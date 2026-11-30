@@ -1,5 +1,6 @@
 ---
 aliases: "Editor.lastLine"
+description: "The lastLine() method of the Editor class."
 cssclasses: hide-title
 ---
 

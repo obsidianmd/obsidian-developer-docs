@@ -1,5 +1,6 @@
 ---
 aliases: "RGB.b"
+description: "Blue integer value between 0 and 255."
 cssclasses: hide-title
 ---
 

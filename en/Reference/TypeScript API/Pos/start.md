@@ -1,5 +1,6 @@
 ---
 aliases: "Pos.start"
+description: "Starting location."
 cssclasses: hide-title
 ---
 

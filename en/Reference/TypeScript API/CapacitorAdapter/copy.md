@@ -1,5 +1,6 @@
 ---
 aliases: "CapacitorAdapter.copy"
+description: "The copy() method of the CapacitorAdapter class."
 cssclasses: hide-title
 ---
 

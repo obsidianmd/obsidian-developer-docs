@@ -1,5 +1,6 @@
 ---
 aliases: "Keymap.popScope"
+description: "Remove a scope from the scope stack."
 cssclasses: hide-title
 ---
 

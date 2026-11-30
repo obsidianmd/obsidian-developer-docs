@@ -1,5 +1,6 @@
 ---
 aliases: "AbstractInputSuggest.setValue"
+description: "Sets the value into the input element."
 cssclasses: hide-title
 ---
 

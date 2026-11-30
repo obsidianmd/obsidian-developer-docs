@@ -1,5 +1,6 @@
 ---
 aliases: "BasesViewRegistration"
+description: "Container for options when registering a new Bases view type."
 cssclasses: hide-title
 ---
 

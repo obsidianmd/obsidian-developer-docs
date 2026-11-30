@@ -1,5 +1,6 @@
 ---
 aliases: "Editor.setValue"
+description: "The setValue() method of the Editor class."
 cssclasses: hide-title
 ---
 

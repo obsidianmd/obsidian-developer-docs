@@ -1,5 +1,6 @@
 ---
 aliases: "TooltipOptions.delay"
+description: "The delay property of the TooltipOptions interface."
 cssclasses: hide-title
 ---
 

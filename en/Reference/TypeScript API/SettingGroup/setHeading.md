@@ -1,5 +1,6 @@
 ---
 aliases: "SettingGroup.setHeading"
+description: "The setHeading() method of the SettingGroup class."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "Setting.components"
+description: "The components property of the Setting class."
 cssclasses: hide-title
 ---
 

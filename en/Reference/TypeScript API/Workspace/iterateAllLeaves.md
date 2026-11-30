@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.iterateAllLeaves"
+description: "Iterate through all leaves, including main area leaves, floating leaves, and sidebar leaves."
 cssclasses: hide-title
 ---
 

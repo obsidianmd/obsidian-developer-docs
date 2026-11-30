@@ -1,5 +1,6 @@
 ---
 aliases: "View.containerEl"
+description: "The containerEl property of the View class."
 cssclasses: hide-title
 ---
 

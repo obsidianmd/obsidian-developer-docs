@@ -1,5 +1,6 @@
 ---
 aliases: "SettingGroup.(constructor)"
+description: "The constructor of the SettingGroup class."
 cssclasses: hide-title
 ---
 

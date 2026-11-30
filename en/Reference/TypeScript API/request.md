@@ -1,5 +1,6 @@
 ---
 aliases: "request"
+description: "Similar to fetch(), request a URL using HTTP/HTTPS, without any CORS restrictions."
 cssclasses: hide-title
 ---
 

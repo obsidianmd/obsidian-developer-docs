@@ -1,5 +1,6 @@
 ---
 aliases: "BasesMultitextOption"
+description: "The BasesMultitextOption interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

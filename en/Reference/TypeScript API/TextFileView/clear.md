@@ -1,5 +1,6 @@
 ---
 aliases: "TextFileView.clear"
+description: "Clear the editor."
 cssclasses: hide-title
 ---
 

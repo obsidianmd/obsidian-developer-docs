@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceWindow"
+description: "The WorkspaceWindow class in the Obsidian API."
 cssclasses: hide-title
 ---
 

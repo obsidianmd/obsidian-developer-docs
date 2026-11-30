@@ -1,5 +1,6 @@
 ---
 aliases: "PopoverSuggest.scope"
+description: "The scope property of the PopoverSuggest class."
 cssclasses: hide-title
 ---
 

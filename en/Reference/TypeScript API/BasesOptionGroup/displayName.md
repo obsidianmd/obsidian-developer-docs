@@ -1,5 +1,6 @@
 ---
 aliases: "BasesOptionGroup.displayName"
+description: "The displayName property of the BasesOptionGroup interface."
 cssclasses: hide-title
 ---
 

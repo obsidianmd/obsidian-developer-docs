@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownRenderer.render"
+description: "Renders Markdown string to an HTML element."
 cssclasses: hide-title
 ---
 

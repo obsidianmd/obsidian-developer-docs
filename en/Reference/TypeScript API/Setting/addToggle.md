@@ -1,5 +1,6 @@
 ---
 aliases: "Setting.addToggle"
+description: "The addToggle() method of the Setting class."
 cssclasses: hide-title
 ---
 

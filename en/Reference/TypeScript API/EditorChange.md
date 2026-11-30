@@ -1,5 +1,6 @@
 ---
 aliases: "EditorChange"
+description: "The EditorChange interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

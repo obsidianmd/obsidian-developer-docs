@@ -1,5 +1,6 @@
 ---
 aliases: "Scope"
+description: "A scope receives keyboard events and binds callbacks to given hotkeys."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "Loc"
+description: "Location within a Markdown document."
 cssclasses: hide-title
 ---
 

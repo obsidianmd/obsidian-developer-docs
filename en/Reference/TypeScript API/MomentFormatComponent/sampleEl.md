@@ -1,5 +1,6 @@
 ---
 aliases: "MomentFormatComponent.sampleEl"
+description: "The sampleEl property of the MomentFormatComponent class."
 cssclasses: hide-title
 ---
 

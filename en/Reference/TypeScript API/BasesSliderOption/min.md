@@ -1,5 +1,6 @@
 ---
 aliases: "BasesSliderOption.min"
+description: "The min property of the BasesSliderOption interface."
 cssclasses: hide-title
 ---
 

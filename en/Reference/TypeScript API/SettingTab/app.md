@@ -1,5 +1,6 @@
 ---
 aliases: "SettingTab.app"
+description: "Reference to the app instance."
 cssclasses: hide-title
 ---
 

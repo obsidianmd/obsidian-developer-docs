@@ -1,5 +1,6 @@
 ---
 aliases: "BasesConfigFileView.name"
+description: "Friendly name for this view, displayed in the UI to select between views."
 cssclasses: hide-title
 ---
 

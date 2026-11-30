@@ -1,5 +1,6 @@
 ---
 aliases: "Editor.exec"
+description: "The exec() method of the Editor class."
 cssclasses: hide-title
 ---
 

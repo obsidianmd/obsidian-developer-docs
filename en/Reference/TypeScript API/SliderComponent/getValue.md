@@ -1,5 +1,6 @@
 ---
 aliases: "SliderComponent.getValue"
+description: "The getValue() method of the SliderComponent class."
 cssclasses: hide-title
 ---
 

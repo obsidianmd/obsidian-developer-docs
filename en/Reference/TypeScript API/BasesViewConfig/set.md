@@ -1,5 +1,6 @@
 ---
 aliases: "BasesViewConfig.set"
+description: "Store configuration data for the view."
 cssclasses: hide-title
 ---
 

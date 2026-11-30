@@ -1,5 +1,6 @@
 ---
 aliases: "RequestUrlParam.throw"
+description: "Whether to throw an error when the status code is 400+ Defaults to true."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "AbstractInputSuggest.limit"
+description: "Limit to the number of elements rendered at once."
 cssclasses: hide-title
 ---
 

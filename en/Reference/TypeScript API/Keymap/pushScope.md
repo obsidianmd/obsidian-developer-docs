@@ -1,5 +1,6 @@
 ---
 aliases: "Keymap.pushScope"
+description: "Push a scope onto the scope stack, setting it as the active scope to handle all key events."
 cssclasses: hide-title
 ---
 

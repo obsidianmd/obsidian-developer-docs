@@ -1,5 +1,6 @@
 ---
 aliases: "RequestUrlResponse.status"
+description: "The status property of the RequestUrlResponse interface."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "Vault.modifyBinary"
+description: "Modify the contents of a binary file."
 cssclasses: hide-title
 ---
 

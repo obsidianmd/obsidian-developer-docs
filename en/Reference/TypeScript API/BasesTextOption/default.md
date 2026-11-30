@@ -1,5 +1,6 @@
 ---
 aliases: "BasesTextOption.default"
+description: "The default property of the BasesTextOption interface."
 cssclasses: hide-title
 ---
 

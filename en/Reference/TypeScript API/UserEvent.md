@@ -1,5 +1,6 @@
 ---
 aliases: "UserEvent"
+description: "The UserEvent type in the Obsidian API."
 cssclasses: hide-title
 ---
 

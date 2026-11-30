@@ -1,5 +1,6 @@
 ---
 aliases: "ButtonComponent.onClick"
+description: "The onClick() method of the ButtonComponent class."
 cssclasses: hide-title
 ---
 

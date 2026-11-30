@@ -1,5 +1,6 @@
 ---
 aliases: "Setting.setDesc"
+description: "The setDesc() method of the Setting class."
 cssclasses: hide-title
 ---
 

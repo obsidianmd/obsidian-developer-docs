@@ -1,5 +1,6 @@
 ---
 aliases: "DropdownComponent.addOption"
+description: "The addOption() method of the DropdownComponent class."
 cssclasses: hide-title
 ---
 

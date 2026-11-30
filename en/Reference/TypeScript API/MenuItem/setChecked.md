@@ -1,5 +1,6 @@
 ---
 aliases: "MenuItem.setChecked"
+description: "The setChecked() method of the MenuItem class."
 cssclasses: hide-title
 ---
 

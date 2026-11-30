@@ -1,5 +1,6 @@
 ---
 aliases: "DurationValue.fromMilliseconds"
+description: "Create a new DurationValue from milliseconds."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceMobileDrawer"
+description: "The WorkspaceMobileDrawer class in the Obsidian API."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "DropdownComponent.onChange"
+description: "The onChange() method of the DropdownComponent class."
 cssclasses: hide-title
 ---
 

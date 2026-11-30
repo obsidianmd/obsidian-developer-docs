@@ -1,5 +1,6 @@
 ---
 aliases: "FileSystemAdapter.writeBinary"
+description: "The writeBinary() method of the FileSystemAdapter class."
 cssclasses: hide-title
 ---
 

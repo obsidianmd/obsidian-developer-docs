@@ -1,5 +1,6 @@
 ---
 aliases: "Side"
+description: "The Side type in the Obsidian API."
 cssclasses: hide-title
 ---
 

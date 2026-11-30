@@ -1,5 +1,6 @@
 ---
 aliases: "HoverPopover.(constructor)"
+description: "Constructs a new instance of the HoverPopover class."
 cssclasses: hide-title
 ---
 

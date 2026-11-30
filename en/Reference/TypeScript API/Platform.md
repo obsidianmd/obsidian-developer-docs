@@ -1,5 +1,6 @@
 ---
 aliases: "Platform"
+description: "The Platform variable in the Obsidian API."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "EditorSelectionOrCaret"
+description: "The EditorSelectionOrCaret interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

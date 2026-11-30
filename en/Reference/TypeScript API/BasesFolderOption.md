@@ -1,5 +1,6 @@
 ---
 aliases: "BasesFolderOption"
+description: "A text input allowing selection of a folder from in the vault."
 cssclasses: hide-title
 ---
 

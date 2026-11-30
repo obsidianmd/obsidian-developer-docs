@@ -1,5 +1,6 @@
 ---
 aliases: "DataAdapter.appendBinary"
+description: "Add data to the end of a binary file."
 cssclasses: hide-title
 ---
 

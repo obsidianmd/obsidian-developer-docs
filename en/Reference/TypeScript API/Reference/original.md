@@ -1,5 +1,6 @@
 ---
 aliases: "Reference.original"
+description: "Contains the text as it's written in the document."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "BasesProperty"
+description: "A parsed version of the BasesPropertyId."
 cssclasses: hide-title
 ---
 

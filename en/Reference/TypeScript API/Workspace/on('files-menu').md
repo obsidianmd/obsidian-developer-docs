@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.on('files-menu')"
+description: "Triggered when the user opens the context menu with multiple files selected in the File Explorer."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.on('file-menu')"
+description: "Triggered when the user opens the context menu on a file."
 cssclasses: hide-title
 ---
 

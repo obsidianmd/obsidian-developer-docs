@@ -1,5 +1,6 @@
 ---
 aliases: "getIconIds"
+description: "Get the list of registered icons."
 cssclasses: hide-title
 ---
 

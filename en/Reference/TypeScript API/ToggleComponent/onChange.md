@@ -1,5 +1,6 @@
 ---
 aliases: "ToggleComponent.onChange"
+description: "The onChange() method of the ToggleComponent class."
 cssclasses: hide-title
 ---
 

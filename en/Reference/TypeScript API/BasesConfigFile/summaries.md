@@ -1,5 +1,6 @@
 ---
 aliases: "BasesConfigFile.summaries"
+description: "Configuration for summary formulas used in this Base."
 cssclasses: hide-title
 ---
 

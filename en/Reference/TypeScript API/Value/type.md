@@ -1,5 +1,6 @@
 ---
 aliases: "Value.type"
+description: "The type property of the Value class."
 cssclasses: hide-title
 ---
 

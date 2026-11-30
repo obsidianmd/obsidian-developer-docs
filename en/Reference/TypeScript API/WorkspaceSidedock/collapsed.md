@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceSidedock.collapsed"
+description: "The collapsed property of the WorkspaceSidedock class."
 cssclasses: hide-title
 ---
 

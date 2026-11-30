@@ -1,5 +1,6 @@
 ---
 aliases: "Menu.close"
+description: "The close() method of the Menu class."
 cssclasses: hide-title
 ---
 

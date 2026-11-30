@@ -1,5 +1,6 @@
 ---
 aliases: "removeIcon"
+description: "Remove a custom icon from the library."
 cssclasses: hide-title
 ---
 

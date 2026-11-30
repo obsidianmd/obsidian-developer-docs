@@ -1,5 +1,6 @@
 ---
 aliases: "requireApiVersion"
+description: "Returns true if the API version is equal or higher than the requested version."
 cssclasses: hide-title
 ---
 

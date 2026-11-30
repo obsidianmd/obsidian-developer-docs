@@ -1,5 +1,6 @@
 ---
 aliases: "MetadataCache.getFirstLinkpathDest"
+description: "Get the best match for a linkpath."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "BasesSliderOption"
+description: "The BasesSliderOption interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

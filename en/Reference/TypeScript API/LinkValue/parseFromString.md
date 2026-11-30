@@ -1,5 +1,6 @@
 ---
 aliases: "LinkValue.parseFromString"
+description: "Create a new LinkValue from wikilink syntax."
 cssclasses: hide-title
 ---
 

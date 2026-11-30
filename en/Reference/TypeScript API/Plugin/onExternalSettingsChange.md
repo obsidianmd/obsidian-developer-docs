@@ -1,5 +1,6 @@
 ---
 aliases: "Plugin.onExternalSettingsChange"
+description: "Called when the data.json file is modified on disk externally from Obsidian."
 cssclasses: hide-title
 ---
 

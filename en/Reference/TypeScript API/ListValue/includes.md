@@ -1,5 +1,6 @@
 ---
 aliases: "ListValue.includes"
+description: "The includes() method of the ListValue class."
 cssclasses: hide-title
 ---
 

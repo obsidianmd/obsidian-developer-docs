@@ -1,5 +1,6 @@
 ---
 aliases: "EditorTransaction.selections"
+description: "Multiple selections, overrides selection."
 cssclasses: hide-title
 ---
 

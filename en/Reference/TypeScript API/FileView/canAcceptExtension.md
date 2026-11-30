@@ -1,5 +1,6 @@
 ---
 aliases: "FileView.canAcceptExtension"
+description: "The canAcceptExtension() method of the FileView class."
 cssclasses: hide-title
 ---
 

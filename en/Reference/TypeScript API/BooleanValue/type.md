@@ -1,5 +1,6 @@
 ---
 aliases: "BooleanValue.type"
+description: "The type property of the BooleanValue class."
 cssclasses: hide-title
 ---
 

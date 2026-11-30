@@ -1,5 +1,6 @@
 ---
 aliases: "TextFileView.requestSave"
+description: "Debounced save in 2 seconds from now."
 cssclasses: hide-title
 ---
 

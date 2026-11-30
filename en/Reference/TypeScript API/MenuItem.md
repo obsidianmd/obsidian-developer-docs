@@ -1,5 +1,6 @@
 ---
 aliases: "MenuItem"
+description: "The MenuItem class in the Obsidian API."
 cssclasses: hide-title
 ---
 

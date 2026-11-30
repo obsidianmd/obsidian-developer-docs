@@ -1,5 +1,6 @@
 ---
 aliases: "FileManager.processFrontMatter"
+description: "Atomically read, modify, and save the frontmatter of a note."
 cssclasses: hide-title
 ---
 

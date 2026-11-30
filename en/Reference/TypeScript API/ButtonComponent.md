@@ -1,5 +1,6 @@
 ---
 aliases: "ButtonComponent"
+description: "The ButtonComponent class in the Obsidian API."
 cssclasses: hide-title
 ---
 

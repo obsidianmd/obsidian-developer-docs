@@ -1,5 +1,6 @@
 ---
 aliases: "FileSystemAdapter.mkdir"
+description: "The mkdir() method of the FileSystemAdapter class."
 cssclasses: hide-title
 ---
 

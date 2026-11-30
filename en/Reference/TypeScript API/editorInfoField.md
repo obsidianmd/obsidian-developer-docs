@@ -1,5 +1,6 @@
 ---
 aliases: "editorInfoField"
+description: "Use this StateField to get information about this Markdown editor, such as the associated file, or the Editor."
 cssclasses: hide-title
 ---
 

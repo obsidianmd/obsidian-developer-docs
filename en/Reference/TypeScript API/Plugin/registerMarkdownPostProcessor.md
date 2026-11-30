@@ -1,5 +1,6 @@
 ---
 aliases: "Plugin.registerMarkdownPostProcessor"
+description: "Registers a post processor, to change how the document looks in reading mode."
 cssclasses: hide-title
 ---
 

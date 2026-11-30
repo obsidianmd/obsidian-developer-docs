@@ -1,5 +1,6 @@
 ---
 aliases: "TextAreaComponent.(constructor)"
+description: "Constructs a new instance of the TextAreaComponent class."
 cssclasses: hide-title
 ---
 

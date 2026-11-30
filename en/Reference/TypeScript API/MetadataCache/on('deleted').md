@@ -1,5 +1,6 @@
 ---
 aliases: "MetadataCache.on('deleted')"
+description: "Called when a file has been deleted."
 cssclasses: hide-title
 ---
 

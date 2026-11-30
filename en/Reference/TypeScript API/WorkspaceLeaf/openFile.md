@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceLeaf.openFile"
+description: "Open a file in this leaf."
 cssclasses: hide-title
 ---
 

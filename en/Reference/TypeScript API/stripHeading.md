@@ -1,5 +1,6 @@
 ---
 aliases: "stripHeading"
+description: "Normalizes headings for link matching by stripping out special characters and shrinking consecutive spaces."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "App.renderContext"
+description: "The renderContext property of the App class."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "BasesSliderOption.type"
+description: "The type property of the BasesSliderOption interface."
 cssclasses: hide-title
 ---
 

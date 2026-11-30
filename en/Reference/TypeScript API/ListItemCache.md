@@ -1,5 +1,6 @@
 ---
 aliases: "ListItemCache"
+description: "The ListItemCache interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

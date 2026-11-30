@@ -1,5 +1,6 @@
 ---
 aliases: "SliderComponent"
+description: "The SliderComponent class in the Obsidian API."
 cssclasses: hide-title
 ---
 

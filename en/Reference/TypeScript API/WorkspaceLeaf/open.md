@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceLeaf.open"
+description: "The open() method of the WorkspaceLeaf class."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "BasesConfigFileFilter"
+description: "The BasesConfigFileFilter type in the Obsidian API."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "ProgressBarComponent.getValue"
+description: "The getValue() method of the ProgressBarComponent class."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceLeaf.getDisplayText"
+description: "The getDisplayText() method of the WorkspaceLeaf class."
 cssclasses: hide-title
 ---
 

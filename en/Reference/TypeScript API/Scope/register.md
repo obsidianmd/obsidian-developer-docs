@@ -1,5 +1,6 @@
 ---
 aliases: "Scope.register"
+description: "Add a keymap event handler to this scope."
 cssclasses: hide-title
 ---
 

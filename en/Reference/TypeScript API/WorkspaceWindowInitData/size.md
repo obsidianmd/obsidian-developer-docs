@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceWindowInitData.size"
+description: "The suggested size."
 cssclasses: hide-title
 ---
 

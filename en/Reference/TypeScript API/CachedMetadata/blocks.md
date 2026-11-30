@@ -1,5 +1,6 @@
 ---
 aliases: "CachedMetadata.blocks"
+description: "The blocks property of the CachedMetadata interface."
 cssclasses: hide-title
 ---
 

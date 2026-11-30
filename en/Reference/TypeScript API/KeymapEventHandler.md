@@ -1,5 +1,6 @@
 ---
 aliases: "KeymapEventHandler"
+description: "The KeymapEventHandler interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "PluginSettingTab.(constructor)"
+description: "Constructs a new instance of the PluginSettingTab class."
 cssclasses: hide-title
 ---
 

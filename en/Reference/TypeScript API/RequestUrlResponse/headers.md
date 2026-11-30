@@ -1,5 +1,6 @@
 ---
 aliases: "RequestUrlResponse.headers"
+description: "The headers property of the RequestUrlResponse interface."
 cssclasses: hide-title
 ---
 

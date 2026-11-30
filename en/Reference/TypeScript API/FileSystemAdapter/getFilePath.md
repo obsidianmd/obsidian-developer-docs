@@ -1,5 +1,6 @@
 ---
 aliases: "FileSystemAdapter.getFilePath"
+description: "Returns the file:// path of this file."
 cssclasses: hide-title
 ---
 

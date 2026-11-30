@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownEditView.file"
+description: "The file property of the MarkdownEditView class."
 cssclasses: hide-title
 ---
 

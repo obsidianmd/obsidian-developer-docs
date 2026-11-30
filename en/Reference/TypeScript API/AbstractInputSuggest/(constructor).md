@@ -1,5 +1,6 @@
 ---
 aliases: "AbstractInputSuggest.(constructor)"
+description: "Accepts an <input> text box or a contenteditable div."
 cssclasses: hide-title
 ---
 

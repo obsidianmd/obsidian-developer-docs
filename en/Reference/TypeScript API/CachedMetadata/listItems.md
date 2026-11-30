@@ -1,5 +1,6 @@
 ---
 aliases: "CachedMetadata.listItems"
+description: "The listItems property of the CachedMetadata interface."
 cssclasses: hide-title
 ---
 

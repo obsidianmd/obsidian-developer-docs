@@ -1,5 +1,6 @@
 ---
 aliases: "Component.registerInterval"
+description: "Registers an interval (from setInterval) to be cancelled when unloading Use instead of to avoid TypeScript confusing between NodeJS vs Browser API."
 cssclasses: hide-title
 ---
 

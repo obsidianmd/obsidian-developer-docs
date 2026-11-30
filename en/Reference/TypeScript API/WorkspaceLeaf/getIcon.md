@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceLeaf.getIcon"
+description: "The getIcon() method of the WorkspaceLeaf class."
 cssclasses: hide-title
 ---
 

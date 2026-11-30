@@ -1,5 +1,6 @@
 ---
 aliases: "Modal.open"
+description: "Show the modal on the active window."
 cssclasses: hide-title
 ---
 

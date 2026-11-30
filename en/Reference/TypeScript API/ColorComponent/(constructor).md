@@ -1,5 +1,6 @@
 ---
 aliases: "ColorComponent.(constructor)"
+description: "Constructs a new instance of the ColorComponent class."
 cssclasses: hide-title
 ---
 

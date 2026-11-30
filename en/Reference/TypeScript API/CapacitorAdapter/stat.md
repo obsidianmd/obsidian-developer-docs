@@ -1,5 +1,6 @@
 ---
 aliases: "CapacitorAdapter.stat"
+description: "The stat() method of the CapacitorAdapter class."
 cssclasses: hide-title
 ---
 

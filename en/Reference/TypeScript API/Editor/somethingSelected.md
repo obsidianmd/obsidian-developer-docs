@@ -1,5 +1,6 @@
 ---
 aliases: "Editor.somethingSelected"
+description: "The somethingSelected() method of the Editor class."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "BasesPropertyOption.filter"
+description: "If provided, only properties which pass the filter will be included for selection in the property dropdown."
 cssclasses: hide-title
 ---
 

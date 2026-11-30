@@ -1,5 +1,6 @@
 ---
 aliases: "getIcon"
+description: "Create an SVG from an iconId."
 cssclasses: hide-title
 ---
 

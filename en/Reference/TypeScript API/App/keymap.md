@@ -1,5 +1,6 @@
 ---
 aliases: "App.keymap"
+description: "The keymap property of the App class."
 cssclasses: hide-title
 ---
 

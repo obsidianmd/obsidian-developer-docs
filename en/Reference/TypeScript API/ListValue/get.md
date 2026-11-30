@@ -1,5 +1,6 @@
 ---
 aliases: "ListValue.get"
+description: "The get() method of the ListValue class."
 cssclasses: hide-title
 ---
 

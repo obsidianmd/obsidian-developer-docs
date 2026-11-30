@@ -1,5 +1,6 @@
 ---
 aliases: "FileSystemAdapter.getName"
+description: "The getName() method of the FileSystemAdapter class."
 cssclasses: hide-title
 ---
 

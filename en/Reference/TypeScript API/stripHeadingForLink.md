@@ -1,5 +1,6 @@
 ---
 aliases: "stripHeadingForLink"
+description: "Prepares headings for linking by stripping out some bad combinations of special characters that could break links."
 cssclasses: hide-title
 ---
 

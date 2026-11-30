@@ -1,5 +1,6 @@
 ---
 aliases: "PopoverSuggest.(constructor)"
+description: "Constructs a new instance of the PopoverSuggest class."
 cssclasses: hide-title
 ---
 

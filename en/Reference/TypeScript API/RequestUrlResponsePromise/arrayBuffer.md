@@ -1,5 +1,6 @@
 ---
 aliases: "RequestUrlResponsePromise.arrayBuffer"
+description: "The arrayBuffer property of the RequestUrlResponsePromise interface."
 cssclasses: hide-title
 ---
 

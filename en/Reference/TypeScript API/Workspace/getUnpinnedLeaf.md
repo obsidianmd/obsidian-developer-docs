@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.getUnpinnedLeaf"
+description: "Deprecated. The getUnpinnedLeaf() method of the Workspace class."
 cssclasses: hide-title
 ---
 

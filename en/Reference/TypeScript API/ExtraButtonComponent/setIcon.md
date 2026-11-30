@@ -1,5 +1,6 @@
 ---
 aliases: "ExtraButtonComponent.setIcon"
+description: "The setIcon() method of the ExtraButtonComponent class."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "CachedMetadata.embeds"
+description: "The embeds property of the CachedMetadata interface."
 cssclasses: hide-title
 ---
 

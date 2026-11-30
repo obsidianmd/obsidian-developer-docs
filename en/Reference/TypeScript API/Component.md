@@ -1,5 +1,6 @@
 ---
 aliases: "Component"
+description: "The Component class in the Obsidian API."
 cssclasses: hide-title
 ---
 

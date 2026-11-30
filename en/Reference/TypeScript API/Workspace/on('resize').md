@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.on('resize')"
+description: "Triggered when a WorkspaceItem is resized or the workspace layout has changed."
 cssclasses: hide-title
 ---
 

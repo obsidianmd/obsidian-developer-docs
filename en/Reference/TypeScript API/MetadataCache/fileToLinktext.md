@@ -1,5 +1,6 @@
 ---
 aliases: "MetadataCache.fileToLinktext"
+description: "Generates a linktext for a file."
 cssclasses: hide-title
 ---
 

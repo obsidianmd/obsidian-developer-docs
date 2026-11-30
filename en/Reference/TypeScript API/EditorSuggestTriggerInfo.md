@@ -1,5 +1,6 @@
 ---
 aliases: "EditorSuggestTriggerInfo"
+description: "The EditorSuggestTriggerInfo interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

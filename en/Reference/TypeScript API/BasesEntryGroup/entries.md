@@ -1,5 +1,6 @@
 ---
 aliases: "BasesEntryGroup.entries"
+description: "The entries property of the BasesEntryGroup class."
 cssclasses: hide-title
 ---
 

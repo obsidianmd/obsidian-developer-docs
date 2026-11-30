@@ -1,5 +1,6 @@
 ---
 aliases: "App"
+description: "The App class in the Obsidian API."
 cssclasses: hide-title
 ---
 

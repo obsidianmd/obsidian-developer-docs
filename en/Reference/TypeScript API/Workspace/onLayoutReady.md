@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.onLayoutReady"
+description: "Runs the callback function right away if layout is already ready, or push it to a queue to be called later when layout is ready."
 cssclasses: hide-title
 ---
 

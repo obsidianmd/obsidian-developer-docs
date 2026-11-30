@@ -1,5 +1,6 @@
 ---
 aliases: "Setting.addMomentFormat"
+description: "The addMomentFormat() method of the Setting class."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "MomentFormatComponent"
+description: "The MomentFormatComponent class in the Obsidian API."
 cssclasses: hide-title
 ---
 

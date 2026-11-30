@@ -1,5 +1,6 @@
 ---
 aliases: "ExtraButtonComponent"
+description: "The ExtraButtonComponent class in the Obsidian API."
 cssclasses: hide-title
 ---
 

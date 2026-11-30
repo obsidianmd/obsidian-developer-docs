@@ -1,5 +1,6 @@
 ---
 aliases: "Editor.scrollIntoView"
+description: "The scrollIntoView() method of the Editor class."
 cssclasses: hide-title
 ---
 

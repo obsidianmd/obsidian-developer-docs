@@ -1,5 +1,6 @@
 ---
 aliases: "SearchResultContainer"
+description: "The SearchResultContainer interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

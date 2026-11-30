@@ -1,5 +1,6 @@
 ---
 aliases: "Instruction"
+description: "The Instruction interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

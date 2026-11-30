@@ -1,5 +1,6 @@
 ---
 aliases: "EditorRangeOrCaret.from"
+description: "The from property of the EditorRangeOrCaret interface."
 cssclasses: hide-title
 ---
 

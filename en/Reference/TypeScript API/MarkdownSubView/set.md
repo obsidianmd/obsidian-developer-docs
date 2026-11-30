@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownSubView.set"
+description: "The set() method of the MarkdownSubView interface."
 cssclasses: hide-title
 ---
 

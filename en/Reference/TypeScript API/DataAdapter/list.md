@@ -1,5 +1,6 @@
 ---
 aliases: "DataAdapter.list"
+description: "Retrieve a list of all files and folders inside the given folder, non-recursive."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "MetadataCache.resolvedLinks"
+description: "Contains all resolved links."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "ProgressBarComponent"
+description: "The ProgressBarComponent class in the Obsidian API."
 cssclasses: hide-title
 ---
 

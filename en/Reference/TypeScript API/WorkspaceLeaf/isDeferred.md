@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceLeaf.isDeferred"
+description: "Returns true if this leaf is currently deferred because it is in the background."
 cssclasses: hide-title
 ---
 

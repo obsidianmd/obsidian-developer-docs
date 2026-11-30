@@ -1,5 +1,6 @@
 ---
 aliases: "RegExpValue.isTruthy"
+description: "The isTruthy() method of the RegExpValue class."
 cssclasses: hide-title
 ---
 

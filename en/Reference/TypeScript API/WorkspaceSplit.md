@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceSplit"
+description: "The WorkspaceSplit class in the Obsidian API."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "ListItemCache.id"
+description: "The block ID of this list item, if defined."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "SecretComponent.(constructor)"
+description: "Constructs a new instance of the SecretComponent class."
 cssclasses: hide-title
 ---
 

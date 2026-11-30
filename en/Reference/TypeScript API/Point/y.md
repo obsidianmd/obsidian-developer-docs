@@ -1,5 +1,6 @@
 ---
 aliases: "Point.y"
+description: "The y property of the Point interface."
 cssclasses: hide-title
 ---
 

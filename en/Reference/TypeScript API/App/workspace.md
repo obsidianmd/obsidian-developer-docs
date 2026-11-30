@@ -1,5 +1,6 @@
 ---
 aliases: "App.workspace"
+description: "The workspace property of the App class."
 cssclasses: hide-title
 ---
 

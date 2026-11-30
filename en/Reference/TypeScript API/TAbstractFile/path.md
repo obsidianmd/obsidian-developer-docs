@@ -1,5 +1,6 @@
 ---
 aliases: "TAbstractFile.path"
+description: "The path property of the TAbstractFile class."
 cssclasses: hide-title
 ---
 

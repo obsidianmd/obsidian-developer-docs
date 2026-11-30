@@ -1,5 +1,6 @@
 ---
 aliases: "CachedMetadata.links"
+description: "The links property of the CachedMetadata interface."
 cssclasses: hide-title
 ---
 

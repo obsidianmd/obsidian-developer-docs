@@ -1,5 +1,6 @@
 ---
 aliases: "getBlobArrayBuffer"
+description: "The getBlobArrayBuffer() function in the Obsidian API."
 cssclasses: hide-title
 ---
 

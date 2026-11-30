@@ -1,5 +1,6 @@
 ---
 aliases: "FrontMatterInfo.contentStart"
+description: "Offset where the frontmatter block ends (including the ---)."
 cssclasses: hide-title
 ---
 

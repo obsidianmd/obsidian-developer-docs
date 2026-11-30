@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.createLeafBySplit"
+description: "The createLeafBySplit() method of the Workspace class."
 cssclasses: hide-title
 ---
 

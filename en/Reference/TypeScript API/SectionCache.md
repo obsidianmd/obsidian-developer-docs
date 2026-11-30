@@ -1,5 +1,6 @@
 ---
 aliases: "SectionCache"
+description: "The SectionCache interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

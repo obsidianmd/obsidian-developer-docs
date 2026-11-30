@@ -1,5 +1,6 @@
 ---
 aliases: "Events.off"
+description: "The off() method of the Events class."
 cssclasses: hide-title
 ---
 

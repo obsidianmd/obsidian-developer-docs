@@ -1,5 +1,6 @@
 ---
 aliases: "BasesSliderOption.default"
+description: "The default property of the BasesSliderOption interface."
 cssclasses: hide-title
 ---
 

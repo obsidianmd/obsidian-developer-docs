@@ -1,5 +1,6 @@
 ---
 aliases: "TFile.extension"
+description: "The extension property of the TFile class."
 cssclasses: hide-title
 ---
 

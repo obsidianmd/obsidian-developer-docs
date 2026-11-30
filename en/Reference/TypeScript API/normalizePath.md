@@ -1,5 +1,6 @@
 ---
 aliases: "normalizePath"
+description: "The normalizePath() function in the Obsidian API."
 cssclasses: hide-title
 ---
 

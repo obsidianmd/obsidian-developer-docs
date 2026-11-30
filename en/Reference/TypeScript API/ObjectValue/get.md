@@ -1,5 +1,6 @@
 ---
 aliases: "ObjectValue.get"
+description: "The get() method of the ObjectValue class."
 cssclasses: hide-title
 ---
 
