@@ -1,4 +1,5 @@
 ---
+description: Why the Obsidian editor renders only the visible part of a document, the viewport, and what that means for your editor extensions.
 permalink: plugins/editor/viewport
 ---
 The Obsidian editor supports [huge documents](https://codemirror.net/examples/million/) with millions of lines. One of the reasons why this is possible, is because the editor only renders what's visible (and a little bit more).

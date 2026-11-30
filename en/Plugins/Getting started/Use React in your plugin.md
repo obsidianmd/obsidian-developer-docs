@@ -1,4 +1,5 @@
 ---
+description: Configure your plugin to use React, then create a React component, mount it in a custom view, and share the App object through a context.
 permalink: plugins/react
 ---
 In this guide, you'll configure your plugin to use [React](https://react.dev/). It assumes that you already have a plugin with a [[Views|custom view]] that you want to convert to use React.

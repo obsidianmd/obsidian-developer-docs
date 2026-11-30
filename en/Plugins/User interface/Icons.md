@@ -1,4 +1,5 @@
 ---
+description: Use one of the built-in Lucide icons in ribbon actions and other UI components, or add your own icon with addIcon().
 permalink: plugins/ui/icons
 ---
 Several of the UI components in the Obsidian API let you configure an accompanying icon. You can choose from one of the built-in icons, or you can add your own.

@@ -1,4 +1,5 @@
 ---
+description: Read, modify, and delete files in the vault with the Vault API, and tell whether a path points to a file or a folder.
 permalink: plugins/vault
 ---
 Each collection of notes in Obsidian is known as a Vault. A Vault consists of a folder, and any sub-folders within it.

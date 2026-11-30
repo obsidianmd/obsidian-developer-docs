@@ -1,5 +1,6 @@
 ---
 aliases: editor extension
+description: What editor extensions are, how they relate to CodeMirror 6 extensions, when your plugin needs one, and how to register it.
 permalink: plugins/editor/extensions
 ---
 

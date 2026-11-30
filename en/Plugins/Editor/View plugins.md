@@ -1,4 +1,5 @@
 ---
+description: Build a view plugin, the editor extension that has access to the visible part of the editor, and update what it draws as the user edits.
 permalink: plugins/editor/view-plugins
 ---
 A view plugin is an [[Editor extensions|editor extension]] that gives you access to the editor [[Viewport]].
