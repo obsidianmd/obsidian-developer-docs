@@ -111,21 +111,26 @@ When replacing an event's default behavior, check `event.defaultPrevented` first
 
 `preventDefault()` cancels the default action while allowing other listeners to receive the event. `stopPropagation()` and `stopImmediatePropagation()` control event delivery; they don't cancel the default action and can prevent Obsidian or other plugins from receiving the event. Avoid using them to claim an event. See [Event.preventDefault()](https://developer.mozilla.org/en-US/docs/Web/API/Event/preventDefault) for the browser behavior.
 
-For example, the workspace's [[Workspace/on('editor-paste')|editor-paste]] and [[Workspace/on('editor-drop')|editor-drop]] events use `defaultPrevented` to coordinate handlers. This plugin replaces pasted text only when it starts with `note:`:
+For example, the workspace's [[Workspace/on('editor-paste')|editor-paste]] and [[Workspace/on('editor-drop')|editor-drop]] events use `defaultPrevented` to coordinate handlers. This plugin turns pasted text that starts with `note:` into a link to that note, and leaves any other paste alone:
 
 ```ts
 import { Plugin } from 'obsidian';
 
 export default class ExamplePlugin extends Plugin {
   onload(): void {
-    this.registerEvent(this.app.workspace.on('editor-paste', (event, editor) => {
+    this.registerEvent(this.app.workspace.on('editor-paste', (event, editor, info) => {
       if (event.defaultPrevented) return;
 
       const text = event.clipboardData?.getData('text/plain');
       if (!text?.startsWith('note:')) return;
 
+      // `info` is the view or embed being pasted into. Links resolve from its note.
+      const sourcePath = info.file?.path ?? '';
+      const target = this.app.metadataCache.getFirstLinkpathDest(text.slice('note:'.length), sourcePath);
+      if (!target) return;
+
       event.preventDefault();
-      editor.replaceSelection(text.slice('note:'.length));
+      editor.replaceSelection(this.app.fileManager.generateMarkdownLink(target, sourcePath));
     }));
   }
 }
