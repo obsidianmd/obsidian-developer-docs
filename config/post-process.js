@@ -208,11 +208,196 @@ async function updateFileLinks(folderPath) {
 	}
 }
 
+// Step 5: Give every page a description in its frontmatter.
+// Publish uses it for the meta description and the social card, so it is one plain-text sentence of at most 160 characters.
+const DESCRIPTION_MAX_LENGTH = 160;
+const HEADING_KINDS = ['class', 'interface', 'method', 'property', 'function', 'type', 'variable', 'enum', 'namespace', 'package'];
+const ABBREVIATIONS = ['e.g.', 'i.e.', 'etc.', 'vs.'];
+
+// Each page, keyed by its file path, with the symbol its `## <name> <kind>` heading names
+async function readPages(folderPath, pages = new Map()) {
+	const entries = await fs.readdir(folderPath);
+	for (const entry of entries) {
+		const entryPath = path.join(folderPath, entry);
+		if (await folderExists(entryPath)) {
+			await readPages(entryPath, pages);
+			continue;
+		}
+		// The package page is still named `md` here; the build workflow renames it to index.md afterwards.
+		if (!entry.endsWith('.md') && entry !== 'md') {
+			continue;
+		}
+		const content = await fs.readFile(entryPath, 'utf-8');
+		const lines = content.split('\n').map((line) => line.replace(/\r$/, ''));
+		const headingIndex = lines.findIndex((line) => line.startsWith('## '));
+		if (headingIndex === -1) {
+			continue;
+		}
+		pages.set(entryPath, {content, lines, headingIndex, ...parseHeading(lines[headingIndex])});
+	}
+	return pages;
+}
+
+function parseHeading(heading) {
+	const text = unescapeMarkdown(heading.slice(3).trim());
+	const constructorMatch = text.match(/^(.+)\.\(constructor\)$/);
+	if (constructorMatch) {
+		return {name: text, parent: constructorMatch[1], kind: 'constructor'};
+	}
+	const lastSpace = text.lastIndexOf(' ');
+	const kind = text.slice(lastSpace + 1);
+	if (lastSpace === -1 || !HEADING_KINDS.includes(kind)) {
+		return {name: text, parent: null, kind: null};
+	}
+	const name = text.slice(0, lastSpace);
+	const dot = name.replace(/\(\)$/, '').lastIndexOf('.');
+	return {name, parent: dot === -1 ? null : name.slice(0, dot), kind};
+}
+
+// The summary is what API Documenter writes between the heading and the signature: the TSDoc summary,
+// plus the `@since` version and the deprecation warning, which are not part of it.
+function readSummary(page) {
+	const paragraphs = [];
+	let current = [];
+	let deprecated = false;
+	for (const line of page.lines.slice(page.headingIndex + 1)) {
+		if (line.startsWith('## ') || line.startsWith('**Signature:**') || line.startsWith('**Returns:**')) {
+			break;
+		}
+		if (line.startsWith('>')) {
+			if (line.includes('This API is now obsolete.')) {
+				deprecated = true;
+			}
+			continue;
+		}
+		if (line.trim() === '' || /^\s*@?(<!-- -->)?\d+\.\d+\.\d+\s*$/.test(line)) {
+			if (current.length > 0) {
+				paragraphs.push(current.join(' '));
+				current = [];
+			}
+			continue;
+		}
+		current.push(line.trim());
+	}
+	if (current.length > 0) {
+		paragraphs.push(current.join(' '));
+	}
+	const summary = paragraphs.length > 0 ? toPlainText(paragraphs[0]) : '';
+	// A summary with no words, such as a stray *, says nothing.
+	return {summary: /[a-zA-Z]{2}/.test(summary) ? summary : '', deprecated};
+}
+
+function unescapeMarkdown(text) {
+	return text.replace(/\\([\\`*_{}\[\]()#+\-.!|<>~])/g, '$1');
+}
+
+function toPlainText(markdown) {
+	// Keep code spans verbatim, without their backticks, so `<input>` is not taken for an HTML tag.
+	const parts = markdown.replaceAll('<!-- -->', '').split(/(`[^`]*`)/);
+	const text = parts.map((part) => {
+		if (part.startsWith('`') && part.endsWith('`') && part.length > 1) {
+			return part.slice(1, -1);
+		}
+		return unescapeMarkdown(part
+			.replace(/\[\[([^\]|]*)\|([^\]]*)\]\]/g, '$2')
+			.replace(/\[\[([^\]]*)\]\]/g, '$1')
+			.replace(/!?\[([^\]]*)\]\([^)]*\)/g, '$1')
+			.replace(/<\/?[a-zA-Z][^>]*>/g, '')
+			.replace(/\*\*([^*]+)\*\*/g, '$1')
+			.replace(/\*([^*]+)\*/g, '$1'));
+	}).join('');
+	return text.replace(/\s+/g, ' ').trim();
+}
+
+function firstSentence(text) {
+	for (const match of text.matchAll(/[.!?](?=\s|$)/g)) {
+		const end = match.index + 1;
+		const before = text.slice(0, end);
+		if (ABBREVIATIONS.some((abbreviation) => before.toLowerCase().endsWith(' ' + abbreviation) || before.toLowerCase() === abbreviation)) {
+			continue;
+		}
+		const next = text.slice(end).trimStart();
+		if (next !== '' && /^[a-z]/.test(next)) {
+			continue;
+		}
+		return before;
+	}
+	return text;
+}
+
+function truncate(text) {
+	if (text.length <= DESCRIPTION_MAX_LENGTH) {
+		return text;
+	}
+	const cut = text.slice(0, DESCRIPTION_MAX_LENGTH - 1);
+	const lastSpace = cut.lastIndexOf(' ');
+	return (lastSpace > 0 ? cut.slice(0, lastSpace) : cut).replace(/[\s,;:.]+$/, '') + '…';
+}
+
+function fallbackDescription(page, pagesByName) {
+	const {name, parent, kind} = page;
+	if (kind === 'package') {
+		return `The classes, interfaces, functions, types and variables of the ${name} package.`;
+	}
+	if (!kind) {
+		return `${name} in the Obsidian API.`;
+	}
+	if (!parent) {
+		return `The ${name} ${kind} in the Obsidian API.`;
+	}
+	const parentKind = pagesByName.get(parent)?.kind ?? 'type';
+	const member = kind === 'constructor' ? 'constructor' : `${name.slice(parent.length + 1)} ${kind}`;
+	return `The ${member} of the ${parent} ${parentKind}.`;
+}
+
+function describe(page, pagesByName) {
+	const {summary, deprecated} = readSummary(page);
+	let description = summary ? firstSentence(summary) : fallbackDescription(page, pagesByName);
+	if (!/[.!?…]$/.test(description)) {
+		description += '.';
+	}
+	description = description.charAt(0).toUpperCase() + description.slice(1);
+	if (deprecated) {
+		description = `Deprecated. ${description}`;
+	}
+	return truncate(description);
+}
+
+function toYamlString(text) {
+	return `"${text.replaceAll('\\', '\\\\').replaceAll('"', '\\"')}"`;
+}
+
+async function addDescriptions(folderPath) {
+	const pages = await readPages(folderPath);
+	const pagesByName = new Map([...pages.values()].map((page) => [page.name, page]));
+	for (const [filePath, page] of pages) {
+		const frontmatter = page.content.match(/^---\r?\n([\s\S]*?\r?\n)---\r?\n/);
+		if (!frontmatter) {
+			continue;
+		}
+		const eol = frontmatter[0].includes('\r\n') ? '\r\n' : '\n';
+		const descriptionLine = `description: ${toYamlString(describe(page, pagesByName))}`;
+		const fields = frontmatter[1].split(eol).filter((line) => line !== '' && !line.startsWith('description:'));
+		const aliasesIndex = fields.findIndex((line) => line.startsWith('aliases:'));
+		fields.splice(aliasesIndex + 1, 0, descriptionLine);
+		const newContent = `---${eol}${fields.join(eol)}${eol}---${eol}` + page.content.slice(frontmatter[0].length);
+		if (newContent !== page.content) {
+			await fs.writeFile(filePath, newContent, 'utf-8');
+		}
+	}
+	console.log(`Added descriptions to ${pages.size} pages`);
+}
+
 async function main() {
+	if (process.argv.includes('--descriptions-only')) {
+		await addDescriptions(folderPath);
+		return;
+	}
 	await updateFileContent(folderPath);
 	await renameFiles(folderPath);
 	await organizeIntoFolders();
 	await updateFileLinks(folderPath);
+	await addDescriptions(folderPath);
 }
 
 main();
