@@ -1,4 +1,5 @@
 ---
+description: "Recommendations for reliable, maintainable themes: use CSS variables, keep selectors low in specificity, keep assets local, and avoid !important."
 permalink: themes/guidelines
 ---
 This page lists our recommendations for building themes that are both reliable and maintainable. By following these guidelines, you can minimize the maintenance work to keep your theme updated with future versions of Obsidian.
