@@ -405,7 +405,7 @@ If your plugin ships without English support, call this out explicitly in both t
 
 ### Internationalization (i18n) frameworks
 
-If your plugin supports multiple UI languages, consider using frameworks like [i18next](https://www.i18next.com/), or hand-written one, e.g.:
+If your plugin supports multiple UI languages, consider using frameworks like [i18next](https://www.i18next.com/), or a hand-written one, for example:
 
 ```ts
 // locales/en.ts
