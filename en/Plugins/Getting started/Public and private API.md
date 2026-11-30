@@ -2,6 +2,7 @@
 aliases:
   - Private API
   - Internal API
+description: What Obsidian promises for its public and private API, how a public API is deprecated, and how to limit the risk of relying on private API.
 ---
 The type definitions in the [obsidian](https://github.com/obsidianmd/obsidian-api) package, `obsidian.d.ts`, are the public API for plugins. At runtime, Obsidian's objects have many more methods and properties than the type definitions declare. Everything that isn't declared there is private API, sometimes called internal or undocumented API.
 
