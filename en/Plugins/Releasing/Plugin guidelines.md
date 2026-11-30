@@ -66,12 +66,33 @@ Any text in UI elements should be using [Sentence case](https://en.wiktionary.or
 - Prefer "Template folder location" over "Template Folder Location".
 - Prefer "Create new note" over "Create New Note".
 
-### Use `setHeading` instead of a `<h1>`, `<h2>`
+### Use setting headings instead of `<h1>`, `<h2>`
 
 Using the heading elements from HTML will result in inconsistent styling between different plugins.
-Instead you should prefer the following:
+
+In a settings tab that overrides `getSettingDefinitions()` (Obsidian 1.13.0 and later), start each section with a group that has a heading:
+
 ```ts
-new Setting(containerEl).setName('your heading title').setHeading();
+getSettingDefinitions(): SettingDefinitionItem[] {
+  return [
+    { name: 'Default folder', control: { type: 'folder', key: 'folder' } },
+    {
+      type: 'group',
+      heading: 'Advanced',
+      items: [
+        { name: 'Debug logging', control: { type: 'toggle', key: 'debug' } },
+      ],
+    },
+  ];
+}
+```
+
+For more information, refer to [[Settings#Groups|Groups]].
+
+In a modal, or in a settings tab that builds its UI in `display()`, use `setHeading()` instead:
+
+```ts
+new Setting(containerEl).setName('Advanced').setHeading();
 ```
 ## Security
 
