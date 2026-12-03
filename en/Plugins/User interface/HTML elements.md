@@ -101,7 +101,7 @@ searchEl.focus();
 
 Avoid using document-wide IDs to find plugin controls. Two instances of the same view can create duplicate IDs in one document, and the global `document` doesn't search pop-out windows. If you need an ID for accessibility, make it unique for each instance and keep the element reference for later access.
 
-For operations that need a document or window, use `el.doc` and `el.win`. For cross-window type checks, use `el.instanceOf(HTMLElement)` instead of `el instanceof HTMLElement`. See [[Support pop-out windows]].
+For operations that need a document or window, use `el.doc` and `el.win`. For type checks on elements and events from other windows, `instanceof` works starting with Obsidian 1.16.0. See [[Support pop-out windows]], which also covers earlier versions.
 
 ## Cooperate with other event handlers
 

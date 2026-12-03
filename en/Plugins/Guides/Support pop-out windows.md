@@ -20,13 +20,13 @@ declare const element: HTMLElement;
 // This will always append to the main window
 document.body.appendChild(myElement);
 
-// This will actually be false if element is in a pop-out window
+// Before Obsidian 1.16.0, this is false if the element was created by a pop-out window
 if (myElement instanceof HTMLElement) {
 
 }
 
 element.on('click', '.my-css-class', (event) => {
-    // This will be false if the event is triggered in a pop-out window
+    // Before Obsidian 1.16.0, this is false if the event is triggered in a pop-out window
     if (event instanceof MouseEvent) {
 
     }
@@ -37,7 +37,7 @@ The Obsidian API includes various helper function and accessors to better suppor
 
 - A global `activeWindow` and `activeDocument` variable, which always points to the current focused window and its document.
 - An `element.win` and `element.doc` getter, which respectively point to the `Window` and `Document` objects that the element belongs to.
-- A function for performing cross-window compatible `instanceof` checks. Use `element.instanceOf(HTMLElement)` and `event.instanceOf(MouseEvent)`, instead of `element instanceof HTMLElement` and `event instanceof MouseEvent`.
+- `instanceof` checks that work across windows. Starting with Obsidian 1.16.0, checks against node and event classes, such as `element instanceof HTMLElement` and `event instanceof MouseEvent`, also match nodes and events from other windows. Other classes, such as `File` or `DOMRect`, still only match objects from the same window. If the `minAppVersion` of your plugin is lower than 1.16.0, use `element.instanceOf(HTMLElement)` and `event.instanceOf(MouseEvent)` instead. Both methods are deprecated since 1.16.0.
 - `HTMLElement.onWindowMigrated(callback)` which hooks a callback on the element for when it is inserted into a different window than it originally was in. This can be used for complex renderers like canvases to re-initialize the rendering context.
 
 Using these APIs, the previous example would look like this:
@@ -52,14 +52,14 @@ activeDocument.body.appendChild(myElement);
 // Good: This will append myElement to the same window as someElement
 someElement.doc.body.appendChild(myElement);
 
-// This will work correctly in pop-out windows
-if (myElement.instanceOf(HTMLElement)) {
+// Since Obsidian 1.16.0, this works correctly in pop-out windows
+if (myElement instanceof HTMLElement) {
 
 }
 
 element.on('click', '.my-css-class', (event) => {
-    // This will work correctly in pop-out windows
-    if (event.instanceOf(MouseEvent)) {
+    // Since Obsidian 1.16.0, this works correctly in pop-out windows
+    if (event instanceof MouseEvent) {
 
     }
 });
@@ -69,7 +69,7 @@ element.on('click', '.my-css-class', (event) => {
 
 When an operation belongs to a particular view or element, use that element's `doc` and `win` getters. For example, use `containerEl.doc` to access the selection in that document, and `containerEl.win` for window-specific operations such as `getComputedStyle()`.
 
-To create elements, call `createEl()`, `createDiv()`, or `createSpan()` on a parent element, as described in [[HTML elements]]. These helpers insert the new element into the parent, so it belongs to the parent's document and window.
+To create elements, call `createEl()`, `createDiv()`, or `createSpan()` on a parent element, as described in [[HTML elements]]. These helpers create the element with the main window's constructors and insert it into the parent, so its `doc` and `win` are those of the parent, wherever the parent is.
 
 ```ts
 function addDetails(containerEl: HTMLElement): void {
@@ -79,6 +79,8 @@ function addDetails(containerEl: HTMLElement): void {
   detailsEl.setCssStyles({ color });
 }
 ```
+
+Avoid creating elements through a pop-out window's document, such as `containerEl.doc.createElement()` or `activeDocument.createElement()`. An element keeps the constructors of the window that created it, even after you move it to another window. If it outlives the pop-out window, it keeps the closed window's objects in memory. Elements created by the main window don't have this problem.
 
 `activeWindow` and `activeDocument` follow keyboard focus. Use them when you intentionally want the focused window, rather than as replacements for the window and document of a known element. Focus can change while an asynchronous operation is pending, so don't use the active document to decide where to put the result of an operation started in another view.
 
