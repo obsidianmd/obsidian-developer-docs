@@ -4,7 +4,7 @@ For more information about general guidelines for developers, refer to [[Develop
 
 ## Use CSS variables
 
-Since most of Obsidian's user interface uses CSS variables, you can create highly expressive themes by merely overriding the built-in CSS variables.
+Since most of Obsidian's user interface uses CSS variables, you can create highly expressive themes by merely overriding the built-in CSS variables. Using CSS variables also ensures your theme works with the mobile [[Native interface]], which reads theme variables rather than styling DOM elements directly.
 
 Override general variables under `body`, and colors under `.theme-light` or `.theme-dark`.
 
