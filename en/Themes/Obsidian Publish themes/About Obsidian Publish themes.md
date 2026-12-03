@@ -1,3 +1,6 @@
+---
+description: The layout options and components of an Obsidian Publish site that a theme can style with CSS, such as navigation, search, the graph, and backlinks.
+---
 Obsidian Publish gives you several options for customizing how your Publish site looks.
 
 Obsidian Publish allows you to customize the look of your site using CSS.

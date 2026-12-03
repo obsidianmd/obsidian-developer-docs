@@ -1,3 +1,6 @@
+---
+description: Include fonts and images in your theme as data URLs, since themes can't load remote content, and keep the theme file small.
+---
 Learn how to include assets, such as fonts and images, in your theme.
 
 > [!warning] Loading remote content

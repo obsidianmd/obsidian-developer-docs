@@ -1,3 +1,6 @@
+---
+description: Set up a theme development environment, download and enable the sample theme, update its manifest, and change its look with CSS in this tutorial.
+---
 In this tutorial, you'll learn how to start developing a theme for Obsidian. Themes let you customize how Obsidian looks and feels, using CSS.
 
 ## What you'll learn
