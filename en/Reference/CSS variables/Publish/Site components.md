@@ -17,8 +17,8 @@ Styles for the title above components such as **Backlinks**, **Graph**, **Table 
 | `--component-title-color`     | Font color                        |
 | `--component-title-font`      | Font family                       |
 | `--component-title-size`      | Font size                         |
-| `--component-title-style`     | Font style, e.g. normal or italic |
-| `--component-title-transform` | Text transform, e.g. uppercase                                  |
+| `--component-title-style`     | Font style, for example normal or italic |
+| `--component-title-transform` | Text transform, for example uppercase                                 |
 | `--component-title-variant`   | Font variant                      |
 | `--component-title-weight`    | Font weight                       |
 

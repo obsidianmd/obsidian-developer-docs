@@ -24,6 +24,6 @@ The note title displayed at the top of the page. This title can be hidden in the
 | `--page-title-font`        | Font family, see [[Site fonts]]                       |
 | `--page-title-line-height` | Line height                       |
 | `--page-title-size`        | Font size                         |
-| `--page-title-style`       | Font style, e.g. normal or italic |
+| `--page-title-style`       | Font style, for example normal or italic |
 | `--page-title-variant`     | Font variant                      |
 | `--page-title-weight`      | Font weight                       |

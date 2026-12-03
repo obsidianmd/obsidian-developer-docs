@@ -21,7 +21,7 @@ Obsidian supports three different types of links:
 | `--link-weight`                      | Link font weight                          |
 | `--link-unresolved-color`            | Unresolved link text color                |
 | `--link-unresolved-opacity`          | Unresolved link opacity                   |
-| `--link-unresolved-filter`           | Unresolved link filter, e.g. `hue-rotate` |
+| `--link-unresolved-filter`           | Unresolved link filter, for example `hue-rotate` |
 | `--link-unresolved-decoration-style` | Unresolved link text decoration style     |
 | `--link-unresolved-decoration-color` | Unresolved link text decoration color     |
 | `--link-external-color`              | External link text color                  |
