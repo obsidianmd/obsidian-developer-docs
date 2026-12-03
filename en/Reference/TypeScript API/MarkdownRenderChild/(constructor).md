@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownRenderChild.(constructor)"
+description: "Constructs a new instance of the MarkdownRenderChild class."
 cssclasses: hide-title
 ---
 

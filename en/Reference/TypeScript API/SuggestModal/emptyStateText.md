@@ -1,5 +1,6 @@
 ---
 aliases: "SuggestModal.emptyStateText"
+description: "The emptyStateText property of the SuggestModal class."
 cssclasses: hide-title
 ---
 

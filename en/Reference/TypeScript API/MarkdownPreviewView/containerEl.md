@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownPreviewView.containerEl"
+description: "The containerEl property of the MarkdownPreviewView class."
 cssclasses: hide-title
 ---
 

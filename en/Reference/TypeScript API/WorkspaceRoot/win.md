@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceRoot.win"
+description: "The win property of the WorkspaceRoot class."
 cssclasses: hide-title
 ---
 

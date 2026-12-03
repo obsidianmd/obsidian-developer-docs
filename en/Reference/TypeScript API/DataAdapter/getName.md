@@ -1,5 +1,6 @@
 ---
 aliases: "DataAdapter.getName"
+description: "The getName() method of the DataAdapter interface."
 cssclasses: hide-title
 ---
 

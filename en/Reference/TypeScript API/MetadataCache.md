@@ -1,5 +1,6 @@
 ---
 aliases: "MetadataCache"
+description: "Linktext is any internal link that is composed of a path and a subpath, such as 'My note#Heading' Linkpath (or path) is the path part of a linktext Subpath is…"
 cssclasses: hide-title
 ---
 

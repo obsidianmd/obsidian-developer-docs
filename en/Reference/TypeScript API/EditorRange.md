@@ -1,5 +1,6 @@
 ---
 aliases: "EditorRange"
+description: "The EditorRange interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

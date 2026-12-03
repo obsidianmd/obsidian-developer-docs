@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.on('url-menu')"
+description: "Triggered when the user opens the context menu on an external URL."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.getLeafById"
+description: "Retrieve a leaf by its id."
 cssclasses: hide-title
 ---
 

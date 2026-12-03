@@ -1,5 +1,6 @@
 ---
 aliases: "loadMathJax"
+description: "Load MathJax."
 cssclasses: hide-title
 ---
 

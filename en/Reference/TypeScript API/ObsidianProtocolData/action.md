@@ -1,5 +1,6 @@
 ---
 aliases: "ObsidianProtocolData.action"
+description: "The action property of the ObsidianProtocolData interface."
 cssclasses: hide-title
 ---
 

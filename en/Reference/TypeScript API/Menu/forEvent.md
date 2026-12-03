@@ -1,5 +1,6 @@
 ---
 aliases: "Menu.forEvent"
+description: "The forEvent() method of the Menu class."
 cssclasses: hide-title
 ---
 

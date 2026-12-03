@@ -1,5 +1,6 @@
 ---
 aliases: "OpenViewState.eState"
+description: "The eState property of the OpenViewState interface."
 cssclasses: hide-title
 ---
 

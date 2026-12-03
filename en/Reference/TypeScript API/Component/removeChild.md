@@ -1,5 +1,6 @@
 ---
 aliases: "Component.removeChild"
+description: "Removes a child component, unloading it."
 cssclasses: hide-title
 ---
 

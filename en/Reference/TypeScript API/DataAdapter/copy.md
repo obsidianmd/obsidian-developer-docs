@@ -1,5 +1,6 @@
 ---
 aliases: "DataAdapter.copy"
+description: "Create a copy of a file."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "Editor.replaceSelection"
+description: "The replaceSelection() method of the Editor class."
 cssclasses: hide-title
 ---
 

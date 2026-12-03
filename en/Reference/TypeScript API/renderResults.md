@@ -1,5 +1,6 @@
 ---
 aliases: "renderResults"
+description: "The renderResults() function in the Obsidian API."
 cssclasses: hide-title
 ---
 

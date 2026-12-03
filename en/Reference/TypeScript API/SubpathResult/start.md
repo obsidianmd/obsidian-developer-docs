@@ -1,5 +1,6 @@
 ---
 aliases: "SubpathResult.start"
+description: "The start property of the SubpathResult interface."
 cssclasses: hide-title
 ---
 

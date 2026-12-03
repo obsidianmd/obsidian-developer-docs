@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.on('file-open')"
+description: "Triggered when the active file changes."
 cssclasses: hide-title
 ---
 

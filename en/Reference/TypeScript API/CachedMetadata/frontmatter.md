@@ -1,5 +1,6 @@
 ---
 aliases: "CachedMetadata.frontmatter"
+description: "The frontmatter property of the CachedMetadata interface."
 cssclasses: hide-title
 ---
 

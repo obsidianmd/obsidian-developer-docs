@@ -1,5 +1,6 @@
 ---
 aliases: "Editor.transaction"
+description: "The transaction() method of the Editor class."
 cssclasses: hide-title
 ---
 

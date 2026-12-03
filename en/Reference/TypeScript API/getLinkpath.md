@@ -1,5 +1,6 @@
 ---
 aliases: "getLinkpath"
+description: "Converts the linktext to a linkpath."
 cssclasses: hide-title
 ---
 

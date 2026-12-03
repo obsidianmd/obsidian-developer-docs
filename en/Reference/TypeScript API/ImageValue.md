@@ -1,5 +1,6 @@
 ---
 aliases: "ImageValue"
+description: "Value wrapping a path to an image resource in the vault."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "FileView.onUnloadFile"
+description: "The onUnloadFile() method of the FileView class."
 cssclasses: hide-title
 ---
 

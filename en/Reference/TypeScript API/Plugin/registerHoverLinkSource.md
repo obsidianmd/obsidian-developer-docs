@@ -1,5 +1,6 @@
 ---
 aliases: "Plugin.registerHoverLinkSource"
+description: "Registers a view with the 'Page preview' core plugin as an emitter of the 'hover-link' event."
 cssclasses: hide-title
 ---
 

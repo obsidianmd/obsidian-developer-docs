@@ -1,5 +1,6 @@
 ---
 aliases: "SubpathResult.end"
+description: "The end property of the SubpathResult interface."
 cssclasses: hide-title
 ---
 

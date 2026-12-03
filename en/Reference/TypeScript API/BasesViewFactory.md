@@ -1,5 +1,6 @@
 ---
 aliases: "BasesViewFactory"
+description: "Implement this factory function in a BasesViewRegistration to create a new instance of a custom Bases view."
 cssclasses: hide-title
 ---
 

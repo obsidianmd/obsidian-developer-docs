@@ -1,5 +1,6 @@
 ---
 aliases: "EditorScrollInfo.left"
+description: "The left property of the EditorScrollInfo interface."
 cssclasses: hide-title
 ---
 

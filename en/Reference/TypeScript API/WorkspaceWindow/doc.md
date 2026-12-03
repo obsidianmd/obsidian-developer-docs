@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceWindow.doc"
+description: "The doc property of the WorkspaceWindow class."
 cssclasses: hide-title
 ---
 

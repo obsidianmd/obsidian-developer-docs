@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.duplicateLeaf"
+description: "Deprecated. The duplicateLeaf() method of the Workspace class."
 cssclasses: hide-title
 ---
 

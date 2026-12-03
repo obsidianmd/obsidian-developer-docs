@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceItem.parent"
+description: "The direct parent of the leaf."
 cssclasses: hide-title
 ---
 

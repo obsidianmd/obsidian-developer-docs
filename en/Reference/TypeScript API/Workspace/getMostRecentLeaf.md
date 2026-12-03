@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.getMostRecentLeaf"
+description: "Get the most recently active leaf in a given workspace root."
 cssclasses: hide-title
 ---
 

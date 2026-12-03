@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.leftRibbon"
+description: "The leftRibbon property of the Workspace class."
 cssclasses: hide-title
 ---
 

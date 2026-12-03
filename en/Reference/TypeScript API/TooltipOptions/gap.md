@@ -1,5 +1,6 @@
 ---
 aliases: "TooltipOptions.gap"
+description: "The gap property of the TooltipOptions interface."
 cssclasses: hide-title
 ---
 

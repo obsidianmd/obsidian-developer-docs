@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.rightRibbon"
+description: "Deprecated. The rightRibbon property of the Workspace class."
 cssclasses: hide-title
 ---
 

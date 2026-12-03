@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.containerEl"
+description: "The containerEl property of the Workspace class."
 cssclasses: hide-title
 ---
 

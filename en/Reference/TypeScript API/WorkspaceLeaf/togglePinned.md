@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceLeaf.togglePinned"
+description: "The togglePinned() method of the WorkspaceLeaf class."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "QueryController"
+description: "Responsible for executing the Bases query and evaluating filters and formulas."
 cssclasses: hide-title
 ---
 

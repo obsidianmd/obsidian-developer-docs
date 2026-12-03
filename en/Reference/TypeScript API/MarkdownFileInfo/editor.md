@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownFileInfo.editor"
+description: "The editor property of the MarkdownFileInfo interface."
 cssclasses: hide-title
 ---
 

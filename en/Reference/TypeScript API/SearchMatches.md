@@ -1,5 +1,6 @@
 ---
 aliases: "SearchMatches"
+description: "The SearchMatches type in the Obsidian API."
 cssclasses: hide-title
 ---
 

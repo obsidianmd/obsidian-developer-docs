@@ -1,5 +1,6 @@
 ---
 aliases: "BasesOption.type"
+description: "The type property of the BasesOption interface."
 cssclasses: hide-title
 ---
 

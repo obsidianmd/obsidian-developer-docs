@@ -1,5 +1,6 @@
 ---
 aliases: "setTooltip"
+description: "The setTooltip() function in the Obsidian API."
 cssclasses: hide-title
 ---
 

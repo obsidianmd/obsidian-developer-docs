@@ -1,5 +1,6 @@
 ---
 aliases: "Debouncer.cancel"
+description: "Cancel any pending debounced function call."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "Command.hotkeys"
+description: "Sets the default hotkey."
 cssclasses: hide-title
 ---
 

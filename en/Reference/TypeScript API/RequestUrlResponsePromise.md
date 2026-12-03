@@ -1,5 +1,6 @@
 ---
 aliases: "RequestUrlResponsePromise"
+description: "The RequestUrlResponsePromise interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

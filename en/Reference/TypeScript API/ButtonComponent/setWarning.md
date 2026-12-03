@@ -1,5 +1,6 @@
 ---
 aliases: "ButtonComponent.setWarning"
+description: "The setWarning() method of the ButtonComponent class."
 cssclasses: hide-title
 ---
 

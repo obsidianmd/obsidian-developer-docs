@@ -1,5 +1,6 @@
 ---
 aliases: "Setting.addColorPicker"
+description: "The addColorPicker() method of the Setting class."
 cssclasses: hide-title
 ---
 

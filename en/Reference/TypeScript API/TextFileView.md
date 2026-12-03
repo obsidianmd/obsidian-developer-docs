@@ -1,5 +1,6 @@
 ---
 aliases: "TextFileView"
+description: "This class implements a plaintext-based editable file view, which can be loaded and saved given an editor."
 cssclasses: hide-title
 ---
 

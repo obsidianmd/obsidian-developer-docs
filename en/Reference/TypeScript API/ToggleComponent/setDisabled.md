@@ -1,5 +1,6 @@
 ---
 aliases: "ToggleComponent.setDisabled"
+description: "The setDisabled() method of the ToggleComponent class."
 cssclasses: hide-title
 ---
 

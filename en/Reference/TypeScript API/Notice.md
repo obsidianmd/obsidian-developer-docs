@@ -1,5 +1,6 @@
 ---
 aliases: "Notice"
+description: "Notification component."
 cssclasses: hide-title
 ---
 

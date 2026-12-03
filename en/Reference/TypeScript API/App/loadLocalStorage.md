@@ -1,5 +1,6 @@
 ---
 aliases: "App.loadLocalStorage"
+description: "Retrieve value from localStorage for this vault."
 cssclasses: hide-title
 ---
 

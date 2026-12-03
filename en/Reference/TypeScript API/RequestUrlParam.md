@@ -1,5 +1,6 @@
 ---
 aliases: "RequestUrlParam"
+description: "The RequestUrlParam interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

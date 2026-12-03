@@ -1,5 +1,6 @@
 ---
 aliases: "CapacitorAdapter.writeBinary"
+description: "The writeBinary() method of the CapacitorAdapter class."
 cssclasses: hide-title
 ---
 

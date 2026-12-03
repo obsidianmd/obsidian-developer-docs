@@ -1,5 +1,6 @@
 ---
 aliases: "CapacitorAdapter.process"
+description: "The process() method of the CapacitorAdapter class."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "AbstractInputSuggest"
+description: "Attach to an <input> element or a <div contentEditable> to add type-ahead support."
 cssclasses: hide-title
 ---
 

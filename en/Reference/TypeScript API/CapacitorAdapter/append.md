@@ -1,5 +1,6 @@
 ---
 aliases: "CapacitorAdapter.append"
+description: "The append() method of the CapacitorAdapter class."
 cssclasses: hide-title
 ---
 

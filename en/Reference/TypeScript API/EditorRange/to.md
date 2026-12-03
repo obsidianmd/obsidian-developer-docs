@@ -1,5 +1,6 @@
 ---
 aliases: "EditorRange.to"
+description: "The to property of the EditorRange interface."
 cssclasses: hide-title
 ---
 

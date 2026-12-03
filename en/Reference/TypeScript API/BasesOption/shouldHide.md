@@ -1,5 +1,6 @@
 ---
 aliases: "BasesOption.shouldHide"
+description: "If provided, the option will be hidden if the function returns true."
 cssclasses: hide-title
 ---
 

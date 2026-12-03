@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.getLeaf_1"
+description: "If newLeaf is false (or not set) then an existing leaf which can be navigated is returned, or a new leaf will be created if there was no leaf available."
 cssclasses: hide-title
 ---
 

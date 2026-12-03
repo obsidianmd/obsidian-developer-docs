@@ -1,5 +1,6 @@
 ---
 aliases: "DateValue.toString"
+description: "The toString() method of the DateValue class."
 cssclasses: hide-title
 ---
 

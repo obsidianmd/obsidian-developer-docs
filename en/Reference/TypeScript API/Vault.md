@@ -1,5 +1,6 @@
 ---
 aliases: "Vault"
+description: "Work with files and folders stored inside a vault."
 cssclasses: hide-title
 ---
 

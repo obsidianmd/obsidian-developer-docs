@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceTabs"
+description: "The WorkspaceTabs class in the Obsidian API."
 cssclasses: hide-title
 ---
 

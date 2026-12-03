@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownSectionInformation.lineStart"
+description: "The lineStart property of the MarkdownSectionInformation interface."
 cssclasses: hide-title
 ---
 

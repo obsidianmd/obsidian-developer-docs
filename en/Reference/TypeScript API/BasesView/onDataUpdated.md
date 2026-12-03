@@ -1,5 +1,6 @@
 ---
 aliases: "BasesView.onDataUpdated"
+description: "Called when there is new data for the query."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "SliderComponent.onChange"
+description: "The onChange() method of the SliderComponent class."
 cssclasses: hide-title
 ---
 

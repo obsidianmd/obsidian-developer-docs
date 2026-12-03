@@ -1,5 +1,6 @@
 ---
 aliases: "Loc.col"
+description: "Column number."
 cssclasses: hide-title
 ---
 

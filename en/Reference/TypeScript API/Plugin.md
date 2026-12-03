@@ -1,5 +1,6 @@
 ---
 aliases: "Plugin"
+description: "The Plugin class in the Obsidian API."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "TextFileView.save"
+description: "The save() method of the TextFileView class."
 cssclasses: hide-title
 ---
 

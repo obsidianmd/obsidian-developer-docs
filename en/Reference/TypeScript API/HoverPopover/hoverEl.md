@@ -1,5 +1,6 @@
 ---
 aliases: "HoverPopover.hoverEl"
+description: "The hoverEl property of the HoverPopover class."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "PrimitiveValue.isTruthy"
+description: "The isTruthy() method of the PrimitiveValue class."
 cssclasses: hide-title
 ---
 

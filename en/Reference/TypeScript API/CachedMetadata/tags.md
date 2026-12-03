@@ -1,5 +1,6 @@
 ---
 aliases: "CachedMetadata.tags"
+description: "The tags property of the CachedMetadata interface."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "BasesQueryResult.getSummaryValue"
+description: "Applies a summary function to a single property over a set of entries."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "BasesFormulaOption.placeholder"
+description: "The placeholder property of the BasesFormulaOption interface."
 cssclasses: hide-title
 ---
 

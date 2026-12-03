@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownPostProcessorContext.getSectionInfo"
+description: "Gets the section information of this element at this point in time."
 cssclasses: hide-title
 ---
 

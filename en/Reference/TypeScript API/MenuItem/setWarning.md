@@ -1,5 +1,6 @@
 ---
 aliases: "MenuItem.setWarning"
+description: "The setWarning() method of the MenuItem class."
 cssclasses: hide-title
 ---
 

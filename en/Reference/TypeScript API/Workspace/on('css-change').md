@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.on('css-change')"
+description: "Triggered when the CSS of the app has changed."
 cssclasses: hide-title
 ---
 

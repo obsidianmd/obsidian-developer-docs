@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownSubView.applyScroll"
+description: "The applyScroll() method of the MarkdownSubView interface."
 cssclasses: hide-title
 ---
 

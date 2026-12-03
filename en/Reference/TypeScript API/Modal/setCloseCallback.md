@@ -1,5 +1,6 @@
 ---
 aliases: "Modal.setCloseCallback"
+description: "The setCloseCallback() method of the Modal class."
 cssclasses: hide-title
 ---
 

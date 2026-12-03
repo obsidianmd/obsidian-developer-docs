@@ -1,5 +1,6 @@
 ---
 aliases: "Menu.showAtMouseEvent"
+description: "The showAtMouseEvent() method of the Menu class."
 cssclasses: hide-title
 ---
 

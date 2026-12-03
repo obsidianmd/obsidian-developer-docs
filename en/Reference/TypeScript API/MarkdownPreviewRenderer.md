@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownPreviewRenderer"
+description: "The MarkdownPreviewRenderer class in the Obsidian API."
 cssclasses: hide-title
 ---
 

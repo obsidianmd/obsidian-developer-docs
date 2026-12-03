@@ -1,5 +1,6 @@
 ---
 aliases: "BasesEntryGroup"
+description: "A group of BasesEntry objects for a given value of the groupBy key."
 cssclasses: hide-title
 ---
 

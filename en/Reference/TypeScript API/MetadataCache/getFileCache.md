@@ -1,5 +1,6 @@
 ---
 aliases: "MetadataCache.getFileCache"
+description: "The getFileCache() method of the MetadataCache class."
 cssclasses: hide-title
 ---
 

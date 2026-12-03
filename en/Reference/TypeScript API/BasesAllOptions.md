@@ -1,5 +1,6 @@
 ---
 aliases: "BasesAllOptions"
+description: "BasesOptions and the associated sub-types are configuration-driven settings controls which can be provided by a BasesViewRegistration to expose configuration…"
 cssclasses: hide-title
 ---
 

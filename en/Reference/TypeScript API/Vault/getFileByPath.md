@@ -1,5 +1,6 @@
 ---
 aliases: "Vault.getFileByPath"
+description: "Get a file inside the vault at the given path."
 cssclasses: hide-title
 ---
 

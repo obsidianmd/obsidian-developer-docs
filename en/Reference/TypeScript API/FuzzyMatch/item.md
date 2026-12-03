@@ -1,5 +1,6 @@
 ---
 aliases: "FuzzyMatch.item"
+description: "The item property of the FuzzyMatch interface."
 cssclasses: hide-title
 ---
 

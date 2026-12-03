@@ -1,5 +1,6 @@
 ---
 aliases: "FuzzySuggestModal"
+description: "The FuzzySuggestModal class in the Obsidian API."
 cssclasses: hide-title
 ---
 

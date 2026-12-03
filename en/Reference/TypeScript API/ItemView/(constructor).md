@@ -1,5 +1,6 @@
 ---
 aliases: "ItemView.(constructor)"
+description: "Constructs a new instance of the ItemView class."
 cssclasses: hide-title
 ---
 

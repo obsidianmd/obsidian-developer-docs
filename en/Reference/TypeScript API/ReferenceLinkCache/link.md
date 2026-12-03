@@ -1,5 +1,6 @@
 ---
 aliases: "ReferenceLinkCache.link"
+description: "The link property of the ReferenceLinkCache interface."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "MomentFormatComponent.updateSample"
+description: "The updateSample() method of the MomentFormatComponent class."
 cssclasses: hide-title
 ---
 

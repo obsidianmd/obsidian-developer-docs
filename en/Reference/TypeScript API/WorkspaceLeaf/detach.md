@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceLeaf.detach"
+description: "The detach() method of the WorkspaceLeaf class."
 cssclasses: hide-title
 ---
 

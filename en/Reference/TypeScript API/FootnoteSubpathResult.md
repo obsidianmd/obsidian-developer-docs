@@ -1,5 +1,6 @@
 ---
 aliases: "FootnoteSubpathResult"
+description: "The FootnoteSubpathResult interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

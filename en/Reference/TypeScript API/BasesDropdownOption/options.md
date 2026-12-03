@@ -1,5 +1,6 @@
 ---
 aliases: "BasesDropdownOption.options"
+description: "The options property of the BasesDropdownOption interface."
 cssclasses: hide-title
 ---
 

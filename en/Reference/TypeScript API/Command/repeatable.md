@@ -1,5 +1,6 @@
 ---
 aliases: "Command.repeatable"
+description: "Whether holding the hotkey should repeatedly trigger this command."
 cssclasses: hide-title
 ---
 

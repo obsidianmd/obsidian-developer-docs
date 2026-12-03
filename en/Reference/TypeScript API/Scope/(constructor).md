@@ -1,5 +1,6 @@
 ---
 aliases: "Scope.(constructor)"
+description: "Constructs a new instance of the Scope class."
 cssclasses: hide-title
 ---
 

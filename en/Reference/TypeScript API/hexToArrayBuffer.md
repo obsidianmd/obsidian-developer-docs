@@ -1,5 +1,6 @@
 ---
 aliases: "hexToArrayBuffer"
+description: "The hexToArrayBuffer() function in the Obsidian API."
 cssclasses: hide-title
 ---
 

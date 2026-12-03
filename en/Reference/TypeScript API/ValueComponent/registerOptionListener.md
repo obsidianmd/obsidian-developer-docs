@@ -1,5 +1,6 @@
 ---
 aliases: "ValueComponent.registerOptionListener"
+description: "The registerOptionListener() method of the ValueComponent class."
 cssclasses: hide-title
 ---
 

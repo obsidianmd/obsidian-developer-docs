@@ -1,5 +1,6 @@
 ---
 aliases: "FileSystemAdapter.process"
+description: "The process() method of the FileSystemAdapter class."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownPostProcessorContext.addChild"
+description: "Adds a child component that will have its lifecycle managed by the renderer."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "LivePreviewStateType.mousedown"
+description: "True if the left mouse is currently held down in the editor (for example, when drag-to-select text)."
 cssclasses: hide-title
 ---
 

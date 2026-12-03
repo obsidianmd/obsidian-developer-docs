@@ -1,5 +1,6 @@
 ---
 aliases: "BasesConfigFile.views"
+description: "Configuration for views used in this Base."
 cssclasses: hide-title
 ---
 

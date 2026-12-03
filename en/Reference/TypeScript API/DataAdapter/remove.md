@@ -1,5 +1,6 @@
 ---
 aliases: "DataAdapter.remove"
+description: "Delete a file."
 cssclasses: hide-title
 ---
 

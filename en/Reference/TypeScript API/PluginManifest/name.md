@@ -1,5 +1,6 @@
 ---
 aliases: "PluginManifest.name"
+description: "The display name."
 cssclasses: hide-title
 ---
 

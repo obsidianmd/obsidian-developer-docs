@@ -1,5 +1,6 @@
 ---
 aliases: "SliderComponent.setDynamicTooltip"
+description: "The setDynamicTooltip() method of the SliderComponent class."
 cssclasses: hide-title
 ---
 

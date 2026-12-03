@@ -1,5 +1,6 @@
 ---
 aliases: "SliderComponent.setInstant"
+description: "The setInstant() method of the SliderComponent class."
 cssclasses: hide-title
 ---
 

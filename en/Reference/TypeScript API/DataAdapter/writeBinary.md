@@ -1,5 +1,6 @@
 ---
 aliases: "DataAdapter.writeBinary"
+description: "Write to a binary file."
 cssclasses: hide-title
 ---
 

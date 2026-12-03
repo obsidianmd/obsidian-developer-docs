@@ -1,5 +1,6 @@
 ---
 aliases: "CapacitorAdapter.getFullPath"
+description: "The getFullPath() method of the CapacitorAdapter class."
 cssclasses: hide-title
 ---
 

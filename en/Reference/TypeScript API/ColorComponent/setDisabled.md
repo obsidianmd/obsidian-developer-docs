@@ -1,5 +1,6 @@
 ---
 aliases: "ColorComponent.setDisabled"
+description: "The setDisabled() method of the ColorComponent class."
 cssclasses: hide-title
 ---
 

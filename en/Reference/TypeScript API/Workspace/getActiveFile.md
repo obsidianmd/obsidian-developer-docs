@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.getActiveFile"
+description: "Returns the file for the current view if it's a FileView."
 cssclasses: hide-title
 ---
 

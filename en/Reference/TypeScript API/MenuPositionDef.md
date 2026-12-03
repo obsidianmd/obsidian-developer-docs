@@ -1,5 +1,6 @@
 ---
 aliases: "MenuPositionDef"
+description: "The MenuPositionDef interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

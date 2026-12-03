@@ -1,5 +1,6 @@
 ---
 aliases: "HeadingCache"
+description: "The HeadingCache interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

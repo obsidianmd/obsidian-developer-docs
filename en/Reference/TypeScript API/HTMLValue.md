@@ -1,5 +1,6 @@
 ---
 aliases: "HTMLValue"
+description: "Value wrapping raw HTML."
 cssclasses: hide-title
 ---
 

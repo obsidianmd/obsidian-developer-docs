@@ -1,5 +1,6 @@
 ---
 aliases: "getLanguage"
+description: "Get the ISO code for the currently configured app language."
 cssclasses: hide-title
 ---
 

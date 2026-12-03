@@ -1,5 +1,6 @@
 ---
 aliases: "View.icon"
+description: "The icon property of the View class."
 cssclasses: hide-title
 ---
 

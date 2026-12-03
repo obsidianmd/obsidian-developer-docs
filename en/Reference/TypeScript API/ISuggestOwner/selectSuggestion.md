@@ -1,5 +1,6 @@
 ---
 aliases: "ISuggestOwner.selectSuggestion"
+description: "Called when the user makes a selection."
 cssclasses: hide-title
 ---
 

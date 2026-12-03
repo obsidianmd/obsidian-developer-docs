@@ -1,5 +1,6 @@
 ---
 aliases: "SettingTab.icon"
+description: "The icon to display in the settings sidebar."
 cssclasses: hide-title
 ---
 

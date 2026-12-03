@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownSubView.get"
+description: "The get() method of the MarkdownSubView interface."
 cssclasses: hide-title
 ---
 

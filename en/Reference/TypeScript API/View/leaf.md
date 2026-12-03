@@ -1,5 +1,6 @@
 ---
 aliases: "View.leaf"
+description: "The leaf property of the View class."
 cssclasses: hide-title
 ---
 

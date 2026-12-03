@@ -1,5 +1,6 @@
 ---
 aliases: "iterateRefs"
+description: "If callback returns true, the iteration process will be interrupted."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.on('window-close')"
+description: "Triggered when a popout window is closed."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "Vault.getMarkdownFiles"
+description: "Get all Markdown files in the vault."
 cssclasses: hide-title
 ---
 

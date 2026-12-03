@@ -1,5 +1,6 @@
 ---
 aliases: "HoverLinkSource.defaultMod"
+description: "Whether the hover-link event requires the 'Mod' key to be pressed to trigger."
 cssclasses: hide-title
 ---
 

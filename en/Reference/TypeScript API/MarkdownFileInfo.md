@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownFileInfo"
+description: "The MarkdownFileInfo interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

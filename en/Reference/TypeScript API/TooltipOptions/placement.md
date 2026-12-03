@@ -1,5 +1,6 @@
 ---
 aliases: "TooltipOptions.placement"
+description: "The placement property of the TooltipOptions interface."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "ObjectValue"
+description: "Value wrapping an object."
 cssclasses: hide-title
 ---
 

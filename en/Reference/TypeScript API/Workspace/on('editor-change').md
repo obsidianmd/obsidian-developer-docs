@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.on('editor-change')"
+description: "Triggered when changes to an editor has been applied, either programmatically or from a user event."
 cssclasses: hide-title
 ---
 

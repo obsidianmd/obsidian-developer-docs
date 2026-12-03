@@ -1,5 +1,6 @@
 ---
 aliases: "PrimitiveValue.toString"
+description: "The toString() method of the PrimitiveValue class."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "getAllTags"
+description: "Combines all tags from frontmatter and note content into a single array."
 cssclasses: hide-title
 ---
 

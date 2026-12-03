@@ -1,5 +1,6 @@
 ---
 aliases: "CachedMetadata.headings"
+description: "The headings property of the CachedMetadata interface."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "EditorPosition.line"
+description: "The line property of the EditorPosition interface."
 cssclasses: hide-title
 ---
 

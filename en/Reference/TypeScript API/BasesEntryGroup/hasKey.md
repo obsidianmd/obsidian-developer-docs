@@ -1,5 +1,6 @@
 ---
 aliases: "BasesEntryGroup.hasKey"
+description: "The hasKey() method of the BasesEntryGroup class."
 cssclasses: hide-title
 ---
 

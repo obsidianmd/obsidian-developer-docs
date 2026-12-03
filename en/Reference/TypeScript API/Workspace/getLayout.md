@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.getLayout"
+description: "The getLayout() method of the Workspace class."
 cssclasses: hide-title
 ---
 

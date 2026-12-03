@@ -1,5 +1,6 @@
 ---
 aliases: "MenuPositionDef.width"
+description: "The width property of the MenuPositionDef interface."
 cssclasses: hide-title
 ---
 

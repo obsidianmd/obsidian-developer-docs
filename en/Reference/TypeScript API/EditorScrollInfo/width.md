@@ -1,5 +1,6 @@
 ---
 aliases: "EditorScrollInfo.width"
+description: "The width property of the EditorScrollInfo interface."
 cssclasses: hide-title
 ---
 

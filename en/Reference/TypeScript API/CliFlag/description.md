@@ -1,5 +1,6 @@
 ---
 aliases: "CliFlag.description"
+description: "Description shown in help and autocomplete."
 cssclasses: hide-title
 ---
 

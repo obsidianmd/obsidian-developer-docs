@@ -1,5 +1,6 @@
 ---
 aliases: "DataAdapter.append"
+description: "Add text to the end of a plaintext file."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "PluginManifest.version"
+description: "The current version, using ."
 cssclasses: hide-title
 ---
 

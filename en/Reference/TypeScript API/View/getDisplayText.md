@@ -1,5 +1,6 @@
 ---
 aliases: "View.getDisplayText"
+description: "The getDisplayText() method of the View class."
 cssclasses: hide-title
 ---
 

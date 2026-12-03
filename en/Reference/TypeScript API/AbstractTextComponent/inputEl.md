@@ -1,5 +1,6 @@
 ---
 aliases: "AbstractTextComponent.inputEl"
+description: "The inputEl property of the AbstractTextComponent class."
 cssclasses: hide-title
 ---
 

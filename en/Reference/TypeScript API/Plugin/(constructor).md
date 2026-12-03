@@ -1,5 +1,6 @@
 ---
 aliases: "Plugin.(constructor)"
+description: "Constructs a new instance of the Plugin class."
 cssclasses: hide-title
 ---
 

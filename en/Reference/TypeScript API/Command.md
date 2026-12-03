@@ -1,5 +1,6 @@
 ---
 aliases: "Command"
+description: "The Command interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

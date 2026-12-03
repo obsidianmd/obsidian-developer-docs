@@ -1,5 +1,6 @@
 ---
 aliases: "DataAdapter.rmdir"
+description: "Remove a directory."
 cssclasses: hide-title
 ---
 

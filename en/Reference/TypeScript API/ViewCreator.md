@@ -1,5 +1,6 @@
 ---
 aliases: "ViewCreator"
+description: "The ViewCreator type in the Obsidian API."
 cssclasses: hide-title
 ---
 

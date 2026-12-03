@@ -1,5 +1,6 @@
 ---
 aliases: "Vault.readBinary"
+description: "Read the content of a binary file stored inside the vault."
 cssclasses: hide-title
 ---
 

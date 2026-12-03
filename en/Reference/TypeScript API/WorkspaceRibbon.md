@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceRibbon"
+description: "The WorkspaceRibbon class in the Obsidian API."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "Events.trigger"
+description: "The trigger() method of the Events class."
 cssclasses: hide-title
 ---
 

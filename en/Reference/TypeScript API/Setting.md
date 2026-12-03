@@ -1,5 +1,6 @@
 ---
 aliases: "Setting"
+description: "The Setting class in the Obsidian API."
 cssclasses: hide-title
 ---
 

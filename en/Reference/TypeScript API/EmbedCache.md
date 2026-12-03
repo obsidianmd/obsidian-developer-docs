@@ -1,5 +1,6 @@
 ---
 aliases: "EmbedCache"
+description: "The EmbedCache interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

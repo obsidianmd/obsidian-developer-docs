@@ -1,5 +1,6 @@
 ---
 aliases: "Editor.redo"
+description: "The redo() method of the Editor class."
 cssclasses: hide-title
 ---
 

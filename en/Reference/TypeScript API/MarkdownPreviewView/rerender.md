@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownPreviewView.rerender"
+description: "The rerender() method of the MarkdownPreviewView class."
 cssclasses: hide-title
 ---
 

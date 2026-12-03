@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceLeaf"
+description: "The WorkspaceLeaf class in the Obsidian API."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "Editor.setLine"
+description: "The setLine() method of the Editor class."
 cssclasses: hide-title
 ---
 

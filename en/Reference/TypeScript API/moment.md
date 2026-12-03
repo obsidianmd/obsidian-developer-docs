@@ -1,5 +1,6 @@
 ---
 aliases: "moment"
+description: "The moment variable in the Obsidian API."
 cssclasses: hide-title
 ---
 

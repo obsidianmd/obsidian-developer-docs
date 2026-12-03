@@ -1,5 +1,6 @@
 ---
 aliases: "BasesViewConfig.getSort"
+description: "Retrieve the sorting config for this view."
 cssclasses: hide-title
 ---
 

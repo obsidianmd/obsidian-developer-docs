@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceSplit.parent"
+description: "The parent property of the WorkspaceSplit class."
 cssclasses: hide-title
 ---
 

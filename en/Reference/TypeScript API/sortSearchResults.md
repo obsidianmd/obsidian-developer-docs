@@ -1,5 +1,6 @@
 ---
 aliases: "sortSearchResults"
+description: "The sortSearchResults() function in the Obsidian API."
 cssclasses: hide-title
 ---
 

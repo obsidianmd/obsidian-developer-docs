@@ -1,5 +1,6 @@
 ---
 aliases: "FuzzySuggestModal.getSuggestions"
+description: "The getSuggestions() method of the FuzzySuggestModal class."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "RequestUrlResponse"
+description: "The RequestUrlResponse interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

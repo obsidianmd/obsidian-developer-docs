@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceLeaf.hoverPopover"
+description: "The hoverPopover property of the WorkspaceLeaf class."
 cssclasses: hide-title
 ---
 

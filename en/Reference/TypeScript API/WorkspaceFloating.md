@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceFloating"
+description: "The WorkspaceFloating class in the Obsidian API."
 cssclasses: hide-title
 ---
 

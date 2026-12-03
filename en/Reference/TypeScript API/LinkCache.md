@@ -1,5 +1,6 @@
 ---
 aliases: "LinkCache"
+description: "The LinkCache interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

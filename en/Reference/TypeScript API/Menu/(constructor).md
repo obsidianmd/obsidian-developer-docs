@@ -1,5 +1,6 @@
 ---
 aliases: "Menu.(constructor)"
+description: "Constructs a new instance of the Menu class."
 cssclasses: hide-title
 ---
 

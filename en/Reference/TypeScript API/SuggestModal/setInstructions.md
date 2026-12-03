@@ -1,5 +1,6 @@
 ---
 aliases: "SuggestModal.setInstructions"
+description: "The setInstructions() method of the SuggestModal class."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownRenderer.file"
+description: "The file property of the MarkdownRenderer class."
 cssclasses: hide-title
 ---
 

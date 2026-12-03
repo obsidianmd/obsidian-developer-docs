@@ -1,5 +1,6 @@
 ---
 aliases: "ListedFiles"
+description: "The ListedFiles interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

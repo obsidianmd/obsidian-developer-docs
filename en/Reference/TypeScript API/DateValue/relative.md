@@ -1,5 +1,6 @@
 ---
 aliases: "DateValue.relative"
+description: "The relative() method of the DateValue class."
 cssclasses: hide-title
 ---
 

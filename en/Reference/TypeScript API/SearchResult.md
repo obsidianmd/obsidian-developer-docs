@@ -1,5 +1,6 @@
 ---
 aliases: "SearchResult"
+description: "The SearchResult interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

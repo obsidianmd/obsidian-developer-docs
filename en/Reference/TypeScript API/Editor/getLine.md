@@ -1,5 +1,6 @@
 ---
 aliases: "Editor.getLine"
+description: "Get the text at line (0-indexed)."
 cssclasses: hide-title
 ---
 

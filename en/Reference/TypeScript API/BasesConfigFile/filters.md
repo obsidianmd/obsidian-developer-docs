@@ -1,5 +1,6 @@
 ---
 aliases: "BasesConfigFile.filters"
+description: "The filters property of the BasesConfigFile interface."
 cssclasses: hide-title
 ---
 

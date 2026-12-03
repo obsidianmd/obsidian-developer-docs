@@ -1,5 +1,6 @@
 ---
 aliases: "TAbstractFile.parent"
+description: "The parent property of the TAbstractFile class."
 cssclasses: hide-title
 ---
 

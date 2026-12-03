@@ -1,5 +1,6 @@
 ---
 aliases: "Plugin.registerEditorSuggest"
+description: "Register an EditorSuggest which can provide live suggestions while the user is typing."
 cssclasses: hide-title
 ---
 

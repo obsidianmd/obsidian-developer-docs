@@ -1,5 +1,6 @@
 ---
 aliases: "TextFileView.setViewData"
+description: "Set the data to the editor."
 cssclasses: hide-title
 ---
 

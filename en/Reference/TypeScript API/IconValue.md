@@ -1,5 +1,6 @@
 ---
 aliases: "IconValue"
+description: "Value wrapping a renderable icon."
 cssclasses: hide-title
 ---
 

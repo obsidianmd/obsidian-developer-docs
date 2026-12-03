@@ -1,5 +1,6 @@
 ---
 aliases: "iterateCacheRefs"
+description: "Deprecated. Iterate links and embeds."
 cssclasses: hide-title
 ---
 

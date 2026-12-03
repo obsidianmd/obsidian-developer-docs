@@ -1,5 +1,6 @@
 ---
 aliases: "ListValue.toString"
+description: "The toString() method of the ListValue class."
 cssclasses: hide-title
 ---
 

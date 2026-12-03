@@ -1,5 +1,6 @@
 ---
 aliases: "FileSystemAdapter.readBinary"
+description: "The readBinary() method of the FileSystemAdapter class."
 cssclasses: hide-title
 ---
 

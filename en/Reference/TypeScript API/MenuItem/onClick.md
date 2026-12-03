@@ -1,5 +1,6 @@
 ---
 aliases: "MenuItem.onClick"
+description: "The onClick() method of the MenuItem class."
 cssclasses: hide-title
 ---
 

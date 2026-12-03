@@ -1,5 +1,6 @@
 ---
 aliases: "FileView.navigation"
+description: "File views can be navigated by default."
 cssclasses: hide-title
 ---
 

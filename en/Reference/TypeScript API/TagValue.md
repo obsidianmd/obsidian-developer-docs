@@ -1,5 +1,6 @@
 ---
 aliases: "TagValue"
+description: "Value wrapping an Obsidian tag."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownEditView.getSelection"
+description: "The getSelection() method of the MarkdownEditView class."
 cssclasses: hide-title
 ---
 

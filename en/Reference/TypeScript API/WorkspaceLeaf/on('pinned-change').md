@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceLeaf.on('pinned-change')"
+description: "The on('pinned-change') method of the WorkspaceLeaf class."
 cssclasses: hide-title
 ---
 

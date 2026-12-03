@@ -1,5 +1,6 @@
 ---
 aliases: "EditorCommandName"
+description: "The EditorCommandName type in the Obsidian API."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "HoverLinkSource.display"
+description: "Text displayed in the 'Page preview' plugin settings."
 cssclasses: hide-title
 ---
 

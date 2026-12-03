@@ -1,5 +1,6 @@
 ---
 aliases: "Modal.shouldRestoreSelection"
+description: "The shouldRestoreSelection property of the Modal class."
 cssclasses: hide-title
 ---
 

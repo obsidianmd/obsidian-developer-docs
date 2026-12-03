@@ -1,5 +1,6 @@
 ---
 aliases: "FileManager.generateMarkdownLink"
+description: "Generate a Markdown link based on the user's preferences."
 cssclasses: hide-title
 ---
 

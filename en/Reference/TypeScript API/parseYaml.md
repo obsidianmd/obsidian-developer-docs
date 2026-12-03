@@ -1,5 +1,6 @@
 ---
 aliases: "parseYaml"
+description: "The parseYaml() function in the Obsidian API."
 cssclasses: hide-title
 ---
 

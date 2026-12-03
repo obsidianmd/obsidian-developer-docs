@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownView.currentMode"
+description: "The currentMode property of the MarkdownView class."
 cssclasses: hide-title
 ---
 

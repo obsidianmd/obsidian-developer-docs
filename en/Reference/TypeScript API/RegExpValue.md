@@ -1,5 +1,6 @@
 ---
 aliases: "RegExpValue"
+description: "Value wrapping a RegExp pattern."
 cssclasses: hide-title
 ---
 

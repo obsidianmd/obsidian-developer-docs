@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceLeaf.loadIfDeferred"
+description: "If this view is currently deferred, load it and await that it has fully loaded."
 cssclasses: hide-title
 ---
 

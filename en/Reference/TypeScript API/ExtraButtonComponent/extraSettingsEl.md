@@ -1,5 +1,6 @@
 ---
 aliases: "ExtraButtonComponent.extraSettingsEl"
+description: "The extraSettingsEl property of the ExtraButtonComponent class."
 cssclasses: hide-title
 ---
 

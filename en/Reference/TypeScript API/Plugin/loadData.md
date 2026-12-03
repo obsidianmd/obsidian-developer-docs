@@ -1,5 +1,6 @@
 ---
 aliases: "Plugin.loadData"
+description: "Load settings data from disk."
 cssclasses: hide-title
 ---
 

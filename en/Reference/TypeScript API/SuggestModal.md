@@ -1,5 +1,6 @@
 ---
 aliases: "SuggestModal"
+description: "The SuggestModal class in the Obsidian API."
 cssclasses: hide-title
 ---
 

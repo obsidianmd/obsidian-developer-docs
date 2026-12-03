@@ -1,5 +1,6 @@
 ---
 aliases: "Command.name"
+description: "Human friendly name for searching."
 cssclasses: hide-title
 ---
 

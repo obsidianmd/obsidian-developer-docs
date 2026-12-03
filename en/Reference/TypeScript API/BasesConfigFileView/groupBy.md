@@ -1,5 +1,6 @@
 ---
 aliases: "BasesConfigFileView.groupBy"
+description: "Configuration for grouping the results of this view."
 cssclasses: hide-title
 ---
 

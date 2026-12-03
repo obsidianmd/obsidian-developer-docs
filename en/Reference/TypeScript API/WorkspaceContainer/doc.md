@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceContainer.doc"
+description: "The doc property of the WorkspaceContainer class."
 cssclasses: hide-title
 ---
 

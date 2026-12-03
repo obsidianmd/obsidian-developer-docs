@@ -1,5 +1,6 @@
 ---
 aliases: "EditorScrollInfo.top"
+description: "The top property of the EditorScrollInfo interface."
 cssclasses: hide-title
 ---
 

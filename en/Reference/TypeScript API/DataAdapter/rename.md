@@ -1,5 +1,6 @@
 ---
 aliases: "DataAdapter.rename"
+description: "Rename a file or folder."
 cssclasses: hide-title
 ---
 

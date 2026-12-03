@@ -1,5 +1,6 @@
 ---
 aliases: "Command.checkCallback"
+description: "Complex callback, overrides the simple callback."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "ExtraButtonComponent.setDisabled"
+description: "The setDisabled() method of the ExtraButtonComponent class."
 cssclasses: hide-title
 ---
 
