@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style the Canvas core plugin, such as the canvas background, the dot pattern, and the canvas colors.
 ---
 
 This page lists CSS variables used by the [Canvas](https://help.obsidian.md/Plugins/Canvas) plugin.

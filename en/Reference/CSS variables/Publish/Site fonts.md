@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: Load remote fonts on an Obsidian Publish site with @import or @font-face, and set them with the font CSS variables.
 ---
 To load remote fonts we recommend using CSS with `@import` or defining your fonts with `@font-face` and an absolute URL. [Learn more.](https://css-tricks.com/snippets/css/using-font-face-in-css/)
 

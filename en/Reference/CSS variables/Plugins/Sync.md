@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style the Sync core plugin, namely the colors of the user avatars.
 ---
 
 This page lists CSS variables used by the [Sync](https://help.obsidian.md/Obsidian+Sync) plugin.

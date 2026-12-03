@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style the Properties editor for frontmatter, including the properties container and each property.
 ---
 This page lists CSS variables for [Properties](https://help.obsidian.md/Editing+and+formatting/Properties), the YAML metadata editor for frontmatter. See also [[Checkbox]], [[Text input]] and [[Multi-select]] for variables related to the input types.
 

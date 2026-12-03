@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style dialogs, the smaller modals Obsidian mostly uses for confirmation, such as their width and maximum height.
 ---
 
 This page lists CSS variables for dialogs. A dialog is a smaller modal that's primarily used for confirmation.

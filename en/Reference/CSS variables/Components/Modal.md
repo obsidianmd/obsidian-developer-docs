@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style modals, such as the settings window and dialogs, including their background, width, and height.
 ---
 
 This page lists CSS variables for modals, such as the settings window and [[Dialog|dialogs]].

@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style the window frame and the title bar, such as the title bar background and border.
 ---
 
 This page lists CSS variables for the window frame, including the title bar.

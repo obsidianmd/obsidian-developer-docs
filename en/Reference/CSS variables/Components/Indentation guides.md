@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style indentation guides, the lines that show the nesting level of lists, such as their width and color.
 ---
 This page lists CSS variables for indentation guides. Indentation guides visualize the indentation level in nested lists.
 

@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style embedded files, such as their maximum height, background, and border.
 ---
 
 This page lists CSS variables for [embedded files](https://help.obsidian.md/Linking+notes+and+files/Embedding+files).

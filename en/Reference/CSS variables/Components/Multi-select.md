@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style multi-select inputs and their pills, such as the ones in list properties.
 ---
 
 This page lists CSS variables for multi-select inputs. For example, used in List type [[Properties]].

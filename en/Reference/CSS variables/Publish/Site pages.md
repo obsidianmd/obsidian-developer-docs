@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style the pages of an Obsidian Publish site, such as the page width, the padding, and the page title.
 ---
 This page lists CSS variables used for Obsidian Publish pages.
 

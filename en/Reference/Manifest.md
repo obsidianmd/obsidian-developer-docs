@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: The schema of manifest.json, with the properties every plugin and theme uses and the ones only plugins use.
 ---
 
 This page describes the schema for the manifest, `manifest.json`.

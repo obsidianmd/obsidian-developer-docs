@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style slider controls, such as the size and border of the slider thumb.
 ---
 
 This page lists CSS variables for slider controls.

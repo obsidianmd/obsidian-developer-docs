@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style checkboxes and the text of task list items, such as their size, radius, and colors.
 ---
 This page lists CSS variables for checkboxes and text inside of task lists.
 

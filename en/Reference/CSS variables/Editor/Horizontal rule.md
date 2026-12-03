@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style horizontal rules, namely their color and thickness.
 ---
 
 This page lists CSS variables for horizontal rules.

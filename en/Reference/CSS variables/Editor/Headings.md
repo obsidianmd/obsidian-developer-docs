@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style headings one to six, such as their color, font, size, and spacing.
 ---
 
 This page lists CSS variables for headings.

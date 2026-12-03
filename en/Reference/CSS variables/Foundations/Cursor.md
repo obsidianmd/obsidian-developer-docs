@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables for the cursor Obsidian shows on interactive elements and links, which follows operating system conventions.
 ---
 
 Obsidian follows operating system conventions for cursors, which means interactive elements use the arrow cursor instead of the pointer cursor.

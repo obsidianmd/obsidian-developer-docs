@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style the ribbon, such as its background, width, and padding.
 ---
 
 This page lists CSS variables for the [Ribbon](https://help.obsidian.md/User+interface/Workspace/Ribbon).

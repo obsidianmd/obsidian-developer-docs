@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style the custom scrollbars Obsidian uses on Windows and Linux.
 ---
 
 This page lists CSS variables for non-native scrollbars.

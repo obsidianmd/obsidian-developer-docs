@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style the Search core plugin, such as its search icon and clear button.
 ---
 
 This page lists CSS variables used by the [Search](https://help.obsidian.md/Plugins/Search) plugin.

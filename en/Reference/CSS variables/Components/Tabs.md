@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style tabs and stacked tabs, such as the active tab background and the tab text colors.
 ---
 
 This page lists CSS variables for tabs.

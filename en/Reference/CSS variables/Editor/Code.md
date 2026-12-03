@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style code, such as its background and size, including the colors for syntax highlighting.
 ---
 
 This page lists CSS variables for code.

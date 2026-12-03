@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables for the corner radiuses Obsidian applies to UI elements, from small to extra large.
 ---
 
 Radiuses define the rounded corners for UI elements.
