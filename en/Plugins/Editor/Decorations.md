@@ -55,18 +55,19 @@ Both implementations share the same core logic:
 
 Widgets are custom HTML elements that you can add to the editor. You can either insert a widget at a specific position in the document, or replace a piece of content with a widget.
 
-The following example defines a widget that returns an HTML element, `<span>👉</span>`. You'll use this widget later on.
+The following example defines a widget that returns an HTML element, `<span>👉</span>`. CodeMirror passes the editor view to `toDOM()`, and the widget uses it to move the cursor to the list item when you click the emoji. You'll use this widget later on.
 
 ```ts
 import { EditorView, WidgetType } from '@codemirror/view';
 
 export class EmojiWidget extends WidgetType {
   toDOM(view: EditorView): HTMLElement {
-    const div = document.createElement('span');
-
-    div.innerText = '👉';
-
-    return div;
+    return createSpan({ text: '👉' }, (span) => {
+      span.addEventListener('click', () => {
+        view.dispatch({ selection: { anchor: view.posAtDOM(span) } });
+        view.focus();
+      });
+    });
   }
 }
 ```
