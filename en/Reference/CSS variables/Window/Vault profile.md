@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+permalink: css/vault-profile
 ---
 
 This page lists CSS variables for the **Vault profile** component, in the bottom of the primary sidebar.

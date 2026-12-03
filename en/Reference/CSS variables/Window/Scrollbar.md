@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+permalink: css/scrollbar
 ---
 
 This page lists CSS variables for non-native scrollbars.

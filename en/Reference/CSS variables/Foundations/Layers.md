@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+permalink: css/layers
 ---
 
 Layers define the depth, or z-index, of an element.

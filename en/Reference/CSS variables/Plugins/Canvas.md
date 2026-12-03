@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+permalink: css/canvas
 ---
 
 This page lists CSS variables used by the [Canvas](https://help.obsidian.md/Plugins/Canvas) plugin.

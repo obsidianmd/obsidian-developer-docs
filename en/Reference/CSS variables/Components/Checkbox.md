@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+permalink: css/checkbox
 ---
 This page lists CSS variables for checkboxes and text inside of task lists.
 

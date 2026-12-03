@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+permalink: css/window-frame
 ---
 
 This page lists CSS variables for the window frame, including the title bar.

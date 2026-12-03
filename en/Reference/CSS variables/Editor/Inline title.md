@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+permalink: css/inline-title
 ---
 
 This page lists CSS variables for inline titles.

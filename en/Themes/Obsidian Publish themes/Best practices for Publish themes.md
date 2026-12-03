@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+permalink: themes/publish/best-practices
 ---
 
 ### Obsidian App and Obsidian Publish are different contexts

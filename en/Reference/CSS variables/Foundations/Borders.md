@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+permalink: css/borders
 ---
 
 Border thicknesses applied to UI elements. 

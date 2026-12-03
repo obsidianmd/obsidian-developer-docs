@@ -1,3 +1,6 @@
+---
+permalink: plugins/editor/state-management
+---
 This page aims to give an introduction to state management for [[Editor extensions|editor extensions]].
 
 > [!note]

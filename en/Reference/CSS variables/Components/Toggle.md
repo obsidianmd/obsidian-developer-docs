@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+permalink: css/toggle
 ---
 
 This page lists CSS variables toggles.

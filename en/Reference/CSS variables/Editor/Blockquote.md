@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+permalink: css/blockquote
 ---
 
 This page lists CSS variables for blockquotes.

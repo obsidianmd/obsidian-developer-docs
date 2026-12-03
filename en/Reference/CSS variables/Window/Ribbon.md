@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+permalink: css/ribbon
 ---
 
 This page lists CSS variables for the [Ribbon](https://help.obsidian.md/User+interface/Workspace/Ribbon).

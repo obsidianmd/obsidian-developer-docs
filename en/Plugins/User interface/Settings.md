@@ -1,3 +1,6 @@
+---
+permalink: plugins/ui/settings
+---
 If you want users to be able to configure parts of your plugin themselves, you can expose them as _settings_.
 
 In this guide, you'll learn how you can create a settings page like this 👇

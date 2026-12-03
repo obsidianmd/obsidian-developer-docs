@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+permalink: css/publish/components
 ---
 
 This page lists CSS variables used for Obsidian Publish site components.

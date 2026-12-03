@@ -1,3 +1,6 @@
+---
+permalink: plugins/editor/view-plugins
+---
 A view plugin is an [[Editor extensions|editor extension]] that gives you access to the editor [[Viewport]].
 
 > [!note]

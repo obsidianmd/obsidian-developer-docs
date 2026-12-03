@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+permalink: css/navigation
 ---
 
 This page lists CSS variables for navigational items, such as files and folders in [[File explorer]].

@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+permalink: css/sync
 ---
 
 This page lists CSS variables used by the [Sync](https://help.obsidian.md/Obsidian+Sync) plugin.

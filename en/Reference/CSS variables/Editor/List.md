@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+permalink: css/list
 ---
 This page lists CSS variables for ordered and unordered lists.
 

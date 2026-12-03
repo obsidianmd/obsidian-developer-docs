@@ -1,3 +1,6 @@
+---
+permalink: plugins/ui/commands
+---
 Commands are actions that the user can invoke from the [Command Palette](https://help.obsidian.md/Plugins/Command+palette) or by using a hot key.
 
 ![[command.png]]

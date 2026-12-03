@@ -1,3 +1,6 @@
+---
+permalink: themes/publish
+---
 Obsidian Publish gives you several options for customizing how your Publish site looks.
 
 Obsidian Publish allows you to customize the look of your site using CSS.

@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+permalink: css/slider
 ---
 
 This page lists CSS variables for slider controls.

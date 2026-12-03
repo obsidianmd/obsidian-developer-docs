@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+permalink: css/popover
 ---
 
 This page lists CSS variables for popovers and file previews.

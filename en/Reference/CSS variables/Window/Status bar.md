@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+permalink: css/status-bar
 ---
 
 This page lists CSS variables for the [Status bar](https://help.obsidian.md/User+interface/Workspace/Status+bar).

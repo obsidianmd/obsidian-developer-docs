@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+permalink: css/horizontal-rule
 ---
 
 This page lists CSS variables for horizontal rules.

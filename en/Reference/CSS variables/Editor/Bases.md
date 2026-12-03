@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+permalink: css/bases
 ---
 This page lists CSS variables for [Bases](https://help.obsidian.md/bases). See also [[Properties]], [[Checkbox]], [[Text input]] and [[Multi-select]] for variables related to properties and input types.
 

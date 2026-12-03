@@ -1,3 +1,6 @@
+---
+permalink: themes/guidelines
+---
 This page lists our recommendations for building themes that are both reliable and maintainable. By following these guidelines, you can minimize the maintenance work to keep your theme updated with future versions of Obsidian.
 
 For more information about general guidelines for developers, refer to [[Developer policies]].

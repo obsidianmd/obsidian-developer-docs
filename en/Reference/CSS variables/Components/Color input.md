@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+permalink: css/color-input
 ---
 
 This page lists CSS variables for color inputs, such as the accent color picker.

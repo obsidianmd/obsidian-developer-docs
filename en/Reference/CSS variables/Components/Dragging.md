@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+permalink: css/dragging
 ---
 Obsidian displays dragging affordances while the user drag files or tabs.
 

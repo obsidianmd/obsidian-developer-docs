@@ -1,3 +1,6 @@
+---
+permalink: themes/build
+---
 In this tutorial, you'll learn how to start developing a theme for Obsidian. Themes let you customize how Obsidian looks and feels, using CSS.
 
 ## What you'll learn

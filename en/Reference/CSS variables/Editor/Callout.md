@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+permalink: css/callout
 ---
 
 This page lists CSS variables for [Callouts](https://help.obsidian.md/Editing+and+formatting/Callouts).

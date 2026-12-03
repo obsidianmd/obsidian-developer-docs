@@ -1,3 +1,6 @@
+---
+permalink: plugins/ui/context-menus
+---
 If you want to open up a context menu, use [[Menu|Menu]]:
 
 ```ts

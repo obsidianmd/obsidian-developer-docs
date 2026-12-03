@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+permalink: css/table
 ---
 
 This page lists CSS variables for tables.

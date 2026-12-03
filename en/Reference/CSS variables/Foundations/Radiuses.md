@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+permalink: css/radiuses
 ---
 
 Radiuses define the rounded corners for UI elements.

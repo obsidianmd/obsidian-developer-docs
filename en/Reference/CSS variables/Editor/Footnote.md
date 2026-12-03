@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+permalink: css/footnote
 ---
 
 This page lists CSS variables for footnotes.

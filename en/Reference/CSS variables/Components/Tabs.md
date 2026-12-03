@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+permalink: css/tabs
 ---
 
 This page lists CSS variables for tabs.

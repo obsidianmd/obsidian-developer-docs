@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+permalink: css/typography
 ---
 ## Fonts
 

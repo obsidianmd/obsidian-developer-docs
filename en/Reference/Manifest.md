@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+permalink: manifest
 ---
 
 This page describes the schema for the manifest, `manifest.json`.

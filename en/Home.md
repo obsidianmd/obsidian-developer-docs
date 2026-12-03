@@ -1,5 +1,6 @@
 ---
 cssclasses: hide-title
+permalink: /
 ---
 
 # Obsidian Developer Docs

@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+permalink: css/block
 ---
 
 This page lists CSS variables for rendered blocks in Live Preview.

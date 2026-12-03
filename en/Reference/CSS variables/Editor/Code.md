@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+permalink: css/code
 ---
 
 This page lists CSS variables for code.

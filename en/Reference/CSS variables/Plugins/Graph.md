@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+permalink: css/graph
 ---
 
 This page lists CSS variables used by the [Graph view](https://help.obsidian.md/Plugins/Graph+view) plugin.

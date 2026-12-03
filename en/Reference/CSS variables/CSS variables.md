@@ -1,3 +1,6 @@
+---
+permalink: css
+---
 ### Foundations
 
 Abstracted variables for colors, spacing, typography and more

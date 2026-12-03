@@ -1,3 +1,6 @@
+---
+permalink: themes/github-actions
+---
 Manually releasing your theme can be time-consuming and error-prone. In this guide, you'll configure your theme to use [GitHub Actions](https://github.com/features/actions) to automatically create a release when you create a new tag.
 
 1. In the root directory of your theme, create a file called `release.yml` under `.github/workflows` with the following content:

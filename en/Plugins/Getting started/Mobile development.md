@@ -1,3 +1,6 @@
+---
+permalink: plugins/mobile
+---
 Learn how you can develop your plugin for mobile devices.
 
 ## Emulate mobile device on desktop

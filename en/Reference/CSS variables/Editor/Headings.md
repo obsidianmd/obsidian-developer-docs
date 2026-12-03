@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+permalink: css/headings
 ---
 
 This page lists CSS variables for headings.

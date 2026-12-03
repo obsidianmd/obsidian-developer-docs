@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+permalink: css/file
 ---
 
 This page lists CSS variables for open files in the editor.

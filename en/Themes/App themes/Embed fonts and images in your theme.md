@@ -1,3 +1,6 @@
+---
+permalink: themes/embed-assets
+---
 Learn how to include assets, such as fonts and images, in your theme.
 
 > [!warning] Loading remote content

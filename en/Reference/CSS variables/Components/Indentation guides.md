@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+permalink: css/indentation-guides
 ---
 This page lists CSS variables for indentation guides. Indentation guides visualize the indentation level in nested lists.
 

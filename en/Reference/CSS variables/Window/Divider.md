@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+permalink: css/divider
 ---
 This page lists CSS variables for dividers and resize handles between sidebars, tabs, and split panes.
 

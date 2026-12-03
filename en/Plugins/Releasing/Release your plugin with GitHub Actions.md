@@ -1,3 +1,6 @@
+---
+permalink: plugins/releasing/github-actions
+---
 Manually releasing your plugin can be time-consuming and error-prone. In this guide, you'll configure your plugin to use [GitHub Actions](https://github.com/features/actions) to automatically create a release when you create a new tag.
 
 1. In the root directory of your plugin, create a file called `release.yml` under `.github/workflows` with the following content:

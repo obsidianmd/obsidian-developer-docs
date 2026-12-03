@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+permalink: css/icons
 ---
 
 Icons communicate messages at a glance, and draw attention to important information.

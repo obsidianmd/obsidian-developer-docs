@@ -1,3 +1,6 @@
+---
+permalink: plugins/releasing/guidelines
+---
 This page lists common review comments plugin authors get when submitting their plugin.
 
 While the guidelines on this page are recommendations, depending on their severity, we may still require you to address any violations.

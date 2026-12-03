@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+permalink: css/prompt
 ---
 
 This page lists CSS variables for prompts, such as the [Quick switcher](https://help.obsidian.md/Plugins/Quick+switcher) and [Command palette](https://help.obsidian.md/Plugins/Command+palette).

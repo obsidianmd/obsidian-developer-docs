@@ -1,3 +1,6 @@
+---
+permalink: plugins/anatomy
+---
 The [[Plugin|Plugin]] class defines the lifecycle of a plugin and exposes the operations available to all plugins:
 
 ```ts

@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+permalink: css/text-input
 ---
 
 This page lists CSS variables for text inputs.

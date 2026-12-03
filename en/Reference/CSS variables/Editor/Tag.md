@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+permalink: css/tag
 ---
 
 This page lists CSS variables for tags.

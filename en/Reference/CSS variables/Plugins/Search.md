@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+permalink: css/search
 ---
 
 This page lists CSS variables used by the [Search](https://help.obsidian.md/Plugins/Search) plugin.

@@ -1,3 +1,6 @@
+---
+permalink: plugins/ui
+---
 This page gives you an overview of how to add or change the Obsidian user interface.
 
 You can see some of the user interface components when you first open Obsidian.

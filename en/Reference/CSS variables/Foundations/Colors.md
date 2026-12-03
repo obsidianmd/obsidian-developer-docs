@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+permalink: css/colors
 ---
 
 The Obsidian color palette defines a range of colors used in the app.

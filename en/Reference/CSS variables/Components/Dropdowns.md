@@ -1,6 +1,7 @@
 ---
 cssclasses:
   - reference
+permalink: css/dropdowns
 ---
 This page lists CSS variables for dropdowns and `select` elements.
 

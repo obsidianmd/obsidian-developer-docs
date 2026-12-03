@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+permalink: css/link
 ---
 This page lists CSS variables for links.
 

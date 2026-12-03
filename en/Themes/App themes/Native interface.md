@@ -1,3 +1,6 @@
+---
+permalink: themes/native-interface
+---
 Starting in Obsidian 1.16.0, mobile apps on iPhone and Android 12+ phones render navigation bars, buttons, menus, alerts, sheets, notices, search fields, and the formatting keyboard natively. Users can turn this off in **Settings** → **Interface** → **Native interface**.
 
 Because native controls render outside the web view, CSS rules targeting DOM elements such as `.mobile-navbar`, `.menu`, or `.notice` won't style them. Instead, Obsidian reads specific [[CSS variables]] and computed styles from your theme and applies them to the native UI.

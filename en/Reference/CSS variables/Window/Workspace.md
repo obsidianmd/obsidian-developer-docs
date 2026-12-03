@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+permalink: css/workspace
 ---
 
 This page lists CSS variables the workspace.

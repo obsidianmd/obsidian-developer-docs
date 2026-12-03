@@ -1,3 +1,6 @@
+---
+permalink: plugins/react
+---
 In this guide, you'll configure your plugin to use [React](https://react.dev/). It assumes that you already have a plugin with a [[Views|custom view]] that you want to convert to use React.
 
 While you don't need to use a separate framework to build a plugin, there are a few reasons why you'd want to use React:

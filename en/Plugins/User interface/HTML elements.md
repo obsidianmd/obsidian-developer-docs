@@ -1,3 +1,6 @@
+---
+permalink: plugins/ui/html-elements
+---
 Several components in the Obsidian API, such as the [[Settings]], expose _container elements_:
 
 ```ts

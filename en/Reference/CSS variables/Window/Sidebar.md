@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+permalink: css/sidebar
 ---
 
 This page lists CSS variables for the [Sidebar](https://help.obsidian.md/User+interface/Workspace/Sidebar).

@@ -1,3 +1,6 @@
+---
+permalink: plugins/ui/modals
+---
 Modals display information and accept user input. To create a modal, create a class that extends [[Reference/TypeScript API/Modal|Modal]]:
 
 ```ts
