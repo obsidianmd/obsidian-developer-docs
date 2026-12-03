@@ -1,5 +1,6 @@
 ---
 permalink: plugins/guides/bases-view
+description: Create a custom Bases view with the Obsidian API, register it, add configuration options, and display the entries of a base as a list.
 ---
 Bases is a core plugin in Obsidian which display dynamic views of your notes as tables, cards, lists, and more. If you're unfamiliar with Bases, please read about them in the [help docs](https://help.obsidian.md/bases) before getting started.
 

@@ -2,6 +2,7 @@
 permalink: plugins/guides/secret-storage
 aliases:
   - SecretStorage and SecretComponent
+description: Store API keys and tokens with SecretStorage instead of data.json, and let users pick a secret in your settings tab with SecretComponent.
 ---
 [[SecretStorage]] provides a secure way to store and manage sensitive data like API keys and tokens in Obsidian plugins. Instead of storing secrets directly in your plugin's `data.json` file, SecretStorage offers a centralized key-value store that allows users to share secrets across multiple plugins.
 

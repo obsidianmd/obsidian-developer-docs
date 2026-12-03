@@ -1,3 +1,6 @@
+---
+description: Add your own items to the status bar with addStatusBarItem(), which desktop supports and mobile doesn't.
+---
 To create a new block in the status bar, call the [[addStatusBarItem|addStatusBarItem()]] in the `onload()` method. The `addStatusBarItem()` method returns an [[HTML elements|HTML element]] that you can add your own elements to.
 
 > [!caution] Obsidian mobile

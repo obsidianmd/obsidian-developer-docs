@@ -2,6 +2,7 @@
 aliases:
   - Plugins/Guides/Understanding+deferred+views
 permalink: plugins/guides/defer-views
+description: Since Obsidian 1.7.2, views load as DeferredView until they are shown. Learn what this changes for your plugin and how to handle it.
 ---
 As of Obsidian v1.7.2, When Obsidian loads, all views are created as instances of **DeferredView**. Once a view is visible on screen (i.e. the tab is selected within its containing tab group), the `leaf` will rerender and the view will be switched out to the correct `View` instance.
 

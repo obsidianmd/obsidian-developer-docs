@@ -1,3 +1,6 @@
+---
+description: The Plugin class and a plugin's lifecycle, from onload() to onunload(), and the operations every plugin can use.
+---
 The [[Plugin|Plugin]] class defines the lifecycle of a plugin and exposes the operations available to all plugins:
 
 ```ts

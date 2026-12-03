@@ -1,3 +1,6 @@
+---
+description: Create a modal that displays information or accepts user input, and let users choose from a list of suggestions with SuggestModal.
+---
 Modals display information and accept user input. To create a modal, create a class that extends [[Reference/TypeScript API/Modal|Modal]]:
 
 ```ts

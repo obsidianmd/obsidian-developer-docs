@@ -1,3 +1,6 @@
+---
+description: Register commands that users run from the Command Palette or with a hotkey, including conditional commands and editor commands.
+---
 Commands are actions that the user can invoke from the [Command Palette](https://help.obsidian.md/Plugins/Command+palette) or by using a hot key.
 
 ![[command.png]]

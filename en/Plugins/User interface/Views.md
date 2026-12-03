@@ -1,3 +1,6 @@
+---
+description: Create a custom view by extending ItemView, register it with registerView(), and open it in a workspace leaf.
+---
 Views determine how Obsidian displays content. The file explorer, graph view, and the Markdown view are all examples of views, but you can also create your own custom views that display content in a way that makes sense for your plugin.
 
 To create a custom view, create a class that extends the [[ItemView|ItemView]] interface:
