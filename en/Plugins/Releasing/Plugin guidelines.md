@@ -326,13 +326,13 @@ To make it easy for users to modify the styling of your plugin you should use CS
 **Do** this instead:
 
 ```ts
-const el = containerEl.createDiv({cls: 'warning-container'});
+const el = containerEl.createDiv({cls: 'my-plugin-warning-container'});
 ```
 
  In the plugins CSS add the following:
 
 ```css
-.warning-container {
+.my-plugin-warning-container {
 	color: var(--text-normal);
 	background-color: var(--background-modifier-error);
 }
