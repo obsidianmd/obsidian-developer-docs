@@ -889,10 +889,10 @@ export class PublishDateModal extends Modal {
     this.setTitle('Publish date');
 
     let date = '';
-    let dateSetting = new Setting(this.contentEl).setName('Date');
+    const dateSetting = new Setting(this.contentEl).setName('Date');
 
-    let validate = () => {
-      let isValid = /^\d{4}-\d{2}-\d{2}$/.test(date);
+    const validate = () => {
+      const isValid = /^\d{4}-\d{2}-\d{2}$/.test(date);
       dateSetting.setErrorMessage(isValid ? null : 'Enter a date as YYYY-MM-DD.');
       return isValid;
     };
