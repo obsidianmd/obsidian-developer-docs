@@ -396,7 +396,7 @@ interface MySettings {
 
 function getPath(obj: Record<string, unknown>, path: string): unknown {
   let cursor: unknown = obj;
-  for (let part of path.split('.')) {
+  for (const part of path.split('.')) {
     if (cursor === null || typeof cursor !== 'object') return undefined;
     cursor = (cursor as Record<string, unknown>)[part];
   }
@@ -404,10 +404,10 @@ function getPath(obj: Record<string, unknown>, path: string): unknown {
 }
 
 function setPath(obj: Record<string, unknown>, path: string, value: unknown): void {
-  let parts = path.split('.');
-  let last = parts.pop()!;
+  const parts = path.split('.');
+  const last = parts.pop()!;
   let cursor: Record<string, unknown> = obj;
-  for (let part of parts) {
+  for (const part of parts) {
     let next = cursor[part];
     if (next === null || typeof next !== 'object') {
       next = {};
@@ -482,7 +482,7 @@ export class MySettingTab extends PluginSettingTab {
     super(app, plugin);
     this.plugin = plugin;
 
-    let refresh = debounce(() => this.update(), 200, true);
+    const refresh = debounce(() => this.update(), 200, true);
     plugin.registerEvent(this.app.vault.on('create', refresh));
     plugin.registerEvent(this.app.vault.on('delete', refresh));
     plugin.registerEvent(this.app.vault.on('rename', refresh));
@@ -528,8 +528,8 @@ For settings where the user adds, removes, or reorders rows of the same kind (wa
     action: () => this.openAddFolderModal(),
   },
   onReorder: async (oldIndex, newIndex) => {
-    let folders = this.plugin.settings.folders;
-    let [moved] = folders.splice(oldIndex, 1);
+    const folders = this.plugin.settings.folders;
+    const [moved] = folders.splice(oldIndex, 1);
     folders.splice(newIndex, 0, moved);
     await this.plugin.saveData(this.plugin.settings);
   },
@@ -591,9 +591,9 @@ The `index` matches the row's live position, so the action stays correct even af
 When new entries need a multi-field input or validation beyond a single inline text field, open a [[Modals|Modal]] from `addItem.action`. The same affordance covers both platforms: `addItem` already renders a desktop button and a mobile row from one definition.
 
 ```ts
-let values: string[] = this.plugin.settings.entries ?? [];
+const values: string[] = this.plugin.settings.entries ?? [];
 
-let openAddForm = () => {
+const openAddForm = () => {
   new AddEntryModal(this.app, values, (entry) => {
     values.push(entry);
     this.plugin.settings.entries = values;
@@ -674,7 +674,7 @@ class StatusPage extends SettingPage {
   display() {
     this.containerEl.empty();
 
-    let stats = this.plugin.computeStats();
+    const stats = this.plugin.computeStats();
     this.containerEl.createEl('h3', { text: `${stats.totalEntries} entries` });
     this.containerEl.createEl('p', { text: `Last sync: ${stats.lastSync}` });
 
@@ -753,8 +753,8 @@ If your `render` callback subscribes to something that outlives the DOM (a `Resi
 {
   name: 'Live preview',
   render: (setting) => {
-    let previewEl = setting.controlEl.createDiv('preview');
-    let observer = new ResizeObserver(() => {
+    const previewEl = setting.controlEl.createDiv('preview');
+    const observer = new ResizeObserver(() => {
       previewEl.setText(`${previewEl.clientWidth}px`);
     });
     observer.observe(previewEl);
@@ -868,7 +868,7 @@ export class ExampleSettingTab extends PluginSettingTab {
   }
 
   display(): void {
-    let { containerEl } = this;
+    const { containerEl } = this;
 
     containerEl.empty();
 
