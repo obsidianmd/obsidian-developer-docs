@@ -43,6 +43,7 @@ Obsidian reads each variable below from `body` using `getComputedStyle`, unless 
 | `--text-on-accent` | Icons on accent buttons when readable against `--interactive-accent` (otherwise Obsidian falls back to `--background-primary`), and active key text in the formatting keyboard. |
 | `--text-error` | Android destructive actions in menus and alerts. |
 | `--background-modifier-border` | Android dividers. |
+| `--glass-tint` | iOS tint for the glass Obsidian draws itself, such as the editing toolbar, find, search and notices. Defaults to `--background-primary` at 25% opacity. Set it to `transparent` for untinted glass. System menus, the header and the navigation bar keep the system glass. |
 | `--icon-color-active` | Active item in the editing toolbar, the command list, and the native search sheet. |
 | `--background-modifier-active-hover` | Background of an active editing toolbar button. |
 | `--background-modifier-cover` | Dimming overlay behind a sidebar web view. |
