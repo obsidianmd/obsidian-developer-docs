@@ -57,9 +57,20 @@ if (myElement instanceof HTMLElement) {
 
 }
 
+// Before Obsidian 1.16.0, the check above is false for an element created by a pop-out window.
+// If the minAppVersion of your plugin is lower than 1.16.0, use instanceOf() instead.
+if (myElement.instanceOf(HTMLElement)) {
+
+}
+
 element.on('click', '.my-css-class', (event) => {
     // Since Obsidian 1.16.0, this works correctly in pop-out windows
     if (event instanceof MouseEvent) {
+
+    }
+
+    // Before Obsidian 1.16.0, use this form for events from pop-out windows
+    if (event.instanceOf(MouseEvent)) {
 
     }
 });
