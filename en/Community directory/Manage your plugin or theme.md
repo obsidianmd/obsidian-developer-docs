@@ -52,7 +52,7 @@ Choose who to transfer the entry to, either an organization you belong to or som
 
 The new owner is credited as an author automatically, since edit rights move with ownership. If you'd rather not remain credited, select **Remove the previous owner's author credit** to exclude yourself from the entry's attribution instead.
 
-This transfers ownership within the community directory only. If you've moved the entry's repository to a different GitHub user, refer to [[Frequently asked questions#How do I transfer my plugin to a different GitHub user?|the FAQ]] instead.
+This transfers ownership within the community directory only. If you've moved the entry's repository to a different GitHub user, refer to [[Frequently asked questions#What happens when I rename my repository or transfer it to a different GitHub user?|the FAQ]] instead.
 
 ## Archive your entry
 
