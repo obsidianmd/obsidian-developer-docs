@@ -28,9 +28,15 @@ Be aware that changing the identifier resets all downloads for your plugin or th
 
 The **Owner** is whoever manages the entry, submits releases, and can transfer or delete it. **Attribution** just gives someone public credit on the listing. It doesn't grant edit permissions and never changes who owns the entry. For more information, refer to [[Manage your plugin or theme#Credit a contributor|Attribution]] and [[Manage your plugin or theme#Transfer ownership|Transfer ownership]].
 
-### How do I transfer my plugin to a different GitHub user?
+### What happens when I rename my repository or transfer it to a different GitHub user?
 
-This is different from [[Manage your plugin or theme#Transfer ownership|transferring ownership]] in the community directory. Only admins can transfer a plugin to a different GitHub location. Create a post in the `#community-directory` channel on [Discord](https://discord.com/channels/686053708261228577/1514299829474558013) that includes the new and old repository locations, and whether you've received permission from the original author.
+You don't need to do anything in the community directory. As long as GitHub redirects the old location, the directory follows the move the next time it refreshes the entry, which happens about once a day. It updates the repository link, the download links, and the listing. To pick up the move sooner, select **...** on the entry's management page, then select **Check for new releases**.
+
+If you transferred the repository to a different GitHub user or organization, the entry follows the repository. The new GitHub account is credited first on the listing. If that account is connected to a community profile, that profile becomes the Owner. If no profile is connected to it, as with a GitHub organization, the entry has no Owner until someone [[Set up and claim#Claim your plugins and themes|claims it]]. The Obsidian team also reviews the transfer, and new releases still go through the automated review.
+
+This is different from [[Manage your plugin or theme#Transfer ownership|transferring ownership]] in the community directory, which doesn't move the repository.
+
+If the entry still shows the old location a day after the move, create a post in the `#community-directory` channel on [Discord](https://discord.com/channels/686053708261228577/1514299829474558013) that includes the old and new repository locations.
 
 ### Can an organization own a plugin or theme?
 
