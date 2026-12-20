@@ -1,5 +1,6 @@
 ---
 aliases: "FileView.getDisplayText"
+description: "The getDisplayText() method of the FileView class."
 cssclasses: hide-title
 ---
 

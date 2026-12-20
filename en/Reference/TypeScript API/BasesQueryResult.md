@@ -1,5 +1,6 @@
 ---
 aliases: "BasesQueryResult"
+description: "The BasesQueryResult contains all of the available information from executing the bases query, applying filters, and evaluating formulas."
 cssclasses: hide-title
 ---
 

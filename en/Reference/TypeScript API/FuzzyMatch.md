@@ -1,5 +1,6 @@
 ---
 aliases: "FuzzyMatch"
+description: "The FuzzyMatch interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "Notice.noticeEl"
+description: "Deprecated. The noticeEl property of the Notice class."
 cssclasses: hide-title
 ---
 

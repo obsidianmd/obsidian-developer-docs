@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownRenderer.app"
+description: "The app property of the MarkdownRenderer class."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "Editor.getRange"
+description: "The getRange() method of the Editor class."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "Editor.scrollTo"
+description: "The scrollTo() method of the Editor class."
 cssclasses: hide-title
 ---
 

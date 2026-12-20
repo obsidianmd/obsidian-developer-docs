@@ -1,5 +1,6 @@
 ---
 aliases: "View.getIcon"
+description: "The getIcon() method of the View class."
 cssclasses: hide-title
 ---
 

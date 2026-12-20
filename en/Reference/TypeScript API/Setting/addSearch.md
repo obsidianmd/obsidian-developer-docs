@@ -1,5 +1,6 @@
 ---
 aliases: "Setting.addSearch"
+description: "The addSearch() method of the Setting class."
 cssclasses: hide-title
 ---
 

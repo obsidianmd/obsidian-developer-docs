@@ -1,5 +1,6 @@
 ---
 aliases: "Tasks.isEmpty"
+description: "The isEmpty() method of the Tasks class."
 cssclasses: hide-title
 ---
 

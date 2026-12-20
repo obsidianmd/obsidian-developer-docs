@@ -1,5 +1,6 @@
 ---
 aliases: "Setting.addTextArea"
+description: "The addTextArea() method of the Setting class."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "NullValue.toString"
+description: "The toString() method of the NullValue class."
 cssclasses: hide-title
 ---
 

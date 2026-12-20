@@ -1,5 +1,6 @@
 ---
 aliases: "PluginManifest"
+description: "Metadata about a Community plugin."
 cssclasses: hide-title
 ---
 

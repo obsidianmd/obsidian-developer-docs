@@ -1,5 +1,6 @@
 ---
 aliases: "PluginSettingTab"
+description: "Provides a unified interface for users to configure the plugin."
 cssclasses: hide-title
 ---
 

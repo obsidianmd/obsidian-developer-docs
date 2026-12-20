@@ -1,5 +1,6 @@
 ---
 aliases: "EditorRangeOrCaret"
+description: "The EditorRangeOrCaret interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

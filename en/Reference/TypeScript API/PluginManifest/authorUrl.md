@@ -1,5 +1,6 @@
 ---
 aliases: "PluginManifest.authorUrl"
+description: "A URL to the author's website."
 cssclasses: hide-title
 ---
 

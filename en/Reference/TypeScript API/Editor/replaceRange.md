@@ -1,5 +1,6 @@
 ---
 aliases: "Editor.replaceRange"
+description: "The replaceRange() method of the Editor class."
 cssclasses: hide-title
 ---
 

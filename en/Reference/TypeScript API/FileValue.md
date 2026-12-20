@@ -1,5 +1,6 @@
 ---
 aliases: "FileValue"
+description: "Value wrapping a file in Obsidian."
 cssclasses: hide-title
 ---
 

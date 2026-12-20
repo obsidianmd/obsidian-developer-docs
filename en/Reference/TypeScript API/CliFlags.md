@@ -1,5 +1,6 @@
 ---
 aliases: "CliFlags"
+description: "The CliFlags type in the Obsidian API."
 cssclasses: hide-title
 ---
 

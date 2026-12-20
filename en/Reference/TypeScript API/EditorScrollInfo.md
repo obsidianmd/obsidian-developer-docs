@@ -1,5 +1,6 @@
 ---
 aliases: "EditorScrollInfo"
+description: "The EditorScrollInfo interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "PopoverSuggest.open"
+description: "The open() method of the PopoverSuggest class."
 cssclasses: hide-title
 ---
 

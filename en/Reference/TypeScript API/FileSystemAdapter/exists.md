@@ -1,5 +1,6 @@
 ---
 aliases: "FileSystemAdapter.exists"
+description: "The exists() method of the FileSystemAdapter class."
 cssclasses: hide-title
 ---
 

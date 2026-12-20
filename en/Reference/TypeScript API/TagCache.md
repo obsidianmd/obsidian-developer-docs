@@ -1,5 +1,6 @@
 ---
 aliases: "TagCache"
+description: "The TagCache interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

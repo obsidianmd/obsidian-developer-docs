@@ -1,5 +1,6 @@
 ---
 aliases: "resolveSubpath"
+description: "Resolve the given subpath to a reference in the MetadataCache."
 cssclasses: hide-title
 ---
 

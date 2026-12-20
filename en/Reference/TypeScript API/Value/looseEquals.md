@@ -1,5 +1,6 @@
 ---
 aliases: "Value.looseEquals"
+description: "The looseEquals() method of the Value class."
 cssclasses: hide-title
 ---
 

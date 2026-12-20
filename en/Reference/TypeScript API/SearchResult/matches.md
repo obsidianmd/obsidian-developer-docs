@@ -1,5 +1,6 @@
 ---
 aliases: "SearchResult.matches"
+description: "The matches property of the SearchResult interface."
 cssclasses: hide-title
 ---
 

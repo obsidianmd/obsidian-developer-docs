@@ -1,5 +1,6 @@
 ---
 aliases: "FootnoteRefCache"
+description: "The FootnoteRefCache interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

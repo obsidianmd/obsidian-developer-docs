@@ -1,5 +1,6 @@
 ---
 aliases: "BlockSubpathResult.block"
+description: "The block property of the BlockSubpathResult interface."
 cssclasses: hide-title
 ---
 

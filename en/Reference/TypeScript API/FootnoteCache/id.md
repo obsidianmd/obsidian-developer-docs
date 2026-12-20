@@ -1,5 +1,6 @@
 ---
 aliases: "FootnoteCache.id"
+description: "The id property of the FootnoteCache interface."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "TFile.basename"
+description: "The basename property of the TFile class."
 cssclasses: hide-title
 ---
 

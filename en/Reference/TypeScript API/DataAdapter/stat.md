@@ -1,5 +1,6 @@
 ---
 aliases: "DataAdapter.stat"
+description: "Retrieve metadata about the given file/folder."
 cssclasses: hide-title
 ---
 

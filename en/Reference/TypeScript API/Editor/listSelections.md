@@ -1,5 +1,6 @@
 ---
 aliases: "Editor.listSelections"
+description: "The listSelections() method of the Editor class."
 cssclasses: hide-title
 ---
 

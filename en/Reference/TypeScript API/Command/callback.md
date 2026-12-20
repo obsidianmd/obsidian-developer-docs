@@ -1,5 +1,6 @@
 ---
 aliases: "Command.callback"
+description: "Simple callback, triggered globally."
 cssclasses: hide-title
 ---
 

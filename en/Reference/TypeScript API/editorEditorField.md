@@ -1,5 +1,6 @@
 ---
 aliases: "editorEditorField"
+description: "Use this StateField to get a reference to the EditorView."
 cssclasses: hide-title
 ---
 

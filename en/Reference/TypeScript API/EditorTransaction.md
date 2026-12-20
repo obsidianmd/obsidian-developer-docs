@@ -1,5 +1,6 @@
 ---
 aliases: "EditorTransaction"
+description: "The EditorTransaction interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "HeadingCache.heading"
+description: "The heading property of the HeadingCache interface."
 cssclasses: hide-title
 ---
 

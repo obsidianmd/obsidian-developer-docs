@@ -1,5 +1,6 @@
 ---
 aliases: "View.onOpen"
+description: "The onOpen() method of the View class."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "SettingTab"
+description: "The SettingTab class in the Obsidian API."
 cssclasses: hide-title
 ---
 

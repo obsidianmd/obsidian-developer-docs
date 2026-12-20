@@ -1,5 +1,6 @@
 ---
 aliases: "MetadataCache.on('resolved')"
+description: "Called when all files has been resolved."
 cssclasses: hide-title
 ---
 

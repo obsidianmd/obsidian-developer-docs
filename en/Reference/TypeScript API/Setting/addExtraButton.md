@@ -1,5 +1,6 @@
 ---
 aliases: "Setting.addExtraButton"
+description: "The addExtraButton() method of the Setting class."
 cssclasses: hide-title
 ---
 

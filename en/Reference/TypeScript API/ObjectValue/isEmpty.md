@@ -1,5 +1,6 @@
 ---
 aliases: "ObjectValue.isEmpty"
+description: "The isEmpty() method of the ObjectValue class."
 cssclasses: hide-title
 ---
 

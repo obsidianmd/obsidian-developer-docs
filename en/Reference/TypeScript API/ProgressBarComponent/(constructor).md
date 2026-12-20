@@ -1,5 +1,6 @@
 ---
 aliases: "ProgressBarComponent.(constructor)"
+description: "Constructs a new instance of the ProgressBarComponent class."
 cssclasses: hide-title
 ---
 

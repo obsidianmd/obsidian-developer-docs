@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownPostProcessorContext.sourcePath"
+description: "The path to the associated file."
 cssclasses: hide-title
 ---
 

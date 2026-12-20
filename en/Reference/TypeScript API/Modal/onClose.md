@@ -1,5 +1,6 @@
 ---
 aliases: "Modal.onClose"
+description: "The onClose() method of the Modal class."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "View.scope"
+description: "Assign an optional scope to your view to register hotkeys for when the view is in focus."
 cssclasses: hide-title
 ---
 

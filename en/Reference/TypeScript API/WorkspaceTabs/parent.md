@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceTabs.parent"
+description: "The parent property of the WorkspaceTabs class."
 cssclasses: hide-title
 ---
 

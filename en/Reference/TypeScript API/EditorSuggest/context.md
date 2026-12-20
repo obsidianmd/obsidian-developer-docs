@@ -1,5 +1,6 @@
 ---
 aliases: "EditorSuggest.context"
+description: "Current suggestion context, containing the result of onTrigger."
 cssclasses: hide-title
 ---
 

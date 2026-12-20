@@ -1,5 +1,6 @@
 ---
 aliases: "KeymapEventHandler.scope"
+description: "The scope property of the KeymapEventHandler interface."
 cssclasses: hide-title
 ---
 

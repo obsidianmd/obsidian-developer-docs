@@ -1,5 +1,6 @@
 ---
 aliases: "CapacitorAdapter.exists"
+description: "The exists() method of the CapacitorAdapter class."
 cssclasses: hide-title
 ---
 

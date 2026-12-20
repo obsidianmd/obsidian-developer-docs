@@ -1,5 +1,6 @@
 ---
 aliases: "Setting.setTooltip"
+description: "The setTooltip() method of the Setting class."
 cssclasses: hide-title
 ---
 

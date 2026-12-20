@@ -1,5 +1,6 @@
 ---
 aliases: "Editor.getSelection"
+description: "The getSelection() method of the Editor class."
 cssclasses: hide-title
 ---
 

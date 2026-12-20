@@ -1,5 +1,6 @@
 ---
 aliases: "View.onResize"
+description: "Called when the size of this view is changed."
 cssclasses: hide-title
 ---
 

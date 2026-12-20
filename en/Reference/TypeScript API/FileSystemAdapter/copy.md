@@ -1,5 +1,6 @@
 ---
 aliases: "FileSystemAdapter.copy"
+description: "The copy() method of the FileSystemAdapter class."
 cssclasses: hide-title
 ---
 

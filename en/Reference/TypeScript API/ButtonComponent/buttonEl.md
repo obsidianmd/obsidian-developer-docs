@@ -1,5 +1,6 @@
 ---
 aliases: "ButtonComponent.buttonEl"
+description: "The buttonEl property of the ButtonComponent class."
 cssclasses: hide-title
 ---
 

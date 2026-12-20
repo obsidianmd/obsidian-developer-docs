@@ -1,5 +1,6 @@
 ---
 aliases: "TextFileView.onLoadFile"
+description: "The onLoadFile() method of the TextFileView class."
 cssclasses: hide-title
 ---
 

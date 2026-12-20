@@ -1,5 +1,6 @@
 ---
 aliases: "Notice.setMessage"
+description: "Change the message of this notice."
 cssclasses: hide-title
 ---
 

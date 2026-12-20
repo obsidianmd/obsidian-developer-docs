@@ -1,5 +1,6 @@
 ---
 aliases: "SplitDirection"
+description: "The SplitDirection type in the Obsidian API."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "DropdownComponent.setDisabled"
+description: "The setDisabled() method of the DropdownComponent class."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "Editor.blur"
+description: "The blur() method of the Editor class."
 cssclasses: hide-title
 ---
 

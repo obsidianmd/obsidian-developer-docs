@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownView.previewMode"
+description: "The previewMode property of the MarkdownView class."
 cssclasses: hide-title
 ---
 

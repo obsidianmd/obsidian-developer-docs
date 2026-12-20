@@ -1,5 +1,6 @@
 ---
 aliases: "View.(constructor)"
+description: "The constructor of the View class."
 cssclasses: hide-title
 ---
 

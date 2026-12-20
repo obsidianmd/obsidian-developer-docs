@@ -1,5 +1,6 @@
 ---
 aliases: "NumberValue"
+description: "Value wrapping a number."
 cssclasses: hide-title
 ---
 

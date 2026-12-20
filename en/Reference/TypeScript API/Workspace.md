@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace"
+description: "The Workspace class in the Obsidian API."
 cssclasses: hide-title
 ---
 

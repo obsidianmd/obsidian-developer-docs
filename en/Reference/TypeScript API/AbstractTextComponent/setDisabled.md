@@ -1,5 +1,6 @@
 ---
 aliases: "AbstractTextComponent.setDisabled"
+description: "The setDisabled() method of the AbstractTextComponent class."
 cssclasses: hide-title
 ---
 

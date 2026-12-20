@@ -1,5 +1,6 @@
 ---
 aliases: "FootnoteSubpathResult.type"
+description: "The type property of the FootnoteSubpathResult interface."
 cssclasses: hide-title
 ---
 

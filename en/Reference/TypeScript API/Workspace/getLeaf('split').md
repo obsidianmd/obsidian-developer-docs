@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.getLeaf('split')"
+description: "Creates a new leaf in a leaf adjacent to the currently active leaf."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.rootSplit"
+description: "The rootSplit property of the Workspace class."
 cssclasses: hide-title
 ---
 

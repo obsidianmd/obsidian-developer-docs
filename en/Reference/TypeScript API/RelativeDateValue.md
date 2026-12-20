@@ -1,5 +1,6 @@
 ---
 aliases: "RelativeDateValue"
+description: "Value wrapping a Date."
 cssclasses: hide-title
 ---
 

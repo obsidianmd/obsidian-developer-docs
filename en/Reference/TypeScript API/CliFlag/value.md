@@ -1,5 +1,6 @@
 ---
 aliases: "CliFlag.value"
+description: "Value placeholder (e.g., '', '')."
 cssclasses: hide-title
 ---
 

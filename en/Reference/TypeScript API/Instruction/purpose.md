@@ -1,5 +1,6 @@
 ---
 aliases: "Instruction.purpose"
+description: "The purpose property of the Instruction interface."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "Reference"
+description: "Base interface for items that point to a different location."
 cssclasses: hide-title
 ---
 

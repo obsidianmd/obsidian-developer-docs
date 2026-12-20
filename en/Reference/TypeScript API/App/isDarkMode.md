@@ -1,5 +1,6 @@
 ---
 aliases: "App.isDarkMode"
+description: "The isDarkMode() method of the App class."
 cssclasses: hide-title
 ---
 

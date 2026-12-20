@@ -1,5 +1,6 @@
 ---
 aliases: "Vault.read"
+description: "Read a plaintext file that is stored inside the vault, directly from disk."
 cssclasses: hide-title
 ---
 

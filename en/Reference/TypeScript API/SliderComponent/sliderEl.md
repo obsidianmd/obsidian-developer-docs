@@ -1,5 +1,6 @@
 ---
 aliases: "SliderComponent.sliderEl"
+description: "The sliderEl property of the SliderComponent class."
 cssclasses: hide-title
 ---
 

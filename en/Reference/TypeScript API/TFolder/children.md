@@ -1,5 +1,6 @@
 ---
 aliases: "TFolder.children"
+description: "The children property of the TFolder class."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "StringValue"
+description: "Value wrapping a string."
 cssclasses: hide-title
 ---
 

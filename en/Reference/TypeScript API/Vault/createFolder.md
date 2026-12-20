@@ -1,5 +1,6 @@
 ---
 aliases: "Vault.createFolder"
+description: "Create a new folder inside the vault."
 cssclasses: hide-title
 ---
 

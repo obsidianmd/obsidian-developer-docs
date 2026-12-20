@@ -1,5 +1,6 @@
 ---
 aliases: "Setting.then"
+description: "Facilitates chaining."
 cssclasses: hide-title
 ---
 

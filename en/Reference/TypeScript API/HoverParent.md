@@ -1,5 +1,6 @@
 ---
 aliases: "HoverParent"
+description: "The HoverParent interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

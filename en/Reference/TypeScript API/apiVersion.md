@@ -1,5 +1,6 @@
 ---
 aliases: "apiVersion"
+description: "This is the API version of the app, which follows the release cycle of the desktop app."
 cssclasses: hide-title
 ---
 

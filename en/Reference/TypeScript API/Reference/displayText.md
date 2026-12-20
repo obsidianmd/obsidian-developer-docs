@@ -1,5 +1,6 @@
 ---
 aliases: "Reference.displayText"
+description: "Available if title is different from link text, in the case of [[page name|display name]] this will return display name."
 cssclasses: hide-title
 ---
 

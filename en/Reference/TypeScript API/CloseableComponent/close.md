@@ -1,5 +1,6 @@
 ---
 aliases: "CloseableComponent.close"
+description: "The close() method of the CloseableComponent interface."
 cssclasses: hide-title
 ---
 

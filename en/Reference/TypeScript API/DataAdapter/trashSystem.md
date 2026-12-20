@@ -1,5 +1,6 @@
 ---
 aliases: "DataAdapter.trashSystem"
+description: "Try moving to system trash."
 cssclasses: hide-title
 ---
 

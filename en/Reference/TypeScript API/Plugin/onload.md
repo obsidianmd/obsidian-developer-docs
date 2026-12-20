@@ -1,5 +1,6 @@
 ---
 aliases: "Plugin.onload"
+description: "The onload() method of the Plugin class."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "EditorSuggestContext.file"
+description: "The file property of the EditorSuggestContext interface."
 cssclasses: hide-title
 ---
 

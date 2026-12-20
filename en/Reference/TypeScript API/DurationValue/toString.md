@@ -1,5 +1,6 @@
 ---
 aliases: "DurationValue.toString"
+description: "The toString() method of the DurationValue class."
 cssclasses: hide-title
 ---
 

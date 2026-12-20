@@ -1,5 +1,6 @@
 ---
 aliases: "parseLinktext"
+description: "Parses the linktext of a wikilink into its component parts."
 cssclasses: hide-title
 ---
 

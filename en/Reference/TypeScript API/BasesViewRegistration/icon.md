@@ -1,5 +1,6 @@
 ---
 aliases: "BasesViewRegistration.icon"
+description: "Icon ID to be used in the Bases view selector."
 cssclasses: hide-title
 ---
 

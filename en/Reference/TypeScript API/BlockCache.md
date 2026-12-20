@@ -1,5 +1,6 @@
 ---
 aliases: "BlockCache"
+description: "The BlockCache interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

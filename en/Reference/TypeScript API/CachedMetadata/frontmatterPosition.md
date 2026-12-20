@@ -1,5 +1,6 @@
 ---
 aliases: "CachedMetadata.frontmatterPosition"
+description: "Position of the frontmatter in the file."
 cssclasses: hide-title
 ---
 

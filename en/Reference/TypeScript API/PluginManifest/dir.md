@@ -1,5 +1,6 @@
 ---
 aliases: "PluginManifest.dir"
+description: "Vault path to the plugin folder in the config directory."
 cssclasses: hide-title
 ---
 

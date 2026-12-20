@@ -1,5 +1,6 @@
 ---
 aliases: "ColorComponent.onChange"
+description: "The onChange() method of the ColorComponent class."
 cssclasses: hide-title
 ---
 

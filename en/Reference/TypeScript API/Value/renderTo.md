@@ -1,5 +1,6 @@
 ---
 aliases: "Value.renderTo"
+description: "Render this value into the provided HTMLElement."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "Notice.containerEl"
+description: "The containerEl property of the Notice class."
 cssclasses: hide-title
 ---
 

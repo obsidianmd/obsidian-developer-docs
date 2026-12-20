@@ -1,5 +1,6 @@
 ---
 aliases: "Editor.getDoc"
+description: "The getDoc() method of the Editor class."
 cssclasses: hide-title
 ---
 

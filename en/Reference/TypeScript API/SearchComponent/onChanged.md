@@ -1,5 +1,6 @@
 ---
 aliases: "SearchComponent.onChanged"
+description: "The onChanged() method of the SearchComponent class."
 cssclasses: hide-title
 ---
 

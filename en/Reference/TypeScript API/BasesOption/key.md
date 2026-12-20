@@ -1,5 +1,6 @@
 ---
 aliases: "BasesOption.key"
+description: "The key property of the BasesOption interface."
 cssclasses: hide-title
 ---
 

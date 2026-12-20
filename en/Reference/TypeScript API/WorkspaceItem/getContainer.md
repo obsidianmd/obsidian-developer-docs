@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceItem.getContainer"
+description: "Get the root container parent item, which can be one of: - WorkspaceRoot - WorkspaceWindow."
 cssclasses: hide-title
 ---
 

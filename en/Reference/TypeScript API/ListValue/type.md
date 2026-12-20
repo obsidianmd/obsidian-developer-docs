@@ -1,5 +1,6 @@
 ---
 aliases: "ListValue.type"
+description: "The type property of the ListValue class."
 cssclasses: hide-title
 ---
 

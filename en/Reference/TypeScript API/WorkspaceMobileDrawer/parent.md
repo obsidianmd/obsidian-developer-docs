@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceMobileDrawer.parent"
+description: "The parent property of the WorkspaceMobileDrawer class."
 cssclasses: hide-title
 ---
 

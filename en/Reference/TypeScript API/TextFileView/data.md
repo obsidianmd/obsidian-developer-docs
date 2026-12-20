@@ -1,5 +1,6 @@
 ---
 aliases: "TextFileView.data"
+description: "In memory data."
 cssclasses: hide-title
 ---
 

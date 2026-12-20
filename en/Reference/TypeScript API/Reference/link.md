@@ -1,5 +1,6 @@
 ---
 aliases: "Reference.link"
+description: "Link destination."
 cssclasses: hide-title
 ---
 

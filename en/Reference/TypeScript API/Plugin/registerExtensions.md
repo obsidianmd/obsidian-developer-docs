@@ -1,5 +1,6 @@
 ---
 aliases: "Plugin.registerExtensions"
+description: "The registerExtensions() method of the Plugin class."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "htmlToMarkdown"
+description: "Converts HTML to a Markdown string."
 cssclasses: hide-title
 ---
 

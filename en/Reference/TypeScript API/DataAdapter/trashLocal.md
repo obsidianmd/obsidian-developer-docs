@@ -1,5 +1,6 @@
 ---
 aliases: "DataAdapter.trashLocal"
+description: "Move to local trash."
 cssclasses: hide-title
 ---
 

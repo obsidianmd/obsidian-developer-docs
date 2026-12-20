@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceLeaf.setPinned"
+description: "The setPinned() method of the WorkspaceLeaf class."
 cssclasses: hide-title
 ---
 

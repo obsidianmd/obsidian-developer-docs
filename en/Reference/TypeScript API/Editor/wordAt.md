@@ -1,5 +1,6 @@
 ---
 aliases: "Editor.wordAt"
+description: "The wordAt() method of the Editor class."
 cssclasses: hide-title
 ---
 

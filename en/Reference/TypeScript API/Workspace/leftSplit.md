@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.leftSplit"
+description: "The leftSplit property of the Workspace class."
 cssclasses: hide-title
 ---
 

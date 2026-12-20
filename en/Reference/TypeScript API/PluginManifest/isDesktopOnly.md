@@ -1,5 +1,6 @@
 ---
 aliases: "PluginManifest.isDesktopOnly"
+description: "Whether the plugin can be used only on desktop."
 cssclasses: hide-title
 ---
 

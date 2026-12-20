@@ -1,5 +1,6 @@
 ---
 aliases: "DataAdapter.read"
+description: "The read() method of the DataAdapter interface."
 cssclasses: hide-title
 ---
 

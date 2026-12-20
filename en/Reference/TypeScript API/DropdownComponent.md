@@ -1,5 +1,6 @@
 ---
 aliases: "DropdownComponent"
+description: "The DropdownComponent class in the Obsidian API."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "BasesSliderOption.step"
+description: "The step property of the BasesSliderOption interface."
 cssclasses: hide-title
 ---
 

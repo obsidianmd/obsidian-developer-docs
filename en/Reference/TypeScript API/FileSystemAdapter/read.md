@@ -1,5 +1,6 @@
 ---
 aliases: "FileSystemAdapter.read"
+description: "The read() method of the FileSystemAdapter class."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "Vault.appendBinary"
+description: "Add data to the end of a binary file inside the vault."
 cssclasses: hide-title
 ---
 

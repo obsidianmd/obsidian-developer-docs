@@ -1,5 +1,6 @@
 ---
 aliases: "Vault.create"
+description: "Create a new plaintext file inside the vault."
 cssclasses: hide-title
 ---
 

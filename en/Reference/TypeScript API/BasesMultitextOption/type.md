@@ -1,5 +1,6 @@
 ---
 aliases: "BasesMultitextOption.type"
+description: "The type property of the BasesMultitextOption interface."
 cssclasses: hide-title
 ---
 

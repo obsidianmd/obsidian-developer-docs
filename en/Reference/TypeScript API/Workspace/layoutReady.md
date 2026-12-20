@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.layoutReady"
+description: "If the layout of the app has been successfully initialized."
 cssclasses: hide-title
 ---
 

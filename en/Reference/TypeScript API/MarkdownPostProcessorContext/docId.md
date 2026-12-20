@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownPostProcessorContext.docId"
+description: "The docId property of the MarkdownPostProcessorContext interface."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "HSL.h"
+description: "Hue integer value between 0 and 360."
 cssclasses: hide-title
 ---
 

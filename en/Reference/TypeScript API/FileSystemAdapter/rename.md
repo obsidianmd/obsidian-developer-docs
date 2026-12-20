@@ -1,5 +1,6 @@
 ---
 aliases: "FileSystemAdapter.rename"
+description: "The rename() method of the FileSystemAdapter class."
 cssclasses: hide-title
 ---
 

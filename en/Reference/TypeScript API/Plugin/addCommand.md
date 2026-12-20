@@ -1,5 +1,6 @@
 ---
 aliases: "Plugin.addCommand"
+description: "Register a command globally."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "Vault.createBinary"
+description: "Create a new binary file inside the vault."
 cssclasses: hide-title
 ---
 

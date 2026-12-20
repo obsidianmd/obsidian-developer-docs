@@ -1,5 +1,6 @@
 ---
 aliases: "AbstractInputSuggest.getValue"
+description: "Gets the value from the input element."
 cssclasses: hide-title
 ---
 

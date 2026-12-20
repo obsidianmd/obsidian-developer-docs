@@ -1,5 +1,6 @@
 ---
 aliases: "Menu"
+description: "The Menu class in the Obsidian API."
 cssclasses: hide-title
 ---
 

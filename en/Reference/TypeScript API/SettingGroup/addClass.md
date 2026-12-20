@@ -1,5 +1,6 @@
 ---
 aliases: "SettingGroup.addClass"
+description: "The addClass() method of the SettingGroup class."
 cssclasses: hide-title
 ---
 

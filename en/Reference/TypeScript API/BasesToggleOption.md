@@ -1,5 +1,6 @@
 ---
 aliases: "BasesToggleOption"
+description: "The BasesToggleOption interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

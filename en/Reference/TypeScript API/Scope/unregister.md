@@ -1,5 +1,6 @@
 ---
 aliases: "Scope.unregister"
+description: "Remove an existing keymap event handler."
 cssclasses: hide-title
 ---
 

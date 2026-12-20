@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownFileInfo.app"
+description: "The app property of the MarkdownFileInfo interface."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "Plugin.removeCommand"
+description: "Manually remove a command from the list of global commands."
 cssclasses: hide-title
 ---
 

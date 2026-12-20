@@ -1,5 +1,6 @@
 ---
 aliases: "OpenViewState.active"
+description: "The active property of the OpenViewState interface."
 cssclasses: hide-title
 ---
 

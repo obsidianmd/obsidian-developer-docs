@@ -1,5 +1,6 @@
 ---
 aliases: "HoverParent.hoverPopover"
+description: "The hoverPopover property of the HoverParent interface."
 cssclasses: hide-title
 ---
 

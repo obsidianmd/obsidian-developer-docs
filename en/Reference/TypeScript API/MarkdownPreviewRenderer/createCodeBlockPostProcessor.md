@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownPreviewRenderer.createCodeBlockPostProcessor"
+description: "The createCodeBlockPostProcessor() method of the MarkdownPreviewRenderer class."
 cssclasses: hide-title
 ---
 

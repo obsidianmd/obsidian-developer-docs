@@ -1,5 +1,6 @@
 ---
 aliases: "SuggestModal.renderSuggestion"
+description: "The renderSuggestion() method of the SuggestModal class."
 cssclasses: hide-title
 ---
 

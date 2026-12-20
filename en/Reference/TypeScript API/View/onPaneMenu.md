@@ -1,5 +1,6 @@
 ---
 aliases: "View.onPaneMenu"
+description: "Populates the pane menu."
 cssclasses: hide-title
 ---
 

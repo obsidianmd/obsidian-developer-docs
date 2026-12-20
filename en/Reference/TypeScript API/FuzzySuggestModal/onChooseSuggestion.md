@@ -1,5 +1,6 @@
 ---
 aliases: "FuzzySuggestModal.onChooseSuggestion"
+description: "The onChooseSuggestion() method of the FuzzySuggestModal class."
 cssclasses: hide-title
 ---
 

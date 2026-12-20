@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownPostProcessor"
+description: "A post processor receives an element which is a section of the preview."
 cssclasses: hide-title
 ---
 

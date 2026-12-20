@@ -1,5 +1,6 @@
 ---
 aliases: "DurationValue.getMilliseconds"
+description: "Convert this duration into milliseconds."
 cssclasses: hide-title
 ---
 

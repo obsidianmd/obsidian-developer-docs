@@ -1,5 +1,6 @@
 ---
 aliases: "MenuPositionDef.overlap"
+description: "The overlap property of the MenuPositionDef interface."
 cssclasses: hide-title
 ---
 

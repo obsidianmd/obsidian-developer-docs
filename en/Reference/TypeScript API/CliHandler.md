@@ -1,5 +1,6 @@
 ---
 aliases: "CliHandler"
+description: "The CliHandler type in the Obsidian API."
 cssclasses: hide-title
 ---
 

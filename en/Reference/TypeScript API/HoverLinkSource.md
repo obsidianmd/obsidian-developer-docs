@@ -1,5 +1,6 @@
 ---
 aliases: "HoverLinkSource"
+description: "The HoverLinkSource interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

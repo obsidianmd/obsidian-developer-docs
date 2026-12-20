@@ -1,5 +1,6 @@
 ---
 aliases: "SuggestModal.onNoSuggestion"
+description: "The onNoSuggestion() method of the SuggestModal class."
 cssclasses: hide-title
 ---
 

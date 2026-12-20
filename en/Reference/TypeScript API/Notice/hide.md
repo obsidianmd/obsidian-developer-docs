@@ -1,5 +1,6 @@
 ---
 aliases: "Notice.hide"
+description: "The hide() method of the Notice class."
 cssclasses: hide-title
 ---
 

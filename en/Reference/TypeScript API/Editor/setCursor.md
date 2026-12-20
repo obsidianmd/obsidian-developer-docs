@@ -1,5 +1,6 @@
 ---
 aliases: "Editor.setCursor"
+description: "The setCursor() method of the Editor class."
 cssclasses: hide-title
 ---
 

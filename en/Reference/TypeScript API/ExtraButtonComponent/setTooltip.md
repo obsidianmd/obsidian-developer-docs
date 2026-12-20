@@ -1,5 +1,6 @@
 ---
 aliases: "ExtraButtonComponent.setTooltip"
+description: "The setTooltip() method of the ExtraButtonComponent class."
 cssclasses: hide-title
 ---
 

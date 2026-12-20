@@ -1,5 +1,6 @@
 ---
 aliases: "CapacitorAdapter.read"
+description: "The read() method of the CapacitorAdapter class."
 cssclasses: hide-title
 ---
 

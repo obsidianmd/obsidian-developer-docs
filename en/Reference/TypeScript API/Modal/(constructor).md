@@ -1,5 +1,6 @@
 ---
 aliases: "Modal.(constructor)"
+description: "Constructs a new instance of the Modal class."
 cssclasses: hide-title
 ---
 

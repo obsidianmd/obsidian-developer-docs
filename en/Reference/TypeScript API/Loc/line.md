@@ -1,5 +1,6 @@
 ---
 aliases: "Loc.line"
+description: "Line number."
 cssclasses: hide-title
 ---
 

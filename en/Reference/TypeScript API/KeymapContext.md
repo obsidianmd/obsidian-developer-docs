@@ -1,5 +1,6 @@
 ---
 aliases: "KeymapContext"
+description: "The KeymapContext interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "ValueComponent.getValue"
+description: "The getValue() method of the ValueComponent class."
 cssclasses: hide-title
 ---
 

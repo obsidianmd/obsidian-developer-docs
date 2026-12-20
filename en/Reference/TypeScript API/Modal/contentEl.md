@@ -1,5 +1,6 @@
 ---
 aliases: "Modal.contentEl"
+description: "The contentEl property of the Modal class."
 cssclasses: hide-title
 ---
 

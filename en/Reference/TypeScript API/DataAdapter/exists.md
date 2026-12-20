@@ -1,5 +1,6 @@
 ---
 aliases: "DataAdapter.exists"
+description: "Check if something exists at the given path."
 cssclasses: hide-title
 ---
 

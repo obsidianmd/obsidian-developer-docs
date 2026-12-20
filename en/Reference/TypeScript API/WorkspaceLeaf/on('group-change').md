@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceLeaf.on('group-change')"
+description: "The on('group-change') method of the WorkspaceLeaf class."
 cssclasses: hide-title
 ---
 

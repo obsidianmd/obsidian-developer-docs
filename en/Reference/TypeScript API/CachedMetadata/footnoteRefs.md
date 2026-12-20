@@ -1,5 +1,6 @@
 ---
 aliases: "CachedMetadata.footnoteRefs"
+description: "The footnoteRefs property of the CachedMetadata interface."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "BasesViewConfig.getAsPropertyId"
+description: "Retrieve a user-configured value from the config, converting it to a BasesPropertyId."
 cssclasses: hide-title
 ---
 

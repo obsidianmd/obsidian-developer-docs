@@ -1,5 +1,6 @@
 ---
 aliases: "Component.onunload"
+description: "Override this to unload your component."
 cssclasses: hide-title
 ---
 

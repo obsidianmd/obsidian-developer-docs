@@ -1,5 +1,6 @@
 ---
 aliases: "App.lastEvent"
+description: "The last known user interaction event, to help commands find out what modifier keys are pressed."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "PrimitiveValue"
+description: "Base type for which wrap a single primitive."
 cssclasses: hide-title
 ---
 

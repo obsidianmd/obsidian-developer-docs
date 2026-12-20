@@ -1,5 +1,6 @@
 ---
 aliases: "BasesConfigFileView.type"
+description: "Unique identifier for the view type."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "SettingGroup.addSearch"
+description: "Add a search input at the beginning of the setting group."
 cssclasses: hide-title
 ---
 

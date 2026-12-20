@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceLeaf.view"
+description: "The view associated with this leaf."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "BasesEntry.file"
+description: "The file property of the BasesEntry class."
 cssclasses: hide-title
 ---
 

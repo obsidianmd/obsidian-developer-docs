@@ -1,5 +1,6 @@
 ---
 aliases: "EditorTransaction.selection"
+description: "The selection property of the EditorTransaction interface."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "FileStats"
+description: "The FileStats interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

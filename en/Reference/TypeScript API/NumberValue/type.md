@@ -1,5 +1,6 @@
 ---
 aliases: "NumberValue.type"
+description: "The type property of the NumberValue class."
 cssclasses: hide-title
 ---
 

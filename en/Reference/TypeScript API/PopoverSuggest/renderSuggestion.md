@@ -1,5 +1,6 @@
 ---
 aliases: "PopoverSuggest.renderSuggestion"
+description: "The renderSuggestion() method of the PopoverSuggest class."
 cssclasses: hide-title
 ---
 

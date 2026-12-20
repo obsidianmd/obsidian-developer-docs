@@ -1,5 +1,6 @@
 ---
 aliases: "Events.tryTrigger"
+description: "The tryTrigger() method of the Events class."
 cssclasses: hide-title
 ---
 

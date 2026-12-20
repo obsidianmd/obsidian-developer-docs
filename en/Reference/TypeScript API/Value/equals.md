@@ -1,5 +1,6 @@
 ---
 aliases: "Value.equals"
+description: "The equals() method of the Value class."
 cssclasses: hide-title
 ---
 

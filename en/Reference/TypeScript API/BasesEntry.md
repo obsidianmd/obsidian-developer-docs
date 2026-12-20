@@ -1,5 +1,6 @@
 ---
 aliases: "BasesEntry"
+description: "Represent a single \"row\" or file in a base."
 cssclasses: hide-title
 ---
 

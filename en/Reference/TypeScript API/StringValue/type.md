@@ -1,5 +1,6 @@
 ---
 aliases: "StringValue.type"
+description: "The type property of the StringValue class."
 cssclasses: hide-title
 ---
 

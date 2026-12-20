@@ -1,5 +1,6 @@
 ---
 aliases: "SliderComponent.setValue"
+description: "The setValue() method of the SliderComponent class."
 cssclasses: hide-title
 ---
 

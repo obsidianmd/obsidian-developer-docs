@@ -1,5 +1,6 @@
 ---
 aliases: "TagCache.tag"
+description: "The tag property of the TagCache interface."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "BasesViewConfig.getEvaluatedFormula"
+description: "Retrieve a user-configured value from the config, evaluating it as a formula in the context of the current Base."
 cssclasses: hide-title
 ---
 

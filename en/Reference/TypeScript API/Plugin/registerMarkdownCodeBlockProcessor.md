@@ -1,5 +1,6 @@
 ---
 aliases: "Plugin.registerMarkdownCodeBlockProcessor"
+description: "Register a special post processor that handles fenced code given a language and a handler."
 cssclasses: hide-title
 ---
 

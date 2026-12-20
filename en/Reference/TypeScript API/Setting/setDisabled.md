@@ -1,5 +1,6 @@
 ---
 aliases: "Setting.setDisabled"
+description: "The setDisabled() method of the Setting class."
 cssclasses: hide-title
 ---
 

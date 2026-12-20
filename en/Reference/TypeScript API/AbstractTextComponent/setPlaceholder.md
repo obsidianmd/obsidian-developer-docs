@@ -1,5 +1,6 @@
 ---
 aliases: "AbstractTextComponent.setPlaceholder"
+description: "The setPlaceholder() method of the AbstractTextComponent class."
 cssclasses: hide-title
 ---
 

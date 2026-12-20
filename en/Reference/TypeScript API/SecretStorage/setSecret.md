@@ -1,5 +1,6 @@
 ---
 aliases: "SecretStorage.setSecret"
+description: "Sets a secret in the storage."
 cssclasses: hide-title
 ---
 

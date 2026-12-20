@@ -1,5 +1,6 @@
 ---
 aliases: "PluginManifest.description"
+description: "A description of the plugin."
 cssclasses: hide-title
 ---
 

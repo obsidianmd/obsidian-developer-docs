@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownPostProcessorContext"
+description: "The MarkdownPostProcessorContext interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

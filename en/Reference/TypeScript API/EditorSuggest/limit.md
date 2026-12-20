@@ -1,5 +1,6 @@
 ---
 aliases: "EditorSuggest.limit"
+description: "Override this to use a different limit for suggestion items."
 cssclasses: hide-title
 ---
 

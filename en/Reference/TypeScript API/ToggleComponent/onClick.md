@@ -1,5 +1,6 @@
 ---
 aliases: "ToggleComponent.onClick"
+description: "The onClick() method of the ToggleComponent class."
 cssclasses: hide-title
 ---
 

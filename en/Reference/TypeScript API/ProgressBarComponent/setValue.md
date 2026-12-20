@@ -1,5 +1,6 @@
 ---
 aliases: "ProgressBarComponent.setValue"
+description: "The setValue() method of the ProgressBarComponent class."
 cssclasses: hide-title
 ---
 

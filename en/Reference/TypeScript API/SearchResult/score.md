@@ -1,5 +1,6 @@
 ---
 aliases: "SearchResult.score"
+description: "The score property of the SearchResult interface."
 cssclasses: hide-title
 ---
 

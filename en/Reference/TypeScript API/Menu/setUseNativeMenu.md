@@ -1,5 +1,6 @@
 ---
 aliases: "Menu.setUseNativeMenu"
+description: "Force this menu to use native or DOM."
 cssclasses: hide-title
 ---
 

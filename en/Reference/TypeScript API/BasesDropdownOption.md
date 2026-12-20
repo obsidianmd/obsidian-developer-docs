@@ -1,5 +1,6 @@
 ---
 aliases: "BasesDropdownOption"
+description: "The BasesDropdownOption interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

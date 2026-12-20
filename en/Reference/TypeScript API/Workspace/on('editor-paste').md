@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.on('editor-paste')"
+description: "Triggered when the editor receives a paste event."
 cssclasses: hide-title
 ---
 

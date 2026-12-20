@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceMobileDrawer.expand"
+description: "The expand() method of the WorkspaceMobileDrawer class."
 cssclasses: hide-title
 ---
 

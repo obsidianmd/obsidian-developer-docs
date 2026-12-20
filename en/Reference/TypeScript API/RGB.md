@@ -1,5 +1,6 @@
 ---
 aliases: "RGB"
+description: "The RGB interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "Editor.offsetToPos"
+description: "The offsetToPos() method of the Editor class."
 cssclasses: hide-title
 ---
 

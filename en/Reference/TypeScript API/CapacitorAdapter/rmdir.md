@@ -1,5 +1,6 @@
 ---
 aliases: "CapacitorAdapter.rmdir"
+description: "The rmdir() method of the CapacitorAdapter class."
 cssclasses: hide-title
 ---
 

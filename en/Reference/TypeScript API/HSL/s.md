@@ -1,5 +1,6 @@
 ---
 aliases: "HSL.s"
+description: "Saturation integer value between 0 and 100."
 cssclasses: hide-title
 ---
 

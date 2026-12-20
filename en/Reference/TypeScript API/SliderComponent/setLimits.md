@@ -1,5 +1,6 @@
 ---
 aliases: "SliderComponent.setLimits"
+description: "The setLimits() method of the SliderComponent class."
 cssclasses: hide-title
 ---
 

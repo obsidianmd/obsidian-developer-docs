@@ -1,5 +1,6 @@
 ---
 aliases: "BasesQueryResult.groupedData"
+description: "The data to be rendered, grouped according to the groupBy config."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "RegExpValue.toString"
+description: "The toString() method of the RegExpValue class."
 cssclasses: hide-title
 ---
 

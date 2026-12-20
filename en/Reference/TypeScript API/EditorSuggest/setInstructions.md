@@ -1,5 +1,6 @@
 ---
 aliases: "EditorSuggest.setInstructions"
+description: "The setInstructions() method of the EditorSuggest class."
 cssclasses: hide-title
 ---
 

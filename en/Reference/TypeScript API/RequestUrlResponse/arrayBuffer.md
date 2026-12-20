@@ -1,5 +1,6 @@
 ---
 aliases: "RequestUrlResponse.arrayBuffer"
+description: "The arrayBuffer property of the RequestUrlResponse interface."
 cssclasses: hide-title
 ---
 

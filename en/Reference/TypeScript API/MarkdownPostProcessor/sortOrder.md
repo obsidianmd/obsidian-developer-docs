@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownPostProcessor.sortOrder"
+description: "An optional integer sort order."
 cssclasses: hide-title
 ---
 

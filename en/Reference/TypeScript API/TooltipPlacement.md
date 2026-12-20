@@ -1,5 +1,6 @@
 ---
 aliases: "TooltipPlacement"
+description: "The TooltipPlacement type in the Obsidian API."
 cssclasses: hide-title
 ---
 

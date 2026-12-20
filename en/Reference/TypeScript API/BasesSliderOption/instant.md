@@ -1,5 +1,6 @@
 ---
 aliases: "BasesSliderOption.instant"
+description: "The instant property of the BasesSliderOption interface."
 cssclasses: hide-title
 ---
 

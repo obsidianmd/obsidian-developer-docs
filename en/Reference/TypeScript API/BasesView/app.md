@@ -1,5 +1,6 @@
 ---
 aliases: "BasesView.app"
+description: "The app property of the BasesView class."
 cssclasses: hide-title
 ---
 

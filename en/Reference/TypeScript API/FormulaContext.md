@@ -1,5 +1,6 @@
 ---
 aliases: "FormulaContext"
+description: "The context in which a formula is evaluated."
 cssclasses: hide-title
 ---
 

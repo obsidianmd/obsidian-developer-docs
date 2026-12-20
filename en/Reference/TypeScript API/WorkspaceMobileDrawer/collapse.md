@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceMobileDrawer.collapse"
+description: "The collapse() method of the WorkspaceMobileDrawer class."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "Vault.on('modify')"
+description: "Called when a file is modified."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "CliData"
+description: "The CliData interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

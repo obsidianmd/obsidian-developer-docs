@@ -1,5 +1,6 @@
 ---
 aliases: "FrontMatterInfo.to"
+description: "End of the frontmatter contents (excluding the ---)."
 cssclasses: hide-title
 ---
 

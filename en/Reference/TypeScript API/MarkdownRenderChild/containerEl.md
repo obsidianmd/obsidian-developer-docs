@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownRenderChild.containerEl"
+description: "The containerEl property of the MarkdownRenderChild class."
 cssclasses: hide-title
 ---
 

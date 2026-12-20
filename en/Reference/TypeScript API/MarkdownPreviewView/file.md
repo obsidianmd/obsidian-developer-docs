@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownPreviewView.file"
+description: "The file property of the MarkdownPreviewView class."
 cssclasses: hide-title
 ---
 

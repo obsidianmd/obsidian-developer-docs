@@ -1,5 +1,6 @@
 ---
 aliases: "PluginManifest.author"
+description: "The author's name."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "Plugin.registerObsidianProtocolHandler"
+description: "Register a handler for obsidian:// URLs."
 cssclasses: hide-title
 ---
 

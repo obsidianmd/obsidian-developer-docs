@@ -1,5 +1,6 @@
 ---
 aliases: "EditorSuggest.onTrigger"
+description: "Based on the editor line and cursor position, determine if this EditorSuggest should be triggered at this moment."
 cssclasses: hide-title
 ---
 

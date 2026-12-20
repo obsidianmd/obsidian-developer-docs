@@ -1,5 +1,6 @@
 ---
 aliases: "BaseComponent.then"
+description: "Facilitates chaining."
 cssclasses: hide-title
 ---
 

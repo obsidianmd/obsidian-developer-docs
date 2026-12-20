@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownView.clear"
+description: "The clear() method of the MarkdownView class."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "CacheItem.position"
+description: "Position of this item in the note."
 cssclasses: hide-title
 ---
 

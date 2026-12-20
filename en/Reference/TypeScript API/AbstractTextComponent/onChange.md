@@ -1,5 +1,6 @@
 ---
 aliases: "AbstractTextComponent.onChange"
+description: "The onChange() method of the AbstractTextComponent class."
 cssclasses: hide-title
 ---
 

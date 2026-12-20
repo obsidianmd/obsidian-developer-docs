@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownEditView"
+description: "This is the editor for Obsidian Mobile as well as the WYSIWYG editor."
 cssclasses: hide-title
 ---
 

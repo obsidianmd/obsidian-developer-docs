@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.handleLinkContextMenu"
+description: "Add a context menu to internal file links."
 cssclasses: hide-title
 ---
 

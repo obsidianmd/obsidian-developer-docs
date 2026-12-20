@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownPostProcessorContext.frontmatter"
+description: "The frontmatter property of the MarkdownPostProcessorContext interface."
 cssclasses: hide-title
 ---
 

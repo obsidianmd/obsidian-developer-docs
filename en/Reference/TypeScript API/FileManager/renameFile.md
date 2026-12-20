@@ -1,5 +1,6 @@
 ---
 aliases: "FileManager.renameFile"
+description: "Rename or move a file safely, and update all links to it depending on the user's preferences."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownPreviewView.set"
+description: "The set() method of the MarkdownPreviewView class."
 cssclasses: hide-title
 ---
 

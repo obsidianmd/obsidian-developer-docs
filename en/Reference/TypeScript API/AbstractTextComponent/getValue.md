@@ -1,5 +1,6 @@
 ---
 aliases: "AbstractTextComponent.getValue"
+description: "The getValue() method of the AbstractTextComponent class."
 cssclasses: hide-title
 ---
 

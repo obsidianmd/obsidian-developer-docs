@@ -1,5 +1,6 @@
 ---
 aliases: "ViewState.group"
+description: "The group property of the ViewState interface."
 cssclasses: hide-title
 ---
 

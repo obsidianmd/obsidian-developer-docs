@@ -1,5 +1,6 @@
 ---
 aliases: "TextFileView.(constructor)"
+description: "Constructs a new instance of the TextFileView class."
 cssclasses: hide-title
 ---
 

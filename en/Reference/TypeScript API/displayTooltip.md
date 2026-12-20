@@ -1,5 +1,6 @@
 ---
 aliases: "displayTooltip"
+description: "Manually trigger a tooltip that will appear over the provided element."
 cssclasses: hide-title
 ---
 

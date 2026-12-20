@@ -1,5 +1,6 @@
 ---
 aliases: "ButtonComponent.(constructor)"
+description: "Constructs a new instance of the ButtonComponent class."
 cssclasses: hide-title
 ---
 

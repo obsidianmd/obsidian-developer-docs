@@ -1,5 +1,6 @@
 ---
 aliases: "TooltipOptions"
+description: "The TooltipOptions interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

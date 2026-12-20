@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.getActiveViewOfType"
+description: "Get the currently active view of a given type."
 cssclasses: hide-title
 ---
 

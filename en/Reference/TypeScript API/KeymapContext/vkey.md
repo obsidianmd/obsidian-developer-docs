@@ -1,5 +1,6 @@
 ---
 aliases: "KeymapContext.vkey"
+description: "Interpreted virtual key."
 cssclasses: hide-title
 ---
 

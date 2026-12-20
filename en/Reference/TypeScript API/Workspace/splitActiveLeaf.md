@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.splitActiveLeaf"
+description: "Deprecated. The splitActiveLeaf() method of the Workspace class."
 cssclasses: hide-title
 ---
 

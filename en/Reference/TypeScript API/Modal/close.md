@@ -1,5 +1,6 @@
 ---
 aliases: "Modal.close"
+description: "Hide the modal."
 cssclasses: hide-title
 ---
 

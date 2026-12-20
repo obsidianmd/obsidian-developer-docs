@@ -1,5 +1,6 @@
 ---
 aliases: "ViewStateResult.history"
+description: "Set this to true to indicate that there is a state change which should be recorded in the navigation history."
 cssclasses: hide-title
 ---
 

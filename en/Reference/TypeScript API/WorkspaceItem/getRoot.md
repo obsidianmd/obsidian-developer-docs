@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceItem.getRoot"
+description: "The getRoot() method of the WorkspaceItem class."
 cssclasses: hide-title
 ---
 

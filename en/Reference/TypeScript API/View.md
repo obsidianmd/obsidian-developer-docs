@@ -1,5 +1,6 @@
 ---
 aliases: "View"
+description: "The View class in the Obsidian API."
 cssclasses: hide-title
 ---
 

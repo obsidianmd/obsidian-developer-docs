@@ -1,5 +1,6 @@
 ---
 aliases: "BasesSliderOption.max"
+description: "The max property of the BasesSliderOption interface."
 cssclasses: hide-title
 ---
 

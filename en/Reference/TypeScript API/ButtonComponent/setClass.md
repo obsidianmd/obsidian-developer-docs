@@ -1,5 +1,6 @@
 ---
 aliases: "ButtonComponent.setClass"
+description: "The setClass() method of the ButtonComponent class."
 cssclasses: hide-title
 ---
 

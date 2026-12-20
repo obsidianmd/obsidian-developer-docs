@@ -1,5 +1,6 @@
 ---
 aliases: "Vault.configDir"
+description: "Gets the path to the config folder."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "Modal.scope"
+description: "The scope property of the Modal class."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "Editor.undo"
+description: "The undo() method of the Editor class."
 cssclasses: hide-title
 ---
 

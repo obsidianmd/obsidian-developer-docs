@@ -1,5 +1,6 @@
 ---
 aliases: "ViewState"
+description: "The ViewState interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

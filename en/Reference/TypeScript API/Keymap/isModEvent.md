@@ -1,5 +1,6 @@
 ---
 aliases: "Keymap.isModEvent"
+description: "Translates an event into the type of pane that should open."
 cssclasses: hide-title
 ---
 

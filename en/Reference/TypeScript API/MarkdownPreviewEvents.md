@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownPreviewEvents"
+description: "The MarkdownPreviewEvents interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

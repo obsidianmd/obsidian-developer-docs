@@ -1,5 +1,6 @@
 ---
 aliases: "DropdownComponent.getValue"
+description: "The getValue() method of the DropdownComponent class."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "MetadataCache.on('changed')"
+description: "Called when a file has been indexed, and its (updated) cache is now available."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "Plugin.app"
+description: "The app property of the Plugin class."
 cssclasses: hide-title
 ---
 

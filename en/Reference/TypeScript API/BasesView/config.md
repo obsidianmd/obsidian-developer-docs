@@ -1,5 +1,6 @@
 ---
 aliases: "BasesView.config"
+description: "The config object for this view."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownSectionInformation"
+description: "The MarkdownSectionInformation interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

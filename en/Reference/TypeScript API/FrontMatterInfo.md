@@ -1,5 +1,6 @@
 ---
 aliases: "FrontMatterInfo"
+description: "The FrontMatterInfo interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

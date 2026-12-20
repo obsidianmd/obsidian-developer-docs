@@ -1,5 +1,6 @@
 ---
 aliases: "EditorTransaction.replaceSelection"
+description: "The replaceSelection property of the EditorTransaction interface."
 cssclasses: hide-title
 ---
 

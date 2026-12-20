@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownView.getMode"
+description: "The getMode() method of the MarkdownView class."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "FrontMatterInfo.exists"
+description: "Whether this file has a frontmatter block."
 cssclasses: hide-title
 ---
 

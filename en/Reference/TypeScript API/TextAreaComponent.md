@@ -1,5 +1,6 @@
 ---
 aliases: "TextAreaComponent"
+description: "The TextAreaComponent class in the Obsidian API."
 cssclasses: hide-title
 ---
 

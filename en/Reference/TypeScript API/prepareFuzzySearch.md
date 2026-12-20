@@ -1,5 +1,6 @@
 ---
 aliases: "prepareFuzzySearch"
+description: "Construct a fuzzy search callback that runs on a target string."
 cssclasses: hide-title
 ---
 

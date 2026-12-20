@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownEditView.applyScroll"
+description: "The applyScroll() method of the MarkdownEditView class."
 cssclasses: hide-title
 ---
 

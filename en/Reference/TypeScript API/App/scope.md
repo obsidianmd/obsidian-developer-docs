@@ -1,5 +1,6 @@
 ---
 aliases: "App.scope"
+description: "The scope property of the App class."
 cssclasses: hide-title
 ---
 

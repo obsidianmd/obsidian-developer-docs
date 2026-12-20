@@ -1,5 +1,6 @@
 ---
 aliases: "Vault.append"
+description: "Add text to the end of a plaintext file inside the vault."
 cssclasses: hide-title
 ---
 

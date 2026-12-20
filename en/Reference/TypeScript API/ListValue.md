@@ -1,5 +1,6 @@
 ---
 aliases: "ListValue"
+description: "Value wrapping an array of Values."
 cssclasses: hide-title
 ---
 

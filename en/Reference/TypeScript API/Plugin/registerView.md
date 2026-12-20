@@ -1,5 +1,6 @@
 ---
 aliases: "Plugin.registerView"
+description: "The registerView() method of the Plugin class."
 cssclasses: hide-title
 ---
 

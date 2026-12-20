@@ -1,5 +1,6 @@
 ---
 aliases: "EditorSuggestTriggerInfo.start"
+description: "The start position of the triggering text."
 cssclasses: hide-title
 ---
 

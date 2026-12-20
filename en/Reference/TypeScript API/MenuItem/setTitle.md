@@ -1,5 +1,6 @@
 ---
 aliases: "MenuItem.setTitle"
+description: "The setTitle() method of the MenuItem class."
 cssclasses: hide-title
 ---
 

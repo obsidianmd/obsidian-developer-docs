@@ -1,5 +1,6 @@
 ---
 aliases: "SuggestModal.inputEl"
+description: "The inputEl property of the SuggestModal class."
 cssclasses: hide-title
 ---
 

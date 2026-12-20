@@ -1,5 +1,6 @@
 ---
 aliases: "renderMath"
+description: "Render some LaTeX math using the MathJax engine."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "BasesPropertyType"
+description: "The three valid \"sources\" of a property in a Base."
 cssclasses: hide-title
 ---
 

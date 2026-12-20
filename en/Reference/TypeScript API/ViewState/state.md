@@ -1,5 +1,6 @@
 ---
 aliases: "ViewState.state"
+description: "The state property of the ViewState interface."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "BasesFileOption"
+description: "A text input allowing selection of a file from in the vault."
 cssclasses: hide-title
 ---
 

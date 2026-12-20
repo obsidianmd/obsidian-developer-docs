@@ -1,5 +1,6 @@
 ---
 aliases: "loadMermaid"
+description: "Load Mermaid and return a promise to the global mermaid object."
 cssclasses: hide-title
 ---
 

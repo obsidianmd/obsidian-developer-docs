@@ -1,5 +1,6 @@
 ---
 aliases: "loadPdfJs"
+description: "Load PDF.js and return a promise to the global pdfjsLib object."
 cssclasses: hide-title
 ---
 

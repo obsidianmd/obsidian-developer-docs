@@ -1,5 +1,6 @@
 ---
 aliases: "EditableFileView"
+description: "The EditableFileView class in the Obsidian API."
 cssclasses: hide-title
 ---
 

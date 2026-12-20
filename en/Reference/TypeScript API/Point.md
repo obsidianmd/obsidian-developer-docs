@@ -1,5 +1,6 @@
 ---
 aliases: "Point"
+description: "The Point interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

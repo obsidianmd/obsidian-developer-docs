@@ -1,5 +1,6 @@
 ---
 aliases: "Vault.on('delete')"
+description: "Called when a file is deleted."
 cssclasses: hide-title
 ---
 

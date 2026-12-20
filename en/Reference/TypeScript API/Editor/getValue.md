@@ -1,5 +1,6 @@
 ---
 aliases: "Editor.getValue"
+description: "The getValue() method of the Editor class."
 cssclasses: hide-title
 ---
 

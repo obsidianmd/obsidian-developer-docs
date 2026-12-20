@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.getLeavesOfType"
+description: "Get all leaves of a given type."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "Menu.setNoIcon"
+description: "The setNoIcon() method of the Menu class."
 cssclasses: hide-title
 ---
 

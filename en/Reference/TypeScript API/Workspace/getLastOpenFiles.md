@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.getLastOpenFiles"
+description: "Get the filenames of the 10 most recently opened files."
 cssclasses: hide-title
 ---
 

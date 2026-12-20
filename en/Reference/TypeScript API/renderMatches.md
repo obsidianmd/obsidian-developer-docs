@@ -1,5 +1,6 @@
 ---
 aliases: "renderMatches"
+description: "The renderMatches() function in the Obsidian API."
 cssclasses: hide-title
 ---
 

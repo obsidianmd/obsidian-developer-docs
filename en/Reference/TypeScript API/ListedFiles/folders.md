@@ -1,5 +1,6 @@
 ---
 aliases: "ListedFiles.folders"
+description: "The folders property of the ListedFiles interface."
 cssclasses: hide-title
 ---
 

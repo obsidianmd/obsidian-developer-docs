@@ -1,5 +1,6 @@
 ---
 aliases: "parsePropertyId"
+description: "Split a Bases property ID into constituent parts."
 cssclasses: hide-title
 ---
 

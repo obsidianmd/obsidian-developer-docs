@@ -1,5 +1,6 @@
 ---
 aliases: "SecretComponent.onChange"
+description: "The onChange() method of the SecretComponent class."
 cssclasses: hide-title
 ---
 

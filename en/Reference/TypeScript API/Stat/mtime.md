@@ -1,5 +1,6 @@
 ---
 aliases: "Stat.mtime"
+description: "Time of last modification, represented as a unix timestamp."
 cssclasses: hide-title
 ---
 

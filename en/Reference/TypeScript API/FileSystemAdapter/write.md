@@ -1,5 +1,6 @@
 ---
 aliases: "FileSystemAdapter.write"
+description: "The write() method of the FileSystemAdapter class."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "RenderContext.hoverPopover"
+description: "The hoverPopover property of the RenderContext class."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "RequestUrlParam.url"
+description: "The url property of the RequestUrlParam interface."
 cssclasses: hide-title
 ---
 

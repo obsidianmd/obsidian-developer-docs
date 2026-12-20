@@ -1,5 +1,6 @@
 ---
 aliases: "BasesPropertyOption.placeholder"
+description: "The placeholder property of the BasesPropertyOption interface."
 cssclasses: hide-title
 ---
 

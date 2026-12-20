@@ -1,5 +1,6 @@
 ---
 aliases: "EditorSelection.head"
+description: "The head property of the EditorSelection interface."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "DataWriteOptions.ctime"
+description: "Time of creation, represented as a unix timestamp, in milliseconds."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.detachLeavesOfType"
+description: "Remove all leaves of the given type."
 cssclasses: hide-title
 ---
 

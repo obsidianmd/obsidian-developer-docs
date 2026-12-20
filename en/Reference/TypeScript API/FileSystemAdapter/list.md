@@ -1,5 +1,6 @@
 ---
 aliases: "FileSystemAdapter.list"
+description: "The list() method of the FileSystemAdapter class."
 cssclasses: hide-title
 ---
 

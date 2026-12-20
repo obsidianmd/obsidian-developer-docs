@@ -1,5 +1,6 @@
 ---
 aliases: "SuggestModal.(constructor)"
+description: "Constructs a new instance of the SuggestModal class."
 cssclasses: hide-title
 ---
 

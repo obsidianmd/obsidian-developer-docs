@@ -1,5 +1,6 @@
 ---
 aliases: "Setting.addSlider"
+description: "The addSlider() method of the Setting class."
 cssclasses: hide-title
 ---
 

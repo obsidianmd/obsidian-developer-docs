@@ -1,5 +1,6 @@
 ---
 aliases: "BlockCache.id"
+description: "The id property of the BlockCache interface."
 cssclasses: hide-title
 ---
 

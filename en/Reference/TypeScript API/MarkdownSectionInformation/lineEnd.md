@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownSectionInformation.lineEnd"
+description: "The lineEnd property of the MarkdownSectionInformation interface."
 cssclasses: hide-title
 ---
 

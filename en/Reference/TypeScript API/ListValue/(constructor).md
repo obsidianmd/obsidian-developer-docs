@@ -1,5 +1,6 @@
 ---
 aliases: "ListValue.(constructor)"
+description: "The array passed in will be modified!"
 cssclasses: hide-title
 ---
 

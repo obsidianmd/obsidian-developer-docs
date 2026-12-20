@@ -1,5 +1,6 @@
 ---
 aliases: "Vault.getFiles"
+description: "Get all files in the vault."
 cssclasses: hide-title
 ---
 

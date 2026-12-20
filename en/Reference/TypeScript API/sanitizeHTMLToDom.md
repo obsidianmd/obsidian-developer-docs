@@ -1,5 +1,6 @@
 ---
 aliases: "sanitizeHTMLToDom"
+description: "The sanitizeHTMLToDom() function in the Obsidian API."
 cssclasses: hide-title
 ---
 

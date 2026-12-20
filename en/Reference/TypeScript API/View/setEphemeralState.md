@@ -1,5 +1,6 @@
 ---
 aliases: "View.setEphemeralState"
+description: "The setEphemeralState() method of the View class."
 cssclasses: hide-title
 ---
 

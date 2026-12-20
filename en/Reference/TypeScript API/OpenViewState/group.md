@@ -1,5 +1,6 @@
 ---
 aliases: "OpenViewState.group"
+description: "The group property of the OpenViewState interface."
 cssclasses: hide-title
 ---
 

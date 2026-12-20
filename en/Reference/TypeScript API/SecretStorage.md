@@ -1,5 +1,6 @@
 ---
 aliases: "SecretStorage"
+description: "The SecretStorage class in the Obsidian API."
 cssclasses: hide-title
 ---
 

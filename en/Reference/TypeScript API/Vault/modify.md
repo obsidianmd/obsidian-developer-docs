@@ -1,5 +1,6 @@
 ---
 aliases: "Vault.modify"
+description: "Modify the contents of a plaintext file."
 cssclasses: hide-title
 ---
 

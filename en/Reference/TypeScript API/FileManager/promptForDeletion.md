@@ -1,5 +1,6 @@
 ---
 aliases: "FileManager.promptForDeletion"
+description: "Prompt the user to confirm they want to delete the specified file or folder."
 cssclasses: hide-title
 ---
 

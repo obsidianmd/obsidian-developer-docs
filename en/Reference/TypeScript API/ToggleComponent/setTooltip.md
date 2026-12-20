@@ -1,5 +1,6 @@
 ---
 aliases: "ToggleComponent.setTooltip"
+description: "The setTooltip() method of the ToggleComponent class."
 cssclasses: hide-title
 ---
 

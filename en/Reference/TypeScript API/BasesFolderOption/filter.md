@@ -1,5 +1,6 @@
 ---
 aliases: "BasesFolderOption.filter"
+description: "The filter property of the BasesFolderOption interface."
 cssclasses: hide-title
 ---
 

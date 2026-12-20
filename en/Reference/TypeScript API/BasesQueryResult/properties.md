@@ -1,5 +1,6 @@
 ---
 aliases: "BasesQueryResult.properties"
+description: "Visible properties defined by the user."
 cssclasses: hide-title
 ---
 

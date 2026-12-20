@@ -1,5 +1,6 @@
 ---
 aliases: "FileSystemAdapter"
+description: "Implementation of the vault adapter for desktop."
 cssclasses: hide-title
 ---
 

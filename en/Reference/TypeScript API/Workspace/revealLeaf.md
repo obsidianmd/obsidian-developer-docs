@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.revealLeaf"
+description: "Bring a given leaf to the foreground."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "FileSystemAdapter.trashLocal"
+description: "The trashLocal() method of the FileSystemAdapter class."
 cssclasses: hide-title
 ---
 
