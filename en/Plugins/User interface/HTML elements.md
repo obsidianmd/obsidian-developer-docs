@@ -16,7 +16,7 @@ class ExampleSettingTab extends PluginSettingTab {
 
   display(): void {
     // highlight-next-line
-    let { containerEl } = this;
+    const { containerEl } = this;
 
     // ...
   }

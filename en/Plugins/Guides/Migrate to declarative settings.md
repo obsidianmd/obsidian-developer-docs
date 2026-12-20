@@ -48,7 +48,7 @@ class MySettingTab extends PluginSettingTab {
   }
 
   display(): void {
-    let { containerEl } = this;
+    const { containerEl } = this;
     containerEl.empty();
 
     new Setting(containerEl)
@@ -78,7 +78,7 @@ class MySettingTab extends PluginSettingTab {
       .addText(text => text
         .setValue(this.plugin.settings.cacheKey)
         .onChange(async (value) => {
-          let trimmed = value.trim();
+          const trimmed = value.trim();
           if (!/^[a-z0-9]*$/i.test(trimmed)) return;
           this.plugin.settings.cacheKey = trimmed;
           await this.plugin.saveData(this.plugin.settings);
@@ -229,7 +229,7 @@ class MySettingTab extends PluginSettingTab {
 
   // < 1.13.0: Obsidian calls this. Keep your original imperative implementation.
   display(): void {
-    let { containerEl } = this;
+    const { containerEl } = this;
     containerEl.empty();
 
     new Setting(containerEl)
