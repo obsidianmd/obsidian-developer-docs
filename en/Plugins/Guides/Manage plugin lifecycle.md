@@ -186,7 +186,7 @@ This applies to various types of resources, including but not limited to:
 - **Intervals and timeouts:** created via `setInterval` or `setTimeout`.
 - **External connections:** web workers, network connections, WebSocket connections.
 - **Third-party libraries**: Anything that requires explicit disposal (e.g. databases, charting libraries, ...)
-- **Heavy memory allocations:** large data structures, WASM instances, etc.
+- **Heavy memory allocations:** large data structures, WASM instances, etc. See [[Manage plugin memory]].
 
 
 ## The Component Hierarchy Model
