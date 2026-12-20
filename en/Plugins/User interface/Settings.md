@@ -844,9 +844,80 @@ A `textarea` is much taller than every other control and disrupts the regular ro
 
 If the user needs to acknowledge a warning before a setting takes effect (a destructive action, an irreversible migration, a feature with non-obvious consequences), put the warning in a [[Modals|Modal]] with an explicit confirm step. If the user needs background context to understand the setting, link to a docs page from `desc` rather than inlining it.
 
+### Keep validation messages visible
+
+When a value is invalid, show the reason in the setting row and leave it there until the user fixes the value. Don't put the message in a tooltip.
+
+- For a `control`, return the message from `validate`. See [[#Validating input]].
+- In a `render` callback or a modal, pass the message to `setErrorMessage()` on the [[Setting|Setting]], which is available from Obsidian 1.13.0. It shows the message below the input and adds the `is-invalid` class to the row. Pass `null` to clear it.
+
+```ts
+{
+  name: 'File extension',
+  render: (setting) => {
+    setting.addText((text) => text
+      .setValue(this.plugin.settings.extension)
+      .onChange(async (value) => {
+        if (/\s/.test(value)) {
+          setting.setErrorMessage('Extension cannot contain spaces.');
+          return;
+        }
+        setting.setErrorMessage(null);
+        this.plugin.settings.extension = value;
+        await this.plugin.saveData(this.plugin.settings);
+      }));
+  },
+}
+```
+
+Calling `setCustomValidity()` on the input doesn't add a message to the row. Use it only if you need the browser's own validity state, such as `:invalid` or `checkValidity()`, and call `setErrorMessage()` as well. Clear both when the value becomes valid: `setErrorMessage()` doesn't change the input's validity state.
+
+For an example that checks a value before submitting it, see [[#Settings inside a modal]].
+
 ## Settings inside a modal
 
 The declarative settings API is for `PluginSettingTab` only. If your plugin opens a [[Modals|Modal]] that needs setting rows, construct [[Setting|Setting]] and [[SettingGroup|SettingGroup]] directly against the modal's `contentEl`; modals build their UI imperatively.
+
+Call `setErrorMessage()` on a setting to show a validation message below a field, both while the user types and when they try to submit an invalid value:
+
+```ts
+import { App, Modal, Setting } from 'obsidian';
+
+export class PublishDateModal extends Modal {
+  constructor(app: App, onSubmit: (date: string) => void) {
+    super(app);
+    this.setTitle('Publish date');
+
+    let date = '';
+    const dateSetting = new Setting(this.contentEl).setName('Date');
+
+    const validate = () => {
+      const isValid = /^\d{4}-\d{2}-\d{2}$/.test(date);
+      dateSetting.setErrorMessage(isValid ? null : 'Enter a date as YYYY-MM-DD.');
+      return isValid;
+    };
+
+    dateSetting.addText((text) =>
+      text.onChange((value) => {
+        date = value;
+        validate();
+      }));
+
+    new Setting(this.contentEl)
+      .addButton((button) =>
+        button
+          .setButtonText('Save')
+          .setCta()
+          .onClick(() => {
+            if (!validate()) {
+              return;
+            }
+            this.close();
+            onSubmit(date);
+          }));
+  }
+}
+```
 
 ## Legacy: imperative display() approach
 
