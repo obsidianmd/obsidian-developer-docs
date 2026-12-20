@@ -5,7 +5,92 @@ permalink: plugins/guides/load-time
 ---
 Plugins play an important role in app load time. To ensure that Obsidian behaves correctly, Obsidian loads all plugins before the user can interact with the app.
 
-You can test the startup time of Obsidian by going to **Settings** → **General** → **Advanced**. and select the stopwatch icon to debug startup time. This view indicates how long it takes for the app to launch.
+You can test the startup time of Obsidian by going to **Settings** → **General** → **Advanced**. Next to **Notify if startup takes longer than expected**, select the stopwatch icon (**Check now**). This view indicates how long it takes for the app to launch.
+
+### How do I measure my plugin's load time?
+
+Measure before you optimize, so you know where the time goes. Plugin load time has two parts:
+
+- **Evaluation**: running your `main.js` file. This includes everything at the top level of your modules, such as building lookup tables or registries.
+- **`onload`**: the work your plugin does when Obsidian loads it.
+
+#### Check the startup time view
+
+The startup time view from **Settings** → **General** → **Advanced** splits the last startup into initialization, vault, workspace, core plugins and community plugins. The **Community plugins** row shows the combined time of all enabled community plugins, so use it to check whether plugins matter at all before you look at your own.
+
+Startup time varies a lot from one launch to the next, depending on what else the device is doing. Restart Obsidian several times and compare the results, rather than relying on a single startup.
+
+#### Add performance marks
+
+To measure your own plugin, add [performance marks](https://developer.mozilla.org/en-US/docs/Web/API/Performance/mark) around evaluation and around `onload`.
+
+For evaluation, add a mark at the very start and the very end of `main.js`. If you build with esbuild, use its `banner` and `footer` options in `esbuild.config.mjs`:
+
+```js
+const context = await esbuild.context({
+	banner: {
+		js: "performance.mark('my-plugin:eval-start');",
+	},
+	footer: {
+		js: "performance.mark('my-plugin:eval-end');",
+	},
+	// ...
+});
+```
+
+For `onload`, add marks at the start and the end of the method, then measure both parts:
+
+```ts
+import { Plugin } from 'obsidian';
+
+export default class MyPlugin extends Plugin {
+	onload() {
+		performance.mark('my-plugin:onload-start');
+
+		// ...
+
+		performance.mark('my-plugin:onload-end');
+		performance.measure('my-plugin:evaluate', 'my-plugin:eval-start', 'my-plugin:eval-end');
+		performance.measure('my-plugin:onload', 'my-plugin:onload-start', 'my-plugin:onload-end');
+	}
+}
+```
+
+After Obsidian has started, run the following in the **Console** of the Developer Tools to read the results in milliseconds:
+
+```js
+performance.getEntriesByType('measure').filter((entry) => entry.name.startsWith('my-plugin:'))
+```
+
+Remove the marks before you release your plugin.
+
+#### Record a startup in the Performance panel
+
+To see what your plugin spends the time on:
+
+1. Open the **Developer Tools** by pressing `Ctrl`+`Shift`+`I` (or `Cmd`+`Option`+`I` on macOS).
+2. Select the **Performance** tab.
+3. Select **Record and reload** (`Ctrl`+`Shift`+`E`). Obsidian reloads, and the recording stops once the app has loaded.
+4. In the **Timings** track, find the measures you added.
+5. Select the time range of a measure, then select the **Bottom-up** or **Call tree** tab to see which functions took the most time.
+
+Obsidian runs your `main.js` as part of a larger task, so the time it takes doesn't show up as a separate **Evaluate script** entry. Use your marks to find it.
+
+#### Simulate a slower device
+
+A plugin that loads quickly on your computer can still be slow on a phone. To simulate a slower CPU, open **Capture settings** in the **Performance** tab, and set **CPU throttling** to **4× slowdown** or **6× slowdown** before you record.
+
+#### Profile on a mobile device
+
+To measure on a real phone or tablet, connect the Developer Tools to the device. For instructions, refer to [[Mobile development#Inspecting the webview on the actual mobile device|Inspecting the webview on the actual mobile device]]. You can then use the same marks and the **Performance** tab there.
+
+#### What to look for
+
+In larger plugins, load time usually comes from one of these:
+
+- **Bundle size.** A large `main.js` takes longer to evaluate. Check whether you bundle dependencies you don't need at startup, and make sure you release a production build.
+- **Top-level work.** Code at the top level of your modules runs during evaluation, even if your plugin never uses the result. Examples are building locale tables or registering a long list of rules. Create such data when your plugin first needs it instead.
+- **Work in `onload`.** Anything that isn't needed to register your plugin's commands, views and events can wait. Refer to [[#If you have code that you want to run at startup, where should it go?]].
 
 ### How do I improve my plugin's load time?
 
