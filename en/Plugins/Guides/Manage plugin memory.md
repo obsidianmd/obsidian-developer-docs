@@ -1,4 +1,5 @@
 ---
+description: Keep background writes, whole-vault jobs and caches from filling memory, and find leaks with heap snapshots.
 permalink: plugins/guides/memory
 ---
 
