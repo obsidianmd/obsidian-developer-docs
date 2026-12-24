@@ -1,4 +1,5 @@
 ---
+description: Set up a GitHub Actions workflow that creates a release with your theme's files whenever you push a new tag.
 permalink: themes/github-actions
 ---
 Manually releasing your theme can be time-consuming and error-prone. In this guide, you'll configure your theme to use [GitHub Actions](https://github.com/features/actions) to automatically create a release when you create a new tag.
