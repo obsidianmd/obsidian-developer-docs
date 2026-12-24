@@ -1,4 +1,5 @@
 ---
+description: Use CodeMirror decorations to add, replace, or style content in the editor, and choose between a view plugin and a state field to provide them.
 permalink: plugins/editor/decorations
 ---
 Decorations let you control how to draw or style content in [[Editor extensions|editor extensions]]. If you intend to change the look and feel by adding, replacing, or styling elements in the editor, you most likely need to use decorations.

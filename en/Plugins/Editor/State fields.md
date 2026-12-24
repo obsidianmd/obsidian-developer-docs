@@ -1,4 +1,5 @@
 ---
+description: Build a state field, an editor extension that manages custom editor state, by defining and dispatching state effects in a calculator example.
 permalink: plugins/editor/state-fields
 ---
 A state field is an [[Editor extensions|editor extension]] that lets you manage custom editor state. This page walks you through building a state field by implementing a calculator extension.

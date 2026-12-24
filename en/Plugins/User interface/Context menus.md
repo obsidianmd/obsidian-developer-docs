@@ -1,4 +1,5 @@
 ---
+description: Open a context menu with the Menu class at the mouse or at a position, and add your own items to the file menu and the editor menu.
 permalink: plugins/ui/context-menus
 ---
 If you want to open up a context menu, use [[Menu|Menu]]:

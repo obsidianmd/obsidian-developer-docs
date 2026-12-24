@@ -1,4 +1,5 @@
 ---
+description: Let users configure your plugin through a declarative settings tab built from getSettingDefinitions(), and save and load settings with defaults.
 permalink: plugins/ui/settings
 ---
 If you want users to be able to configure parts of your plugin themselves, you can expose them as _settings_.
