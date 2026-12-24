@@ -1,4 +1,5 @@
 ---
+description: Index of the CSS variables Obsidian defines, grouped into foundations, components, editor, plugins, window, and Obsidian Publish.
 permalink: css
 ---
 ### Foundations

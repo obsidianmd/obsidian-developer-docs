@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style tags, such as their size, colors, background, and border.
 permalink: css/tag
 ---
 

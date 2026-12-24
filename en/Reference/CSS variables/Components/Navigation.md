@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style navigation items, such as files and folders in the file explorer, and collapsible navigation headings.
 permalink: css/navigation
 ---
 

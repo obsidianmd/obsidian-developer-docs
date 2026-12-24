@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style the window frame and the title bar, such as the title bar background and border.
 permalink: css/window-frame
 ---
 

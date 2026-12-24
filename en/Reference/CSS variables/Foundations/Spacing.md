@@ -5,6 +5,7 @@ aliases:
   - Padding
   - Margins
   - Size
+description: CSS variables for the 4-pixel grid that Obsidian uses for padding and margins, so layouts scale across screen densities.
 permalink: css/spacing
 ---
 

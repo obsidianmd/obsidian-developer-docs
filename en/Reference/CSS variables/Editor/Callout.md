@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style callouts, such as their color, icon, and border, and the color of each callout type.
 permalink: css/callout
 ---
 

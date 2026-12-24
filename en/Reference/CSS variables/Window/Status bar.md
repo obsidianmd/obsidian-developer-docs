@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style the status bar, such as its background, border, and font size.
 permalink: css/status-bar
 ---
 

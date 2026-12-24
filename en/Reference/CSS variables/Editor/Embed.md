@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style embedded files, such as their maximum height, background, and border.
 permalink: css/embed
 ---
 

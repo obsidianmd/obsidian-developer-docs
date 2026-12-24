@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style Obsidian Publish site components, such as the component titles, the outline, and the graph.
 permalink: css/publish/components
 ---
 

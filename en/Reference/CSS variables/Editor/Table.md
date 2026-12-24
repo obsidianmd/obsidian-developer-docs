@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style tables, such as their background, borders, and cell alignment.
 permalink: css/table
 ---
 

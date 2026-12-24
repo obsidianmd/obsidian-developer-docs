@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style the sidebars, such as the font size of Markdown in a sidebar and the display of tab text.
 permalink: css/sidebar
 ---
 

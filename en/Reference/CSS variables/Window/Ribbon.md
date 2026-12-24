@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style the ribbon, such as its background, width, and padding.
 permalink: css/ribbon
 ---
 
