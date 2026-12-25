@@ -54,11 +54,25 @@ We encourage developers to collaborate on fewer high-quality projects than many 
 [Forks](https://en.wikipedia.org/wiki/Fork_\(software_development\)) are not allowed in the Community directory unless they meet one of the following criteria:
 
 - The fork has received explicit written approval from the original author in a publicly verifiable way.
-- The fork author can show proof that the original author is unreachable and has not updated the project for at least 6 months. After those 6 months have passed, contact the original author and allow them 30 days to publicly acknowledge your request before proceeding.
+- The fork author can show proof that the original author is unreachable and has not updated the project for at least 6 months. After those 6 months have passed, open an issue on the original repository that asks for permission to publish your fork, and allow the original author 30 days to publicly acknowledge your request before proceeding. The request must be publicly verifiable, so an email doesn't count, and neither does an issue or pull request about something else.
 
 In both cases, the original author must be credited as a contributor to the new project.
 
 If your project diverges from existing options, it should not be a fork. Start fresh with a new repository and your own code. It should inherit no code from the original repo without explicit permission.
+
+#### Take over an existing plugin ID
+
+A fork that meets the criteria above can ask to take over the ID of the original plugin instead of being listed under a new one. Existing users then keep receiving updates from your repository.
+
+A takeover is for continuing the development of an existing plugin, not for moving its users to a different plugin. Your fork must work the same way for existing users and keep their settings.
+
+To request a takeover:
+
+1. Open an issue on the original repository that asks to take over the plugin ID, and state that you'll credit the original author.
+2. Allow the original author 30 days to respond in the issue.
+3. If they approve or don't respond, create a post in the `#community-directory` channel on [Discord](https://discord.com/channels/686053708261228577/1514299829474558013). Include the plugin ID and links to the issue, the original repository, and your fork.
+
+The Obsidian team reviews each request, and changes the repository of the existing entry if the request is approved.
 
 ## Reporting violations
 
