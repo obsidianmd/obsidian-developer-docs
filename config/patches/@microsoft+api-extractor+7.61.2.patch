@@ -1,0 +1,22 @@
+diff --git a/node_modules/@microsoft/api-extractor/lib-commonjs/collector/Collector.js b/node_modules/@microsoft/api-extractor/lib-commonjs/collector/Collector.js
+index b33123d..1f29743 100644
+--- a/node_modules/@microsoft/api-extractor/lib-commonjs/collector/Collector.js
++++ b/node_modules/@microsoft/api-extractor/lib-commonjs/collector/Collector.js
+@@ -674,7 +674,7 @@ class Collector {
+             const parentApiItemMetadata = this.fetchApiItemMetadata(astDeclaration.parent);
+             options.effectiveReleaseTag =
+                 options.declaredReleaseTag === api_extractor_model_1.ReleaseTag.None
+-                    ? parentApiItemMetadata.effectiveReleaseTag
++                    ? api_extractor_model_1.ReleaseTag.Internal
+                     : options.declaredReleaseTag;
+             options.releaseTagSameAsParent =
+                 parentApiItemMetadata.effectiveReleaseTag === options.effectiveReleaseTag;
+@@ -701,7 +701,7 @@ class Collector {
+                     }
+                 }
+             }
+-            options.effectiveReleaseTag = api_extractor_model_1.ReleaseTag.Public;
++            options.effectiveReleaseTag = api_extractor_model_1.ReleaseTag.Internal;
+         }
+         const apiItemMetadata = new ApiItemMetadata_1.ApiItemMetadata(options);
+         if (parserContext) {
