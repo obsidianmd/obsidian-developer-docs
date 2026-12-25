@@ -1,1 +1,2 @@
 * text=auto
+config/patches/*.patch text eol=lf
