@@ -54,7 +54,7 @@ In this step, you'll submit your theme through the Obsidian Community directory.
 
 The directory processes the `manifest.json` at the HEAD of your repository's default branch, so make sure it's accurate and committed before submitting.
 
-When a user installs your theme, Obsidian downloads `manifest.json` and `theme.css` from the GitHub release whose tag matches the `version` in your manifest, so the release from Step 2 is required in addition to the committed manifest.
+When a user installs your theme, Obsidian downloads `manifest.json` and `theme.css` from the GitHub release whose tag matches the `version` in your manifest, so the release from Step 2 is required in addition to the committed manifest. For how Obsidian chooses the release, including for users on older versions of Obsidian, refer to [[Release selection]].
 
 ## Step 4: Address review feedback
 
