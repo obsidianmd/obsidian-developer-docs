@@ -13,3 +13,8 @@ Thumbs.db
 .idea/
 .vscode/
 .vs/
+
+# Build TypeScript docs
+config/input/
+config/node_modules/
+config/obsidian.d.ts

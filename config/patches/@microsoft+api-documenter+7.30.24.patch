@@ -1,0 +1,324 @@
+diff --git a/node_modules/@microsoft/api-documenter/lib-commonjs/documenters/MarkdownDocumenter.js b/node_modules/@microsoft/api-documenter/lib-commonjs/documenters/MarkdownDocumenter.js
+index 4a8294f..e3d8c7b 100644
+--- a/node_modules/@microsoft/api-documenter/lib-commonjs/documenters/MarkdownDocumenter.js
++++ b/node_modules/@microsoft/api-documenter/lib-commonjs/documenters/MarkdownDocumenter.js
+@@ -96,7 +96,7 @@ class MarkdownDocumenter {
+         const configuration = this.#tsdocConfiguration;
+         const output = new tsdoc_1.DocSection({ configuration });
+         this.#writeBreadcrumb(output, apiItem);
+-        const scopedName = apiItem.getScopedNameWithinPackage();
++        const scopedName = Utilities_1.Utilities.getScopedName(apiItem);
+         switch (apiItem.kind) {
+             case api_extractor_model_1.ApiItemKind.Class:
+                 output.appendNode(new DocHeading_1.DocHeading({ configuration, title: `${scopedName} class` }));
+@@ -739,7 +739,7 @@ class MarkdownDocumenter {
+             parametersTable.addRow(new DocTableRow_1.DocTableRow({ configuration }, [
+                 new DocTableCell_1.DocTableCell({ configuration }, [
+                     new tsdoc_1.DocParagraph({ configuration }, [
+-                        new tsdoc_1.DocPlainText({ configuration, text: apiParameter.name })
++                        new tsdoc_1.DocCodeSpan({ configuration, code: apiParameter.name })
+                     ])
+                 ]),
+                 new DocTableCell_1.DocTableCell({ configuration }, [
+@@ -771,7 +771,7 @@ class MarkdownDocumenter {
+         const configuration = this.#tsdocConfiguration;
+         const paragraph = new tsdoc_1.DocParagraph({ configuration });
+         if (!excerpt.text.trim()) {
+-            paragraph.appendNode(new tsdoc_1.DocPlainText({ configuration, text: '(not declared)' }));
++            paragraph.appendNode(new tsdoc_1.DocCodeSpan({ configuration, code: '(not declared)' }));
+         }
+         else {
+             this.#appendExcerptWithHyperlinks(paragraph, excerpt);
+@@ -796,14 +796,14 @@ class MarkdownDocumenter {
+                 docNodeContainer.appendNode(new tsdoc_1.DocLinkTag({
+                     configuration,
+                     tagName: '@link',
+-                    linkText: unwrappedTokenText,
++                    linkText: '`' + unwrappedTokenText + '`',
+                     urlDestination: this.#getLinkFilenameForApiItem(apiItemResult.resolvedApiItem)
+                 }));
+                 return;
+             }
+         }
+         // Otherwise append non-hyperlinked text
+-        docNodeContainer.appendNode(new tsdoc_1.DocPlainText({ configuration, text: unwrappedTokenText }));
++        docNodeContainer.appendNode(new tsdoc_1.DocCodeSpan({ configuration, code: unwrappedTokenText }));
+     }
+     #createTitleCell(apiItem) {
+         const configuration = this.#tsdocConfiguration;
+@@ -811,12 +811,27 @@ class MarkdownDocumenter {
+         if (api_extractor_model_1.ApiOptionalMixin.isBaseClassOf(apiItem) && apiItem.isOptional) {
+             linkText += '?';
+         }
++        let i = 0;
++        if (api_extractor_model_1.ApiParameterListMixin.isBaseClassOf(apiItem)) {
++            for (const parameter of apiItem.parameters) {
++                let next = false;
++                for (const token of parameter.parameterTypeExcerpt.tokens) {
++                    if (next) {
++                        i++;
++                        if (i === 1) {
++                            linkText = linkText.replace('name', 'name: ' + token.text);
++                        }
++                    }
++                    next = token.text.includes('on(name:');
++                }
++            }
++        }
+         return new DocTableCell_1.DocTableCell({ configuration }, [
+             new tsdoc_1.DocParagraph({ configuration }, [
+                 new tsdoc_1.DocLinkTag({
+                     configuration,
+                     tagName: '@link',
+-                    linkText: linkText,
++                    linkText: '`' + linkText + '`',
+                     urlDestination: this.#getLinkFilenameForApiItem(apiItem)
+                 })
+             ])
+@@ -920,13 +935,9 @@ class MarkdownDocumenter {
+     }
+     #writeBreadcrumb(output, apiItem) {
+         const configuration = this.#tsdocConfiguration;
+-        output.appendNodeInParagraph(new tsdoc_1.DocLinkTag({
+-            configuration,
+-            tagName: '@link',
+-            linkText: 'Home',
+-            urlDestination: this.#getLinkFilenameForApiItem(this.#apiModel)
+-        }));
+-        for (const hierarchyItem of apiItem.getHierarchy()) {
++        for (const [index, hierarchyItem] of apiItem.getHierarchy().entries()) {
++            if (hierarchyItem.displayName === 'obsidian')
++                continue;
+             switch (hierarchyItem.kind) {
+                 case api_extractor_model_1.ApiItemKind.Model:
+                 case api_extractor_model_1.ApiItemKind.EntryPoint:
+@@ -934,19 +945,24 @@ class MarkdownDocumenter {
+                     // We don't show the entry point because today API Extractor doesn't support multiple entry points;
+                     // this may change in the future.
+                     break;
+-                default:
+-                    output.appendNodesInParagraph([
+-                        new tsdoc_1.DocPlainText({
+-                            configuration,
+-                            text: ' > '
+-                        }),
+-                        new tsdoc_1.DocLinkTag({
+-                            configuration,
+-                            tagName: '@link',
+-                            linkText: hierarchyItem.displayName,
+-                            urlDestination: this.#getLinkFilenameForApiItem(hierarchyItem)
+-                        })
+-                    ]);
++                default: {
++                    // skip index and obsidian
++                    if (index > 3) {
++                        output.appendNodesInParagraph([
++                            new tsdoc_1.DocPlainText({
++                                configuration,
++                                text: ' › '
++                            })
++                        ]);
++                    }
++                    const eventName = index === 4 ? Utilities_1.Utilities.getEventName(hierarchyItem) : undefined;
++                    output.appendNodeInParagraph(new tsdoc_1.DocLinkTag({
++                        configuration,
++                        tagName: '@link',
++                        linkText: eventName ? `${hierarchyItem.displayName}(${eventName})` : '`' + hierarchyItem.displayName + '`',
++                        urlDestination: this.#getLinkFilenameForApiItem(hierarchyItem)
++                    }));
++                }
+             }
+         }
+     }
+@@ -1016,9 +1032,13 @@ class MarkdownDocumenter {
+         let baseName = '';
+         for (const hierarchyItem of apiItem.getHierarchy()) {
+             // For overloaded methods, add a suffix such as "MyClass.myMethod_2".
+-            let qualifiedName = Utilities_1.Utilities.getSafeFilenameForName(hierarchyItem.displayName);
++            let qualifiedName = hierarchyItem.displayName;
+             if (api_extractor_model_1.ApiParameterListMixin.isBaseClassOf(hierarchyItem)) {
+-                if (hierarchyItem.overloadIndex > 1) {
++                const eventName = Utilities_1.Utilities.getEventName(hierarchyItem);
++                if (eventName) {
++                    qualifiedName += `(${eventName})`;
++                }
++                else if (hierarchyItem.overloadIndex > 1) {
+                     // Subtract one for compatibility with earlier releases of API Documenter.
+                     // (This will get revamped when we fix GitHub issue #1308)
+                     qualifiedName += `_${hierarchyItem.overloadIndex - 1}`;
+@@ -1039,7 +1059,7 @@ class MarkdownDocumenter {
+         return baseName + '.md';
+     }
+     #getLinkFilenameForApiItem(apiItem) {
+-        return './' + this.#getFilenameForApiItem(apiItem);
++        return this.#getFilenameForApiItem(apiItem);
+     }
+     #deleteOldOutputFiles() {
+         console.log('Deleting old output from ' + this.#outputFolder);
+diff --git a/node_modules/@microsoft/api-documenter/lib-commonjs/markdown/CustomMarkdownEmitter.js b/node_modules/@microsoft/api-documenter/lib-commonjs/markdown/CustomMarkdownEmitter.js
+index 1be12df..f76a2d3 100644
+--- a/node_modules/@microsoft/api-documenter/lib-commonjs/markdown/CustomMarkdownEmitter.js
++++ b/node_modules/@microsoft/api-documenter/lib-commonjs/markdown/CustomMarkdownEmitter.js
+@@ -6,6 +6,7 @@ exports.CustomMarkdownEmitter = void 0;
+ const terminal_1 = require("@rushstack/terminal");
+ const CustomDocNodeKind_1 = require("../nodes/CustomDocNodeKind");
+ const MarkdownEmitter_1 = require("./MarkdownEmitter");
++const Utilities_1 = require("../utils/Utilities");
+ class CustomMarkdownEmitter extends MarkdownEmitter_1.MarkdownEmitter {
+     #apiModel;
+     constructor(apiModel) {
+@@ -64,42 +65,34 @@ class CustomMarkdownEmitter extends MarkdownEmitter_1.MarkdownEmitter {
+                         columnCount = row.cells.length;
+                     }
+                 }
+-                writer.write('<table>');
+-                if (docTable.header) {
+-                    writer.write('<thead><tr>');
+-                    for (let i = 0; i < columnCount; ++i) {
+-                        writer.write('<th>');
+-                        writer.ensureNewLine();
+-                        writer.writeLine();
+-                        const cell = docTable.header.cells[i];
+-                        if (cell) {
+-                            this.writeNode(cell.content, context, false);
+-                        }
+-                        writer.ensureNewLine();
+-                        writer.writeLine();
+-                        writer.write('</th>');
++                // Obsidian does not render Markdown inside HTML tables, so write a Markdown table.
++                context.insideTable = true;
++                writer.write('| ');
++                for (let i = 0; i < columnCount; ++i) {
++                    writer.write(' ');
++                    const cell = docTable.header?.cells[i];
++                    if (cell) {
++                        this.writeNode(cell.content, context, false);
+                     }
+-                    writer.write('</tr></thead>');
++                    writer.write(' |');
++                }
++                writer.writeLine();
++                writer.write('| ');
++                for (let i = 0; i < columnCount; ++i) {
++                    writer.write(' --- |');
+                 }
+                 writer.writeLine();
+-                writer.write('<tbody>');
+                 for (const row of docTable.rows) {
+-                    writer.write('<tr>');
++                    writer.write('| ');
+                     for (const cell of row.cells) {
+-                        writer.write('<td>');
+-                        writer.ensureNewLine();
+-                        writer.writeLine();
++                        writer.write(' ');
+                         this.writeNode(cell.content, context, false);
+-                        writer.ensureNewLine();
+-                        writer.writeLine();
+-                        writer.write('</td>');
++                        writer.write(' |');
+                     }
+-                    writer.write('</tr>');
+                     writer.writeLine();
+                 }
+-                writer.write('</tbody>');
+-                writer.write('</table>');
+-                writer.ensureSkippedLine();
++                writer.writeLine();
++                context.insideTable = false;
+                 break;
+             }
+             case CustomDocNodeKind_1.CustomDocNodeKind.EmphasisSpan: {
+@@ -126,7 +119,7 @@ class CustomMarkdownEmitter extends MarkdownEmitter_1.MarkdownEmitter {
+                 let linkText = docLinkTag.linkText || '';
+                 if (linkText.length === 0) {
+                     // Generate a name such as Namespace1.Namespace2.MyClass.myMethod()
+-                    linkText = result.resolvedApiItem.getScopedNameWithinPackage();
++                    linkText = Utilities_1.Utilities.getScopedName(result.resolvedApiItem);
+                 }
+                 if (linkText.length > 0) {
+                     const encodedLinkText = this.getEscapedText(linkText.replace(/\s+/g, ' '));
+diff --git a/node_modules/@microsoft/api-documenter/lib-commonjs/markdown/MarkdownEmitter.js b/node_modules/@microsoft/api-documenter/lib-commonjs/markdown/MarkdownEmitter.js
+index 1c3faed..b21e5c0 100644
+--- a/node_modules/@microsoft/api-documenter/lib-commonjs/markdown/MarkdownEmitter.js
++++ b/node_modules/@microsoft/api-documenter/lib-commonjs/markdown/MarkdownEmitter.js
+@@ -63,9 +63,15 @@ class MarkdownEmitter {
+             }
+             case tsdoc_1.DocNodeKind.CodeSpan: {
+                 const docCodeSpan = docNode;
+-                writer.write('`');
+-                writer.write(docCodeSpan.code);
+-                writer.write('`');
++                if (context.insideTable) {
++                    const parts = this.getTableEscapedText(docCodeSpan.code).split(/\r?\n/g);
++                    writer.write('<code>' + parts.join('</code><br/><code>') + '</code>');
++                }
++                else {
++                    writer.write('`');
++                    writer.write(docCodeSpan.code);
++                    writer.write('`');
++                }
+                 break;
+             }
+             case tsdoc_1.DocNodeKind.LinkTag: {
+@@ -84,9 +90,22 @@ class MarkdownEmitter {
+             case tsdoc_1.DocNodeKind.Paragraph: {
+                 const docParagraph = docNode;
+                 const trimmedParagraph = tsdoc_1.DocNodeTransforms.trimSpacesInParagraph(docParagraph);
+-                this.writeNodes(trimmedParagraph.nodes, context);
+-                writer.ensureNewLine();
+-                writer.writeLine();
++                if (context.insideTable) {
++                    if (docNodeSiblings) {
++                        // Write the <p> tags only if the paragraph turns out to have content.
++                        writer.writeTentative('<p>', '</p>', () => {
++                            this.writeNodes(trimmedParagraph.nodes, context);
++                        });
++                    }
++                    else {
++                        this.writeNodes(trimmedParagraph.nodes, context);
++                    }
++                }
++                else {
++                    this.writeNodes(trimmedParagraph.nodes, context);
++                    writer.ensureNewLine();
++                    writer.writeLine();
++                }
+                 break;
+             }
+             case tsdoc_1.DocNodeKind.FencedCode: {
+diff --git a/node_modules/@microsoft/api-documenter/lib-commonjs/utils/Utilities.js b/node_modules/@microsoft/api-documenter/lib-commonjs/utils/Utilities.js
+index 6fc5314..8fb35b6 100644
+--- a/node_modules/@microsoft/api-documenter/lib-commonjs/utils/Utilities.js
++++ b/node_modules/@microsoft/api-documenter/lib-commonjs/utils/Utilities.js
+@@ -15,6 +15,30 @@ class Utilities {
+         }
+         return apiItem.displayName;
+     }
++    /**
++     * Returns the quoted event name of an event overload, such as "'create'" for "on(name: 'create', ...)".
++     */
++    static getEventName(apiItem) {
++        if (!api_extractor_model_1.ApiParameterListMixin.isBaseClassOf(apiItem)) {
++            return undefined;
++        }
++        for (const parameter of apiItem.parameters) {
++            for (const token of parameter.parameterTypeExcerpt.tokens) {
++                if (token.text.startsWith("'") && token.text.endsWith("'") && !token.text.includes('|')) {
++                    return token.text;
++                }
++            }
++        }
++        return undefined;
++    }
++    /**
++     * Returns a name such as "Vault.getFiles()", or "Vault.on('create')" for an event overload.
++     */
++    static getScopedName(apiItem) {
++        const scopedName = apiItem.getScopedNameWithinPackage();
++        const eventName = Utilities.getEventName(apiItem);
++        return eventName ? scopedName.replace(/\(\)$/, () => `(${eventName})`) : scopedName;
++    }
+     /**
+      * Converts bad filename characters to underscores.
+      */

@@ -8,34 +8,24 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v4
 
       - name: Use Node.js
-        uses: actions/setup-node@v3
+        uses: actions/setup-node@v4
         with:
-          node-version: "16.x"
+          node-version: "26.x"
 
       - name: get latest d.ts
         working-directory: ./config
         run: wget https://raw.githubusercontent.com/obsidianmd/obsidian-api/master/obsidian.d.ts
 
-      - name: Clone rushstack fork
-        run: git clone https://github.com/joethei/rushstack.git
-
-      - name: Install Rush
-        run: npm install -g @microsoft/rush
-
-      - name: Build Rushstack
-        working-directory: ./rushstack
-        continue-on-error: true
-        run: |
-          rush update --bypass-policy
-          rush build -t api-extractor -t api-documenter
+      - name: Install API Extractor and API Documenter
+        working-directory: ./config
+        run: npm ci
 
       - name: Run API Extractor
-        run: |
-          cd config
-          ../rushstack/apps/api-extractor/bin/api-extractor run --local --verbose
+        working-directory: ./config
+        run: npx api-extractor run --local --verbose
 
       - name: Pre-Process API Extractor output
         working-directory: ./config
@@ -43,7 +33,7 @@ jobs:
 
       - name: Generate API docs
         working-directory: ./config
-        run: ../rushstack/apps/api-documenter/bin/api-documenter generate --output ../en/Reference/TypeScript\ API
+        run: npx api-documenter generate --output ../en/Reference/TypeScript\ API
 
       - name: Post-process Markdown
         working-directory: ./config
