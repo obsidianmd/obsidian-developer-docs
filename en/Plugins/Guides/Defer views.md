@@ -15,7 +15,7 @@ If your plugin is iterating the workspace (using either `iterateAllLeaves` or `g
 // Bad
 workspace.iterateAllLeaves(leaf => {
     if (leaf.view.getViewType() === 'my-view') {
-        let view = leaf.view as MyCustomView;
+        const view = leaf.view as MyCustomView;
         ...
     }
 });
@@ -30,14 +30,14 @@ workspace.iterateAllLeaves(leaf => {
 
 ```ts
 // Bad
-let leaf = workspace.getLeavesOfType('my-view').first();
+const leaf = workspace.getLeavesOfType('my-view').first();
 if (leaf) {
-	let view = leaf.view as MyCustomView;
+	const view = leaf.view as MyCustomView;
 }
 ...
 
 // Good
-let leaf = workspace.getLeavesOfType('my-view').first();
+const leaf = workspace.getLeavesOfType('my-view').first();
 if (leaf && leaf.view instanceof MyCustomView) {
     ...
 }
@@ -54,11 +54,11 @@ If your plugin needs to access an instance of `CustomView` in the workspace, you
 For most use cases, the solution is simple:
 
 ```ts
-let leaf = workspace.getLeavesOfType('my-view').first();
+const leaf = workspace.getLeavesOfType('my-view').first();
 if (leaf) {
 	await workspace.revealLeaf(leaf); // Ensure the view is visible, `await` it to make sure the view is fully loaded
 	if (leaf.view instanceof MyCustomView) {
-		let view = leaf.view; // You now have your CustomView
+		const view = leaf.view; // You now have your CustomView
 	}
 }
 ```
@@ -72,8 +72,8 @@ There are some cases where you want to access a view without revealing it. For e
 In this case, you will need to manually request that the view is loaded.
 
 ```ts
-let leaves = workspace.getLeavesOfType('my-view');
-for (let leaf of leaves) {
+const leaves = workspace.getLeavesOfType('my-view');
+for (const leaf of leaves) {
   if (requireApiVersion('1.7.2')) {
     await leaf.loadIfDeferred(); // Ensure view is fully loaded
   }

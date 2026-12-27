@@ -86,7 +86,7 @@ The following example builds a DOM element using a string that contains user inp
 
 ```ts
 function showName(name: string) {
-  let containerElement = document.querySelector('.my-container');
+  const containerElement = document.querySelector('.my-container');
   // DON'T DO THIS
   containerElement.innerHTML = `<div class="my-class"><b>Your name is: </b>${name}</div>`;
 }
@@ -184,8 +184,8 @@ this.registerView(MY_VIEW_TYPE, () => new MyCustomView());
 To access the view from your plugin, use `Workspace.getLeavesOfType()`:
 
 ```ts
-for (let leaf of app.workspace.getLeavesOfType(MY_VIEW_TYPE)) {
-  let view = leaf.view;
+for (const leaf of app.workspace.getLeavesOfType(MY_VIEW_TYPE)) {
+  const view = leaf.view;
   if (view instanceof MyCustomView) {
     // ...
   }
@@ -299,7 +299,7 @@ class MyPlugin extends Plugin {
     this.editorExtension.length = 0;
 
     // Create new editor extension
-    let myNewExtension = this.createEditorExtension();
+    const myNewExtension = this.createEditorExtension();
     // Add it to the array
     this.editorExtension.push(myNewExtension);
 
@@ -369,8 +369,8 @@ Do this instead:
 ```ts
 async function AsyncTest(): Promise<string | null> {
   try {
-    let res = await requestUrl('https://example.com');
-    let text = await res.text;
+    const res = await requestUrl('https://example.com');
+    const text = await res.text;
     return text;
   }
   catch (e) {

@@ -42,7 +42,7 @@ export const calculatorField = StateField.define<number>({
   update(oldState: number, transaction: Transaction): number {
     let newState = oldState;
 
-    for (let effect of transaction.effects) {
+    for (const effect of transaction.effects) {
       if (effect.is(addEffect)) {
         newState += effect.value;
       } else if (effect.is(subtractEffect)) {
