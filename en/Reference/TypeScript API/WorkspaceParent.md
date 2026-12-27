@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceParent"
+description: "The WorkspaceParent class in the Obsidian API."
 cssclasses: hide-title
 ---
 

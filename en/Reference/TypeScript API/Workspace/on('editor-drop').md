@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.on('editor-drop')"
+description: "Triggered when the editor receives a drop event."
 cssclasses: hide-title
 ---
 

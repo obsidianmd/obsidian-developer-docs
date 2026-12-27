@@ -1,5 +1,6 @@
 ---
 aliases: "Plugin.addStatusBarItem"
+description: "Adds a status bar item to the bottom of the app."
 cssclasses: hide-title
 ---
 

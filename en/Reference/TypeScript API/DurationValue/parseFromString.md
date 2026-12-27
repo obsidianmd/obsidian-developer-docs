@@ -1,5 +1,6 @@
 ---
 aliases: "DurationValue.parseFromString"
+description: "Create a new DurationValue using an ISO 8601 duration."
 cssclasses: hide-title
 ---
 

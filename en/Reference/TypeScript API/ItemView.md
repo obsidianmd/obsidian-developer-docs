@@ -1,5 +1,6 @@
 ---
 aliases: "ItemView"
+description: "The ItemView class in the Obsidian API."
 cssclasses: hide-title
 ---
 

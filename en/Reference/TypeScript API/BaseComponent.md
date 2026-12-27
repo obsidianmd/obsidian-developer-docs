@@ -1,5 +1,6 @@
 ---
 aliases: "BaseComponent"
+description: "The BaseComponent class in the Obsidian API."
 cssclasses: hide-title
 ---
 

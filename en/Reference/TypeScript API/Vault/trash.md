@@ -1,5 +1,6 @@
 ---
 aliases: "Vault.trash"
+description: "Tries to move to system trash."
 cssclasses: hide-title
 ---
 

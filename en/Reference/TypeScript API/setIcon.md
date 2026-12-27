@@ -1,5 +1,6 @@
 ---
 aliases: "setIcon"
+description: "Insert an SVG into the element from an iconId."
 cssclasses: hide-title
 ---
 

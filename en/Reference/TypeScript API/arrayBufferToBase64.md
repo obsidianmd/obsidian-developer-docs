@@ -1,5 +1,6 @@
 ---
 aliases: "arrayBufferToBase64"
+description: "The arrayBufferToBase64() function in the Obsidian API."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "TooltipOptions.classes"
+description: "The classes property of the TooltipOptions interface."
 cssclasses: hide-title
 ---
 

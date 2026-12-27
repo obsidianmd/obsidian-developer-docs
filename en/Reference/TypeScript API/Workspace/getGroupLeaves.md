@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.getGroupLeaves"
+description: "Get all leaves that belong to a group."
 cssclasses: hide-title
 ---
 

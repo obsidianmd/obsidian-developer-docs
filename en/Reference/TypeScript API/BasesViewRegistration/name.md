@@ -1,5 +1,6 @@
 ---
 aliases: "BasesViewRegistration.name"
+description: "The name property of the BasesViewRegistration interface."
 cssclasses: hide-title
 ---
 

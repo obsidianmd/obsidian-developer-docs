@@ -1,5 +1,6 @@
 ---
 aliases: "ListValue.length"
+description: "The length() method of the ListValue class."
 cssclasses: hide-title
 ---
 

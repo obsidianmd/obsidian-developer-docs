@@ -1,5 +1,6 @@
 ---
 aliases: "MenuSeparator"
+description: "The MenuSeparator class in the Obsidian API."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "TagValue.(constructor)"
+description: "The constructor of the TagValue class."
 cssclasses: hide-title
 ---
 

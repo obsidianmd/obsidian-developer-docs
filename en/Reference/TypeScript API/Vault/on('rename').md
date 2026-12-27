@@ -1,5 +1,6 @@
 ---
 aliases: "Vault.on('rename')"
+description: "Called when a file is renamed."
 cssclasses: hide-title
 ---
 

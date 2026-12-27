@@ -1,5 +1,6 @@
 ---
 aliases: "SuggestModal.setPlaceholder"
+description: "The setPlaceholder() method of the SuggestModal class."
 cssclasses: hide-title
 ---
 

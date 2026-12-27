@@ -1,5 +1,6 @@
 ---
 aliases: "BasesViewConfig.get"
+description: "Retrieve the user-configured value of options exposed in BasesViewRegistration.options."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "Component.addChild"
+description: "Adds a child component, loading it if this component is loaded."
 cssclasses: hide-title
 ---
 

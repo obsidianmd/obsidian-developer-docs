@@ -1,5 +1,6 @@
 ---
 aliases: "EditorSuggest"
+description: "The EditorSuggest class in the Obsidian API."
 cssclasses: hide-title
 ---
 

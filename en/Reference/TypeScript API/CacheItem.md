@@ -1,5 +1,6 @@
 ---
 aliases: "CacheItem"
+description: "The CacheItem interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

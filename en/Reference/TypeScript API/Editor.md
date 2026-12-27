@@ -1,5 +1,6 @@
 ---
 aliases: "Editor"
+description: "A common interface that bridges the gap between CodeMirror 5 and CodeMirror 6."
 cssclasses: hide-title
 ---
 

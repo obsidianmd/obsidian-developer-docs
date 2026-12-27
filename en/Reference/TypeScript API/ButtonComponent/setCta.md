@@ -1,5 +1,6 @@
 ---
 aliases: "ButtonComponent.setCta"
+description: "The setCta() method of the ButtonComponent class."
 cssclasses: hide-title
 ---
 

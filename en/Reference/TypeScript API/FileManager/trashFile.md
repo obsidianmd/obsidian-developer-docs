@@ -1,5 +1,6 @@
 ---
 aliases: "FileManager.trashFile"
+description: "Remove a file or a folder from the vault according the user's preferred 'trash' options (either moving the file to .trash/ or the OS trash bin)."
 cssclasses: hide-title
 ---
 

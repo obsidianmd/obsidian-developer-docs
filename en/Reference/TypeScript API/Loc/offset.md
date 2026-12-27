@@ -1,5 +1,6 @@
 ---
 aliases: "Loc.offset"
+description: "Number of characters from the beginning of the file."
 cssclasses: hide-title
 ---
 

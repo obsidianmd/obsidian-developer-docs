@@ -1,5 +1,6 @@
 ---
 aliases: "Vault.on('create')"
+description: "Called when a file is created."
 cssclasses: hide-title
 ---
 

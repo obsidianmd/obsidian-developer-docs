@@ -1,5 +1,6 @@
 ---
 aliases: "EditorSuggest.getSuggestions"
+description: "Generate suggestion items based on this context."
 cssclasses: hide-title
 ---
 

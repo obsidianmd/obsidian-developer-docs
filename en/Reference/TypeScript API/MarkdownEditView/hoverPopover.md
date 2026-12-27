@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownEditView.hoverPopover"
+description: "The hoverPopover property of the MarkdownEditView class."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "ToggleComponent.setValue"
+description: "The setValue() method of the ToggleComponent class."
 cssclasses: hide-title
 ---
 

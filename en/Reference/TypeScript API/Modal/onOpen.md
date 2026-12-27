@@ -1,5 +1,6 @@
 ---
 aliases: "Modal.onOpen"
+description: "The onOpen() method of the Modal class."
 cssclasses: hide-title
 ---
 

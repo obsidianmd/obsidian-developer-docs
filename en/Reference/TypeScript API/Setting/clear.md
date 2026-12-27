@@ -1,5 +1,6 @@
 ---
 aliases: "Setting.clear"
+description: "The clear() method of the Setting class."
 cssclasses: hide-title
 ---
 

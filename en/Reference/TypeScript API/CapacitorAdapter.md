@@ -1,5 +1,6 @@
 ---
 aliases: "CapacitorAdapter"
+description: "Implementation of the vault adapter for mobile devices."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "SearchComponent.clearButtonEl"
+description: "The clearButtonEl property of the SearchComponent class."
 cssclasses: hide-title
 ---
 

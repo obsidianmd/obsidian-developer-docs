@@ -1,5 +1,6 @@
 ---
 aliases: "EditorSuggestTriggerInfo.query"
+description: "They query string (usually the text between start and end) that will be used to generate the suggestion content."
 cssclasses: hide-title
 ---
 

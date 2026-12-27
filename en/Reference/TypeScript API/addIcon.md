@@ -1,5 +1,6 @@
 ---
 aliases: "addIcon"
+description: "Adds an icon to the library."
 cssclasses: hide-title
 ---
 

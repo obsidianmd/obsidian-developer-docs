@@ -1,5 +1,6 @@
 ---
 aliases: "Tasks"
+description: "The Tasks class in the Obsidian API."
 cssclasses: hide-title
 ---
 

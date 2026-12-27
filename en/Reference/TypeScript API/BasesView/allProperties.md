@@ -1,5 +1,6 @@
 ---
 aliases: "BasesView.allProperties"
+description: "All available properties from the dataset."
 cssclasses: hide-title
 ---
 

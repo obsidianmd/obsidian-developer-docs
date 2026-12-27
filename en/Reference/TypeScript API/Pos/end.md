@@ -1,5 +1,6 @@
 ---
 aliases: "Pos.end"
+description: "End location."
 cssclasses: hide-title
 ---
 

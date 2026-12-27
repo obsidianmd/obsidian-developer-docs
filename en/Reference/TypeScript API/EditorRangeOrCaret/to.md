@@ -1,5 +1,6 @@
 ---
 aliases: "EditorRangeOrCaret.to"
+description: "The to property of the EditorRangeOrCaret interface."
 cssclasses: hide-title
 ---
 

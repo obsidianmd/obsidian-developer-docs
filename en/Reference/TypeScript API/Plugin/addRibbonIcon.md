@@ -1,5 +1,6 @@
 ---
 aliases: "Plugin.addRibbonIcon"
+description: "Adds a ribbon icon to the left bar."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "FrontMatterInfo.frontmatter"
+description: "String representation of the frontmatter."
 cssclasses: hide-title
 ---
 

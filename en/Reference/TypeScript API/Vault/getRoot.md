@@ -1,5 +1,6 @@
 ---
 aliases: "Vault.getRoot"
+description: "Get the root folder of the current vault."
 cssclasses: hide-title
 ---
 

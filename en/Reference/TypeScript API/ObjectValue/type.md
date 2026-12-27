@@ -1,5 +1,6 @@
 ---
 aliases: "ObjectValue.type"
+description: "The type property of the ObjectValue class."
 cssclasses: hide-title
 ---
 

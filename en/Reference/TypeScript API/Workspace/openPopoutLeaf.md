@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.openPopoutLeaf"
+description: "Open a new popout window with a single new leaf and return that leaf."
 cssclasses: hide-title
 ---
 

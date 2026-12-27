@@ -1,5 +1,6 @@
 ---
 aliases: "Modal"
+description: "The Modal class in the Obsidian API."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "RequestUrlResponsePromise.json"
+description: "The json property of the RequestUrlResponsePromise interface."
 cssclasses: hide-title
 ---
 

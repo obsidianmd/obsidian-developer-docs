@@ -1,5 +1,6 @@
 ---
 aliases: "Vault.getName"
+description: "Gets the name of the vault."
 cssclasses: hide-title
 ---
 

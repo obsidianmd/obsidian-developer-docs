@@ -1,5 +1,6 @@
 ---
 aliases: "LivePreviewStateType"
+description: "The object stored in the view plugin livePreviewState."
 cssclasses: hide-title
 ---
 

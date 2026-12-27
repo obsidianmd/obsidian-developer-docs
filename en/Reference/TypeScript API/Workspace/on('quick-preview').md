@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.on('quick-preview')"
+description: "Triggered when the active Markdown file is modified."
 cssclasses: hide-title
 ---
 

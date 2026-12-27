@@ -1,5 +1,6 @@
 ---
 aliases: "Setting.(constructor)"
+description: "Constructs a new instance of the Setting class."
 cssclasses: hide-title
 ---
 

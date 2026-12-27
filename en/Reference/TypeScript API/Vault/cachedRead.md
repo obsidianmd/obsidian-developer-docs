@@ -1,5 +1,6 @@
 ---
 aliases: "Vault.cachedRead"
+description: "Read the content of a plaintext file stored inside the vault Use this if you only want to display the content to the user."
 cssclasses: hide-title
 ---
 

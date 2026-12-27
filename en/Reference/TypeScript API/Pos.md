@@ -1,5 +1,6 @@
 ---
 aliases: "Pos"
+description: "Describes a text range in a Markdown document."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "HeadingSubpathResult.current"
+description: "The current property of the HeadingSubpathResult interface."
 cssclasses: hide-title
 ---
 

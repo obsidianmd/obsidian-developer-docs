@@ -1,5 +1,6 @@
 ---
 aliases: "Command.icon"
+description: "Icon ID to be used in the toolbar."
 cssclasses: hide-title
 ---
 

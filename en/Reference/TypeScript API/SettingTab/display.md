@@ -1,5 +1,6 @@
 ---
 aliases: "SettingTab.display"
+description: "Called when the settings tab should be rendered."
 cssclasses: hide-title
 ---
 

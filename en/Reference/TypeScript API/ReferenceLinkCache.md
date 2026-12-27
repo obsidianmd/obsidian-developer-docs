@@ -1,5 +1,6 @@
 ---
 aliases: "ReferenceLinkCache"
+description: "The ReferenceLinkCache interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

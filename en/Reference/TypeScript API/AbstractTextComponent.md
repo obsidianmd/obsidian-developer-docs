@@ -1,5 +1,6 @@
 ---
 aliases: "AbstractTextComponent"
+description: "The AbstractTextComponent class in the Obsidian API."
 cssclasses: hide-title
 ---
 

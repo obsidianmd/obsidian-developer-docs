@@ -1,5 +1,6 @@
 ---
 aliases: "EventRef"
+description: "The EventRef interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

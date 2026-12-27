@@ -1,5 +1,6 @@
 ---
 aliases: "SecretComponent"
+description: "The SecretComponent class in the Obsidian API."
 cssclasses: hide-title
 ---
 

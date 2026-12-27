@@ -1,5 +1,6 @@
 ---
 aliases: "AbstractInputSuggest.selectSuggestion"
+description: "The selectSuggestion() method of the AbstractInputSuggest class."
 cssclasses: hide-title
 ---
 

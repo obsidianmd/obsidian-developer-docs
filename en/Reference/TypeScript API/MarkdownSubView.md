@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownSubView"
+description: "The MarkdownSubView interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

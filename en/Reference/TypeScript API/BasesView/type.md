@@ -1,5 +1,6 @@
 ---
 aliases: "BasesView.type"
+description: "The type ID of this view."
 cssclasses: hide-title
 ---
 

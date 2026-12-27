@@ -1,5 +1,6 @@
 ---
 aliases: "Component.register"
+description: "Registers a callback to be called when unloading."
 cssclasses: hide-title
 ---
 

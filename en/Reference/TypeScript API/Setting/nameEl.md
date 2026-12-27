@@ -1,5 +1,6 @@
 ---
 aliases: "Setting.nameEl"
+description: "The nameEl property of the Setting class."
 cssclasses: hide-title
 ---
 

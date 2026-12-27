@@ -1,5 +1,6 @@
 ---
 aliases: "Vault.adapter"
+description: "The adapter property of the Vault class."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "BasesOptions"
+description: "The BasesOptions type in the Obsidian API."
 cssclasses: hide-title
 ---
 

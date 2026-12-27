@@ -1,5 +1,6 @@
 ---
 aliases: "RequestUrlResponse.text"
+description: "The text property of the RequestUrlResponse interface."
 cssclasses: hide-title
 ---
 

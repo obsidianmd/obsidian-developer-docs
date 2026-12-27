@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.ensureSideLeaf"
+description: "Get side leaf or create one if one does not exist."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "Setting.addDropdown"
+description: "The addDropdown() method of the Setting class."
 cssclasses: hide-title
 ---
 

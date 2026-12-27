@@ -1,5 +1,6 @@
 ---
 aliases: "ListItemCache.parent"
+description: "Line number of the parent list item (position.start.line)."
 cssclasses: hide-title
 ---
 

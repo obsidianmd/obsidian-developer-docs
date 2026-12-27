@@ -1,5 +1,6 @@
 ---
 aliases: "CliFlag.required"
+description: "Whether this flag is required (default: false)."
 cssclasses: hide-title
 ---
 

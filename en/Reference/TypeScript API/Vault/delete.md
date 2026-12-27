@@ -1,5 +1,6 @@
 ---
 aliases: "Vault.delete"
+description: "Deletes the file completely."
 cssclasses: hide-title
 ---
 

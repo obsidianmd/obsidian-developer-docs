@@ -1,5 +1,6 @@
 ---
 aliases: "MenuPositionDef.left"
+description: "The left property of the MenuPositionDef interface."
 cssclasses: hide-title
 ---
 

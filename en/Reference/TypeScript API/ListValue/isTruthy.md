@@ -1,5 +1,6 @@
 ---
 aliases: "ListValue.isTruthy"
+description: "The isTruthy() method of the ListValue class."
 cssclasses: hide-title
 ---
 

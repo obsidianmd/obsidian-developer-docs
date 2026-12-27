@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceLeaf.setEphemeralState"
+description: "The setEphemeralState() method of the WorkspaceLeaf class."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "DateValue.parseFromString"
+description: "Create new DateValue from an input string."
 cssclasses: hide-title
 ---
 

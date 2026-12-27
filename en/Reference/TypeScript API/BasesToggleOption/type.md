@@ -1,5 +1,6 @@
 ---
 aliases: "BasesToggleOption.type"
+description: "The type property of the BasesToggleOption interface."
 cssclasses: hide-title
 ---
 

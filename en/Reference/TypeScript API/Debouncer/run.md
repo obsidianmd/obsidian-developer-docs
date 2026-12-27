@@ -1,5 +1,6 @@
 ---
 aliases: "Debouncer.run"
+description: "If there is any pending function call, clear the timer and call the function immediately."
 cssclasses: hide-title
 ---
 

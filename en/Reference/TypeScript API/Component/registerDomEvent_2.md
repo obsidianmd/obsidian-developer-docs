@@ -1,5 +1,6 @@
 ---
 aliases: "Component.registerDomEvent_2"
+description: "Registers a DOM event to be detached when unloading."
 cssclasses: hide-title
 ---
 

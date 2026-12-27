@@ -1,5 +1,6 @@
 ---
 aliases: "DropdownComponent.(constructor)"
+description: "Constructs a new instance of the DropdownComponent class."
 cssclasses: hide-title
 ---
 

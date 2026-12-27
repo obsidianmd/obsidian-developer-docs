@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.openLinkText"
+description: "The openLinkText() method of the Workspace class."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "BasesConfigFileView"
+description: "The BasesConfigFileView interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

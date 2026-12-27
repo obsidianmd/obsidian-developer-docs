@@ -1,5 +1,6 @@
 ---
 aliases: "View.getViewType"
+description: "The getViewType() method of the View class."
 cssclasses: hide-title
 ---
 

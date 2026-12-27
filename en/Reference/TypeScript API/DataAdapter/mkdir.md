@@ -1,5 +1,6 @@
 ---
 aliases: "DataAdapter.mkdir"
+description: "Create a directory."
 cssclasses: hide-title
 ---
 

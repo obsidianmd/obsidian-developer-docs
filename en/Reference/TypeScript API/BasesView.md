@@ -1,5 +1,6 @@
 ---
 aliases: "BasesView"
+description: "Plugins can create a class which extends this in order to render a Base."
 cssclasses: hide-title
 ---
 

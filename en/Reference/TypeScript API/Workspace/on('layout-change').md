@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.on('layout-change')"
+description: "The on('layout-change') method of the Workspace class."
 cssclasses: hide-title
 ---
 

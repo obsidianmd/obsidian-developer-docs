@@ -1,5 +1,6 @@
 ---
 aliases: "BasesViewConfig"
+description: "The in-memory representation of a single entry in the \"views\" section of a Bases file."
 cssclasses: hide-title
 ---
 

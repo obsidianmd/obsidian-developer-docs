@@ -1,5 +1,6 @@
 ---
 aliases: "Constructor"
+description: "The Constructor type in the Obsidian API."
 cssclasses: hide-title
 ---
 

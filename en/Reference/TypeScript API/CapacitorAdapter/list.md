@@ -1,5 +1,6 @@
 ---
 aliases: "CapacitorAdapter.list"
+description: "The list() method of the CapacitorAdapter class."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "Notice.(constructor)"
+description: "Constructs a new instance of the Notice class."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "DataAdapter.readBinary"
+description: "The readBinary() method of the DataAdapter interface."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.updateOptions"
+description: "Calling this function will update/reconfigure the options of all Markdown views."
 cssclasses: hide-title
 ---
 

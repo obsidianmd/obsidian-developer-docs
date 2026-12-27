@@ -1,5 +1,6 @@
 ---
 aliases: "ListItemCache.task"
+description: "A single character indicating the checked status of a task."
 cssclasses: hide-title
 ---
 

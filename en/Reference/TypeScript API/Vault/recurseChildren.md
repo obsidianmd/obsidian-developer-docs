@@ -1,5 +1,6 @@
 ---
 aliases: "Vault.recurseChildren"
+description: "The recurseChildren() method of the Vault class."
 cssclasses: hide-title
 ---
 

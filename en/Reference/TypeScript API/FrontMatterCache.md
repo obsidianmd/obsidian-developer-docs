@@ -1,5 +1,6 @@
 ---
 aliases: "FrontMatterCache"
+description: "The FrontMatterCache interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

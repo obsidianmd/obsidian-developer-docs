@@ -1,5 +1,6 @@
 ---
 aliases: "ListValue.concat"
+description: "The concat() method of the ListValue class."
 cssclasses: hide-title
 ---
 

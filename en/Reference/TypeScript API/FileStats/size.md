@@ -1,5 +1,6 @@
 ---
 aliases: "FileStats.size"
+description: "Size on disk, as bytes."
 cssclasses: hide-title
 ---
 

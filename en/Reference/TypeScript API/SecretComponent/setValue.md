@@ -1,5 +1,6 @@
 ---
 aliases: "SecretComponent.setValue"
+description: "The setValue() method of the SecretComponent class."
 cssclasses: hide-title
 ---
 

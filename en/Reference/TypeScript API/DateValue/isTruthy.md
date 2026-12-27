@@ -1,5 +1,6 @@
 ---
 aliases: "DateValue.isTruthy"
+description: "The isTruthy() method of the DateValue class."
 cssclasses: hide-title
 ---
 

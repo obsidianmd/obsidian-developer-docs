@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.createLeafInParent"
+description: "The createLeafInParent() method of the Workspace class."
 cssclasses: hide-title
 ---
 

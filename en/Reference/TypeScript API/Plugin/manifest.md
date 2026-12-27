@@ -1,5 +1,6 @@
 ---
 aliases: "Plugin.manifest"
+description: "The manifest property of the Plugin class."
 cssclasses: hide-title
 ---
 

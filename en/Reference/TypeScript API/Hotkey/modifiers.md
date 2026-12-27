@@ -1,5 +1,6 @@
 ---
 aliases: "Hotkey.modifiers"
+description: "The modifiers property of the Hotkey interface."
 cssclasses: hide-title
 ---
 

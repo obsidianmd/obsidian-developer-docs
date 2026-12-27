@@ -1,5 +1,6 @@
 ---
 aliases: "Component.onload"
+description: "Override this to load your component."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "HeadingCache.level"
+description: "Number between 1 and 6."
 cssclasses: hide-title
 ---
 

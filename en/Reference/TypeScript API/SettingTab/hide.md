@@ -1,5 +1,6 @@
 ---
 aliases: "SettingTab.hide"
+description: "Hides the contents of the setting tab."
 cssclasses: hide-title
 ---
 

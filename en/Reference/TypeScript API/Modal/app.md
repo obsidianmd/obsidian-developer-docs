@@ -1,5 +1,6 @@
 ---
 aliases: "Modal.app"
+description: "The app property of the Modal class."
 cssclasses: hide-title
 ---
 

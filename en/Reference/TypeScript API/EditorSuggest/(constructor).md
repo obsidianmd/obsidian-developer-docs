@@ -1,5 +1,6 @@
 ---
 aliases: "EditorSuggest.(constructor)"
+description: "Constructs a new instance of the EditorSuggest class."
 cssclasses: hide-title
 ---
 

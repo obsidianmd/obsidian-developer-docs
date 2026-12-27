@@ -1,5 +1,6 @@
 ---
 aliases: "EditorSelectionOrCaret.anchor"
+description: "The anchor property of the EditorSelectionOrCaret interface."
 cssclasses: hide-title
 ---
 

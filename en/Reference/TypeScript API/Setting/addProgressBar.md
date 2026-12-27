@@ -1,5 +1,6 @@
 ---
 aliases: "Setting.addProgressBar"
+description: "The addProgressBar() method of the Setting class."
 cssclasses: hide-title
 ---
 

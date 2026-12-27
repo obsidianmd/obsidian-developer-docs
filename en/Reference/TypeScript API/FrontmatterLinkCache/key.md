@@ -1,5 +1,6 @@
 ---
 aliases: "FrontmatterLinkCache.key"
+description: "The key property of the FrontmatterLinkCache interface."
 cssclasses: hide-title
 ---
 

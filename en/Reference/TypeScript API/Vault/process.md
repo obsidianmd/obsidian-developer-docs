@@ -1,5 +1,6 @@
 ---
 aliases: "Vault.process"
+description: "Atomically read, modify, and save the contents of a note."
 cssclasses: hide-title
 ---
 

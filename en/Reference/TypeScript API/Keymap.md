@@ -1,5 +1,6 @@
 ---
 aliases: "Keymap"
+description: "Manages keymap lifecycle for different Scopes."
 cssclasses: hide-title
 ---
 

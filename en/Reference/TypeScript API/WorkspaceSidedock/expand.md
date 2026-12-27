@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceSidedock.expand"
+description: "The expand() method of the WorkspaceSidedock class."
 cssclasses: hide-title
 ---
 

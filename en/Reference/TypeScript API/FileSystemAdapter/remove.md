@@ -1,5 +1,6 @@
 ---
 aliases: "FileSystemAdapter.remove"
+description: "The remove() method of the FileSystemAdapter class."
 cssclasses: hide-title
 ---
 

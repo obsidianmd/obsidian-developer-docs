@@ -1,5 +1,6 @@
 ---
 aliases: "Point.x"
+description: "The x property of the Point interface."
 cssclasses: hide-title
 ---
 

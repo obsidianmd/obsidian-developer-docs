@@ -1,5 +1,6 @@
 ---
 aliases: "Component.load"
+description: "Load this component and its children."
 cssclasses: hide-title
 ---
 

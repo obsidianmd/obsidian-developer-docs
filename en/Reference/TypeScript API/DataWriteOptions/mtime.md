@@ -1,5 +1,6 @@
 ---
 aliases: "DataWriteOptions.mtime"
+description: "Time of last modification, represented as a unix timestamp, in milliseconds."
 cssclasses: hide-title
 ---
 

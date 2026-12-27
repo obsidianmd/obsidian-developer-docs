@@ -1,5 +1,6 @@
 ---
 aliases: "BasesView.createFileForView"
+description: "Display the new note menu for a file with the provided filename and optionally a function to modify the frontmatter."
 cssclasses: hide-title
 ---
 

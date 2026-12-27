@@ -1,5 +1,6 @@
 ---
 aliases: "FileManager.getNewFileParent"
+description: "Gets the folder that new files should be saved to, given the user's preferences."
 cssclasses: hide-title
 ---
 

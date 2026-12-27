@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceContainer.win"
+description: "The win property of the WorkspaceContainer class."
 cssclasses: hide-title
 ---
 

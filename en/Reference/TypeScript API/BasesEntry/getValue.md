@@ -1,5 +1,6 @@
 ---
 aliases: "BasesEntry.getValue"
+description: "Get the value of the property."
 cssclasses: hide-title
 ---
 

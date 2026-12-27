@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.requestSaveLayout"
+description: "Save the state of the current workspace layout."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "EditorScrollInfo.clientHeight"
+description: "The clientHeight property of the EditorScrollInfo interface."
 cssclasses: hide-title
 ---
 

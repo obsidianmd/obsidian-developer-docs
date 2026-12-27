@@ -1,5 +1,6 @@
 ---
 aliases: "BasesConfigFile"
+description: "Represents the serialized format of a Bases query as stored in a .base file."
 cssclasses: hide-title
 ---
 

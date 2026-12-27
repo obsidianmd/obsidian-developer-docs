@@ -1,5 +1,6 @@
 ---
 aliases: "FileView.onRename"
+description: "The onRename() method of the FileView class."
 cssclasses: hide-title
 ---
 

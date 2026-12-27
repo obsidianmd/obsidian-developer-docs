@@ -1,5 +1,6 @@
 ---
 aliases: "MenuItem.setDisabled"
+description: "The setDisabled() method of the MenuItem class."
 cssclasses: hide-title
 ---
 

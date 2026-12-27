@@ -1,5 +1,6 @@
 ---
 aliases: "ObsidianProtocolData"
+description: "The ObsidianProtocolData interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "SectionCache.id"
+description: "The block ID of this section, if defined."
 cssclasses: hide-title
 ---
 

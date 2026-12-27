@@ -1,5 +1,6 @@
 ---
 aliases: "Events.offref"
+description: "The offref() method of the Events class."
 cssclasses: hide-title
 ---
 

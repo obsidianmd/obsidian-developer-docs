@@ -1,5 +1,6 @@
 ---
 aliases: "SuggestModal.resultContainerEl"
+description: "The resultContainerEl property of the SuggestModal class."
 cssclasses: hide-title
 ---
 

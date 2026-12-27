@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceSidedock"
+description: "The WorkspaceSidedock class in the Obsidian API."
 cssclasses: hide-title
 ---
 

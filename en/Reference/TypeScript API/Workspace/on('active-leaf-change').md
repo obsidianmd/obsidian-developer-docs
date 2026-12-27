@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.on('active-leaf-change')"
+description: "Triggered when the active leaf changes."
 cssclasses: hide-title
 ---
 

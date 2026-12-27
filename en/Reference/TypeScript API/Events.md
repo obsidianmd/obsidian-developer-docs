@@ -1,5 +1,6 @@
 ---
 aliases: "Events"
+description: "The Events class in the Obsidian API."
 cssclasses: hide-title
 ---
 

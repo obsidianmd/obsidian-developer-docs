@@ -1,5 +1,6 @@
 ---
 aliases: "Plugin.registerEditorExtension"
+description: "Registers a CodeMirror 6 extension."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceContainer"
+description: "The WorkspaceContainer class in the Obsidian API."
 cssclasses: hide-title
 ---
 

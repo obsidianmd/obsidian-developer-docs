@@ -1,5 +1,6 @@
 ---
 aliases: "PopoverSuggest"
+description: "Base class for adding a type-ahead popover."
 cssclasses: hide-title
 ---
 

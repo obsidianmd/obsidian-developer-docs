@@ -1,5 +1,6 @@
 ---
 aliases: "DataAdapter.process"
+description: "Atomically read, modify, and save the contents of a plaintext file."
 cssclasses: hide-title
 ---
 

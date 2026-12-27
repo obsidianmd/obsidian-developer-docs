@@ -1,5 +1,6 @@
 ---
 aliases: "RenderContext"
+description: "Utility functions for rendering Values within the app."
 cssclasses: hide-title
 ---
 

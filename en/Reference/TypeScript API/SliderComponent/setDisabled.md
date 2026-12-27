@@ -1,5 +1,6 @@
 ---
 aliases: "SliderComponent.setDisabled"
+description: "The setDisabled() method of the SliderComponent class."
 cssclasses: hide-title
 ---
 

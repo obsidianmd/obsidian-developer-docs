@@ -1,5 +1,6 @@
 ---
 aliases: "BasesPropertyOption"
+description: "A dropdown menu allowing selection of a property."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "FileSystemAdapter.append"
+description: "The append() method of the FileSystemAdapter class."
 cssclasses: hide-title
 ---
 

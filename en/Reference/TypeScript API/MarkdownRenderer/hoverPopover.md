@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownRenderer.hoverPopover"
+description: "The hoverPopover property of the MarkdownRenderer class."
 cssclasses: hide-title
 ---
 

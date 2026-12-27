@@ -1,5 +1,6 @@
 ---
 aliases: "App.secretStorage"
+description: "The secretStorage property of the App class."
 cssclasses: hide-title
 ---
 

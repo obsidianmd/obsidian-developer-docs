@@ -1,5 +1,6 @@
 ---
 aliases: "BasesConfigFileView.order"
+description: "An ordered list of the properties to display in this view."
 cssclasses: hide-title
 ---
 

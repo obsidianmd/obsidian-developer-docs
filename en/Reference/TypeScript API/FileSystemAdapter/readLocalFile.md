@@ -1,5 +1,6 @@
 ---
 aliases: "FileSystemAdapter.readLocalFile"
+description: "The readLocalFile() method of the FileSystemAdapter class."
 cssclasses: hide-title
 ---
 

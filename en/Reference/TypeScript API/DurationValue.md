@@ -1,5 +1,6 @@
 ---
 aliases: "DurationValue"
+description: "Value wrapping a duration."
 cssclasses: hide-title
 ---
 

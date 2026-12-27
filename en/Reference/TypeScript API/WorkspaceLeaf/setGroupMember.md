@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceLeaf.setGroupMember"
+description: "The setGroupMember() method of the WorkspaceLeaf class."
 cssclasses: hide-title
 ---
 

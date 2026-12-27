@@ -1,5 +1,6 @@
 ---
 aliases: "Plugin.onUserEnable"
+description: "Perform any initial setup code."
 cssclasses: hide-title
 ---
 

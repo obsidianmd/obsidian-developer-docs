@@ -1,5 +1,6 @@
 ---
 aliases: "BasesConfigFile.properties"
+description: "Configuration for properties in this Base."
 cssclasses: hide-title
 ---
 

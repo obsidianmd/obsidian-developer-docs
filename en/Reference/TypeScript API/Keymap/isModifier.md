@@ -1,5 +1,6 @@
 ---
 aliases: "Keymap.isModifier"
+description: "Checks whether the modifier key is pressed during this event."
 cssclasses: hide-title
 ---
 

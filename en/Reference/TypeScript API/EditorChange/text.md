@@ -1,5 +1,6 @@
 ---
 aliases: "EditorChange.text"
+description: "The text property of the EditorChange interface."
 cssclasses: hide-title
 ---
 

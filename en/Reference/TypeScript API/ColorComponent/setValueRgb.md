@@ -1,5 +1,6 @@
 ---
 aliases: "ColorComponent.setValueRgb"
+description: "The setValueRgb() method of the ColorComponent class."
 cssclasses: hide-title
 ---
 

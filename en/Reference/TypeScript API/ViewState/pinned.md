@@ -1,5 +1,6 @@
 ---
 aliases: "ViewState.pinned"
+description: "The pinned property of the ViewState interface."
 cssclasses: hide-title
 ---
 

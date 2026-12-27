@@ -1,5 +1,6 @@
 ---
 aliases: "CapacitorAdapter.trashLocal"
+description: "The trashLocal() method of the CapacitorAdapter class."
 cssclasses: hide-title
 ---
 

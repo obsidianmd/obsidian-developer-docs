@@ -1,5 +1,6 @@
 ---
 aliases: "getFrontMatterInfo"
+description: "Given the contents of a file, get information about the frontmatter of the file, including whether there is a frontmatter block, the offsets of where it…"
 cssclasses: hide-title
 ---
 

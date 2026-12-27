@@ -1,5 +1,6 @@
 ---
 aliases: "SliderComponent.showTooltip"
+description: "The showTooltip() method of the SliderComponent class."
 cssclasses: hide-title
 ---
 

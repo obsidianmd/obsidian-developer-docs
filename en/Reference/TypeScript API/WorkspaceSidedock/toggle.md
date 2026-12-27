@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceSidedock.toggle"
+description: "The toggle() method of the WorkspaceSidedock class."
 cssclasses: hide-title
 ---
 

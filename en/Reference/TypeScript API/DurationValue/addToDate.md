@@ -1,5 +1,6 @@
 ---
 aliases: "DurationValue.addToDate"
+description: "Modifies the provided by this duration."
 cssclasses: hide-title
 ---
 

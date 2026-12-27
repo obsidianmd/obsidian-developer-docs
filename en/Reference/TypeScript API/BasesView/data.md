@@ -1,5 +1,6 @@
 ---
 aliases: "BasesView.data"
+description: "The most recent output from executing the bases query, applying filters, and evaluating formulas."
 cssclasses: hide-title
 ---
 

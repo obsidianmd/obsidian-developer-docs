@@ -1,5 +1,6 @@
 ---
 aliases: "HeadingSubpathResult.next"
+description: "The next property of the HeadingSubpathResult interface."
 cssclasses: hide-title
 ---
 

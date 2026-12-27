@@ -1,5 +1,6 @@
 ---
 aliases: "KeymapEventListener"
+description: "Return false to automatically preventDefault."
 cssclasses: hide-title
 ---
 

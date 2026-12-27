@@ -1,5 +1,6 @@
 ---
 aliases: "SettingTab.containerEl"
+description: "HTML element for the setting tab content."
 cssclasses: hide-title
 ---
 

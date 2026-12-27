@@ -1,5 +1,6 @@
 ---
 aliases: "BlockSubpathResult"
+description: "The BlockSubpathResult interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

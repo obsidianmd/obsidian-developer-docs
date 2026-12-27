@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceLeaf.getViewState"
+description: "The getViewState() method of the WorkspaceLeaf class."
 cssclasses: hide-title
 ---
 

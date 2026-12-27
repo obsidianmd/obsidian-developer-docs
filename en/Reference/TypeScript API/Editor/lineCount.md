@@ -1,5 +1,6 @@
 ---
 aliases: "Editor.lineCount"
+description: "Gets the number of lines in the document."
 cssclasses: hide-title
 ---
 

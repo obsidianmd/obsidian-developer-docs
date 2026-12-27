@@ -1,5 +1,6 @@
 ---
 aliases: "Menu.onHide"
+description: "The onHide() method of the Menu class."
 cssclasses: hide-title
 ---
 

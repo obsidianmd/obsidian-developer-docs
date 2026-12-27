@@ -1,5 +1,6 @@
 ---
 aliases: "TFile.stat"
+description: "The stat property of the TFile class."
 cssclasses: hide-title
 ---
 

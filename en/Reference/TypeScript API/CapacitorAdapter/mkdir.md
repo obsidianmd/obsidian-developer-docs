@@ -1,5 +1,6 @@
 ---
 aliases: "CapacitorAdapter.mkdir"
+description: "The mkdir() method of the CapacitorAdapter class."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "Setting.addText"
+description: "The addText() method of the Setting class."
 cssclasses: hide-title
 ---
 

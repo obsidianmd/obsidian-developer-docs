@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.activeEditor"
+description: "A component managing the current editor."
 cssclasses: hide-title
 ---
 

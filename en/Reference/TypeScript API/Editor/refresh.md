@@ -1,5 +1,6 @@
 ---
 aliases: "Editor.refresh"
+description: "The refresh() method of the Editor class."
 cssclasses: hide-title
 ---
 

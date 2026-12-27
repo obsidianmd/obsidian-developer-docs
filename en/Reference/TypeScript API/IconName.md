@@ -1,5 +1,6 @@
 ---
 aliases: "IconName"
+description: "Can be any Lucide icon name or an internal icon name."
 cssclasses: hide-title
 ---
 

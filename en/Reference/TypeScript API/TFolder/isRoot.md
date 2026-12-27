@@ -1,5 +1,6 @@
 ---
 aliases: "TFolder.isRoot"
+description: "The isRoot() method of the TFolder class."
 cssclasses: hide-title
 ---
 

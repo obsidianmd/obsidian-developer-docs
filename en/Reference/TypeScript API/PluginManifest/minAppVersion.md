@@ -1,5 +1,6 @@
 ---
 aliases: "PluginManifest.minAppVersion"
+description: "The minimum required Obsidian version to run this plugin."
 cssclasses: hide-title
 ---
 

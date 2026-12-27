@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceWindowInitData"
+description: "The WorkspaceWindowInitData interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

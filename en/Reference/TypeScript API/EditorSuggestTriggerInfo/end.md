@@ -1,5 +1,6 @@
 ---
 aliases: "EditorSuggestTriggerInfo.end"
+description: "The end position of the triggering text."
 cssclasses: hide-title
 ---
 

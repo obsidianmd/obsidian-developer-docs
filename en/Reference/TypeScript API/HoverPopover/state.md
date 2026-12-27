@@ -1,5 +1,6 @@
 ---
 aliases: "HoverPopover.state"
+description: "The state property of the HoverPopover class."
 cssclasses: hide-title
 ---
 

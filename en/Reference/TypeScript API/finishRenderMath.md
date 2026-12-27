@@ -1,5 +1,6 @@
 ---
 aliases: "finishRenderMath"
+description: "Flush the MathJax stylesheet."
 cssclasses: hide-title
 ---
 

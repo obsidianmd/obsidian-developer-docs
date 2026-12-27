@@ -1,5 +1,6 @@
 ---
 aliases: "BasesViewConfig.getDisplayName"
+description: "Retrieve a friendly name for the provided property."
 cssclasses: hide-title
 ---
 

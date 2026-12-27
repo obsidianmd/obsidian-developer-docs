@@ -1,5 +1,6 @@
 ---
 aliases: "AbstractInputSuggest.onSelect"
+description: "Registers a callback to handle when a suggestion is selected by the user."
 cssclasses: hide-title
 ---
 

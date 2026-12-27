@@ -1,5 +1,6 @@
 ---
 aliases: "EditorTransaction.changes"
+description: "The changes property of the EditorTransaction interface."
 cssclasses: hide-title
 ---
 

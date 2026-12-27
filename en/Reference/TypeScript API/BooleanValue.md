@@ -1,5 +1,6 @@
 ---
 aliases: "BooleanValue"
+description: "Value wrapping a boolean."
 cssclasses: hide-title
 ---
 

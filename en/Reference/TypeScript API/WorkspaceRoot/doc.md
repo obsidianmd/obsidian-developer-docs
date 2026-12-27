@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceRoot.doc"
+description: "The doc property of the WorkspaceRoot class."
 cssclasses: hide-title
 ---
 

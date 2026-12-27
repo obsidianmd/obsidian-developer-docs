@@ -1,5 +1,6 @@
 ---
 aliases: "PopoverState"
+description: "The PopoverState enum in the Obsidian API."
 cssclasses: hide-title
 ---
 

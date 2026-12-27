@@ -1,5 +1,6 @@
 ---
 aliases: "SearchComponent"
+description: "The SearchComponent class in the Obsidian API."
 cssclasses: hide-title
 ---
 

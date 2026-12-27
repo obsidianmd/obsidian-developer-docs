@@ -1,5 +1,6 @@
 ---
 aliases: "ToggleComponent.toggleEl"
+description: "The toggleEl property of the ToggleComponent class."
 cssclasses: hide-title
 ---
 

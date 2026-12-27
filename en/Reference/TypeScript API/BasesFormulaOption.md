@@ -1,5 +1,6 @@
 ---
 aliases: "BasesFormulaOption"
+description: "A text input supporting formula evaluation."
 cssclasses: hide-title
 ---
 

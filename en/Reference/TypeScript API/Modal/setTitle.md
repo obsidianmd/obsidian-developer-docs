@@ -1,5 +1,6 @@
 ---
 aliases: "Modal.setTitle"
+description: "The setTitle() method of the Modal class."
 cssclasses: hide-title
 ---
 

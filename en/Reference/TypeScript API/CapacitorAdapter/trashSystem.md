@@ -1,5 +1,6 @@
 ---
 aliases: "CapacitorAdapter.trashSystem"
+description: "The trashSystem() method of the CapacitorAdapter class."
 cssclasses: hide-title
 ---
 

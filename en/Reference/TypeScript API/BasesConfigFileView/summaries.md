@@ -1,5 +1,6 @@
 ---
 aliases: "BasesConfigFileView.summaries"
+description: "Configuration of summaries to display for each property in this view."
 cssclasses: hide-title
 ---
 

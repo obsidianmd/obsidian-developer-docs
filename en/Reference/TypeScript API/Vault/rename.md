@@ -1,5 +1,6 @@
 ---
 aliases: "Vault.rename"
+description: "Rename or move a file."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "Command.editorCallback"
+description: "A command callback that is only triggered when the user is in an editor."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.moveLeafToPopout"
+description: "Migrates this leaf to a new popout window."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "DataAdapter.getResourcePath"
+description: "Returns a URI for the browser engine to use, for example to embed an image."
 cssclasses: hide-title
 ---
 

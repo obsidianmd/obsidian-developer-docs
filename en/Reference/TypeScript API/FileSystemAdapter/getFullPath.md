@@ -1,5 +1,6 @@
 ---
 aliases: "FileSystemAdapter.getFullPath"
+description: "The getFullPath() method of the FileSystemAdapter class."
 cssclasses: hide-title
 ---
 

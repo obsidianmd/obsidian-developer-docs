@@ -1,5 +1,6 @@
 ---
 aliases: "Menu.addSeparator"
+description: "Adds a separator."
 cssclasses: hide-title
 ---
 

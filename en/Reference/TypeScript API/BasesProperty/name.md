@@ -1,5 +1,6 @@
 ---
 aliases: "BasesProperty.name"
+description: "The name property of the BasesProperty interface."
 cssclasses: hide-title
 ---
 

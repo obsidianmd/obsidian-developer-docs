@@ -1,5 +1,6 @@
 ---
 aliases: "DateValue.dateOnly"
+description: "The dateOnly() method of the DateValue class."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "LinkValue"
+description: "Value wrapping an internal wikilink."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceFloating.parent"
+description: "The parent property of the WorkspaceFloating class."
 cssclasses: hide-title
 ---
 

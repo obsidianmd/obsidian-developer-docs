@@ -1,5 +1,6 @@
 ---
 aliases: "ObsidianProtocolHandler"
+description: "The ObsidianProtocolHandler type in the Obsidian API."
 cssclasses: hide-title
 ---
 

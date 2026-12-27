@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceMobileDrawer.toggle"
+description: "The toggle() method of the WorkspaceMobileDrawer class."
 cssclasses: hide-title
 ---
 

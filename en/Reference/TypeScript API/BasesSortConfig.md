@@ -1,5 +1,6 @@
 ---
 aliases: "BasesSortConfig"
+description: "The BasesSortConfig type in the Obsidian API."
 cssclasses: hide-title
 ---
 

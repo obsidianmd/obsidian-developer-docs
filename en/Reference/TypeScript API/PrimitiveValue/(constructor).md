@@ -1,5 +1,6 @@
 ---
 aliases: "PrimitiveValue.(constructor)"
+description: "The constructor of the PrimitiveValue class."
 cssclasses: hide-title
 ---
 

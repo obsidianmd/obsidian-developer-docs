@@ -1,5 +1,6 @@
 ---
 aliases: "Editor.hasFocus"
+description: "The hasFocus() method of the Editor class."
 cssclasses: hide-title
 ---
 

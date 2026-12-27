@@ -1,5 +1,6 @@
 ---
 aliases: "View.navigation"
+description: "Whether or not the view is intended for navigation."
 cssclasses: hide-title
 ---
 

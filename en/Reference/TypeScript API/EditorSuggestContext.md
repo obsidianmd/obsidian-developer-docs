@@ -1,5 +1,6 @@
 ---
 aliases: "EditorSuggestContext"
+description: "The EditorSuggestContext interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

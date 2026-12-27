@@ -1,5 +1,6 @@
 ---
 aliases: "Instruction.command"
+description: "The command property of the Instruction interface."
 cssclasses: hide-title
 ---
 

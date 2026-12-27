@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceWindowInitData.x"
+description: "The x property of the WorkspaceWindowInitData interface."
 cssclasses: hide-title
 ---
 

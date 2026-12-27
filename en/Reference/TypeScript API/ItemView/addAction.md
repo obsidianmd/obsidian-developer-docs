@@ -1,5 +1,6 @@
 ---
 aliases: "ItemView.addAction"
+description: "The addAction() method of the ItemView class."
 cssclasses: hide-title
 ---
 

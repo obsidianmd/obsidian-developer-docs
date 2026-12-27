@@ -1,5 +1,6 @@
 ---
 aliases: "FileSystemAdapter.rmdir"
+description: "The rmdir() method of the FileSystemAdapter class."
 cssclasses: hide-title
 ---
 

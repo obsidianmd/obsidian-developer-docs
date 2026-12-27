@@ -1,5 +1,6 @@
 ---
 aliases: "FileSystemAdapter.stat"
+description: "The stat() method of the FileSystemAdapter class."
 cssclasses: hide-title
 ---
 

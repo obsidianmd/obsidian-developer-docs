@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownPreviewView.applyScroll"
+description: "The applyScroll() method of the MarkdownPreviewView class."
 cssclasses: hide-title
 ---
 

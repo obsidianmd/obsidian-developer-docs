@@ -1,5 +1,6 @@
 ---
 aliases: "BasesFileOption.placeholder"
+description: "The placeholder property of the BasesFileOption interface."
 cssclasses: hide-title
 ---
 

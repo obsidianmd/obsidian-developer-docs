@@ -1,5 +1,6 @@
 ---
 aliases: "MomentFormatComponent.setValue"
+description: "The setValue() method of the MomentFormatComponent class."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.setActiveLeaf"
+description: "Sets the active leaf."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "livePreviewState"
+description: "The livePreviewState variable in the Obsidian API."
 cssclasses: hide-title
 ---
 

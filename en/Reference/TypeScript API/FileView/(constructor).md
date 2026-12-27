@@ -1,5 +1,6 @@
 ---
 aliases: "FileView.(constructor)"
+description: "Constructs a new instance of the FileView class."
 cssclasses: hide-title
 ---
 

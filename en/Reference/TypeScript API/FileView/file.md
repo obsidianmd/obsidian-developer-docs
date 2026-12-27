@@ -1,5 +1,6 @@
 ---
 aliases: "FileView.file"
+description: "The file property of the FileView class."
 cssclasses: hide-title
 ---
 

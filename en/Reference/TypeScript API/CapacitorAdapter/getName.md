@@ -1,5 +1,6 @@
 ---
 aliases: "CapacitorAdapter.getName"
+description: "The getName() method of the CapacitorAdapter class."
 cssclasses: hide-title
 ---
 

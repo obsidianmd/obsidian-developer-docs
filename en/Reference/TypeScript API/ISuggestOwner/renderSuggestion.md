@@ -1,5 +1,6 @@
 ---
 aliases: "ISuggestOwner.renderSuggestion"
+description: "Render the suggestion item into DOM."
 cssclasses: hide-title
 ---
 

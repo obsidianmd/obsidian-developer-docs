@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.setActiveLeaf_1"
+description: "Deprecated. The setActiveLeaf() method of the Workspace class."
 cssclasses: hide-title
 ---
 

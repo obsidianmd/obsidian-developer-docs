@@ -1,5 +1,6 @@
 ---
 aliases: "Debouncer"
+description: "The Debouncer interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

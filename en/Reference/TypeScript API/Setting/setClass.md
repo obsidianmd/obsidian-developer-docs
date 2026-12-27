@@ -1,5 +1,6 @@
 ---
 aliases: "Setting.setClass"
+description: "The setClass() method of the Setting class."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "DataAdapter.write"
+description: "Write to a plaintext file."
 cssclasses: hide-title
 ---
 

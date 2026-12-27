@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownViewModeType"
+description: "The MarkdownViewModeType type in the Obsidian API."
 cssclasses: hide-title
 ---
 

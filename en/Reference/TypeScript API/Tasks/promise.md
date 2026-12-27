@@ -1,5 +1,6 @@
 ---
 aliases: "Tasks.promise"
+description: "The promise() method of the Tasks class."
 cssclasses: hide-title
 ---
 

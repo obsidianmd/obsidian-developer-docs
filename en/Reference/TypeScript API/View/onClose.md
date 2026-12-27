@@ -1,5 +1,6 @@
 ---
 aliases: "View.onClose"
+description: "The onClose() method of the View class."
 cssclasses: hide-title
 ---
 

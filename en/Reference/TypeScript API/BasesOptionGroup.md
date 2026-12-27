@@ -1,5 +1,6 @@
 ---
 aliases: "BasesOptionGroup"
+description: "Collapsible container for other ViewOptions."
 cssclasses: hide-title
 ---
 

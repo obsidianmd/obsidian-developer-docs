@@ -1,5 +1,6 @@
 ---
 aliases: "editorViewField"
+description: "Deprecated. This is now deprecated - it is now mapped directly to editorInfoField, which return a MarkdownFileInfo, which may be a MarkdownView but not…"
 cssclasses: hide-title
 ---
 

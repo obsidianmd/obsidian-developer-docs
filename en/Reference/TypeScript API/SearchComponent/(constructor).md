@@ -1,5 +1,6 @@
 ---
 aliases: "SearchComponent.(constructor)"
+description: "Constructs a new instance of the SearchComponent class."
 cssclasses: hide-title
 ---
 

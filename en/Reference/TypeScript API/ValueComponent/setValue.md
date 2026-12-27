@@ -1,5 +1,6 @@
 ---
 aliases: "ValueComponent.setValue"
+description: "The setValue() method of the ValueComponent class."
 cssclasses: hide-title
 ---
 

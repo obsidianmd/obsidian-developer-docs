@@ -1,5 +1,6 @@
 ---
 aliases: "BasesConfigFileView.filters"
+description: "Additional filters, applied only to this view."
 cssclasses: hide-title
 ---
 

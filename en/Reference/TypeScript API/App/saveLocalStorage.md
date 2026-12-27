@@ -1,5 +1,6 @@
 ---
 aliases: "App.saveLocalStorage"
+description: "Save vault-specific value to localStorage."
 cssclasses: hide-title
 ---
 

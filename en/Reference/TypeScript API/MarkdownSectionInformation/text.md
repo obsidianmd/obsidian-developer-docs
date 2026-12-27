@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownSectionInformation.text"
+description: "The text property of the MarkdownSectionInformation interface."
 cssclasses: hide-title
 ---
 

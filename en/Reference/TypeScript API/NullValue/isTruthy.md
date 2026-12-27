@@ -1,5 +1,6 @@
 ---
 aliases: "NullValue.isTruthy"
+description: "The isTruthy() method of the NullValue class."
 cssclasses: hide-title
 ---
 

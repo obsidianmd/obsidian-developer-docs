@@ -1,5 +1,6 @@
 ---
 aliases: "BasesViewRegistration.factory"
+description: "The factory property of the BasesViewRegistration interface."
 cssclasses: hide-title
 ---
 

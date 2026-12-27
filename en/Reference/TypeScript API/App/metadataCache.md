@@ -1,5 +1,6 @@
 ---
 aliases: "App.metadataCache"
+description: "The metadataCache property of the App class."
 cssclasses: hide-title
 ---
 

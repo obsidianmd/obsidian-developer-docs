@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownRenderer.renderMarkdown"
+description: "Deprecated. Renders Markdown string to an HTML element."
 cssclasses: hide-title
 ---
 

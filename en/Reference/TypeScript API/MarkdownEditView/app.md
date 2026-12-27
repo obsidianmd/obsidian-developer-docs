@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownEditView.app"
+description: "The app property of the MarkdownEditView class."
 cssclasses: hide-title
 ---
 

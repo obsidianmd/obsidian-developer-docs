@@ -1,5 +1,6 @@
 ---
 aliases: "CapacitorAdapter.rename"
+description: "The rename() method of the CapacitorAdapter class."
 cssclasses: hide-title
 ---
 

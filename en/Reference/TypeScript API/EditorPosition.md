@@ -1,5 +1,6 @@
 ---
 aliases: "EditorPosition"
+description: "The EditorPosition interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "Value"
+description: "Container type for data which can expose functions for retrieving, comparing, and rendering the data."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "HSL"
+description: "The HSL interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

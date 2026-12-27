@@ -1,5 +1,6 @@
 ---
 aliases: "ValueComponent"
+description: "The ValueComponent class in the Obsidian API."
 cssclasses: hide-title
 ---
 

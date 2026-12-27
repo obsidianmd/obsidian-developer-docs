@@ -1,5 +1,6 @@
 ---
 aliases: "EditorPosition.ch"
+description: "The ch property of the EditorPosition interface."
 cssclasses: hide-title
 ---
 

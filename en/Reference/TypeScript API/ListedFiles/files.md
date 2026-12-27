@@ -1,5 +1,6 @@
 ---
 aliases: "ListedFiles.files"
+description: "The files property of the ListedFiles interface."
 cssclasses: hide-title
 ---
 

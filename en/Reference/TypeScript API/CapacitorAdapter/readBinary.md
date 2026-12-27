@@ -1,5 +1,6 @@
 ---
 aliases: "CapacitorAdapter.readBinary"
+description: "The readBinary() method of the CapacitorAdapter class."
 cssclasses: hide-title
 ---
 

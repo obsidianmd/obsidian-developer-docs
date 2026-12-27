@@ -1,5 +1,6 @@
 ---
 aliases: "editorLivePreviewField"
+description: "Use this StateField to check whether Live Preview is active."
 cssclasses: hide-title
 ---
 

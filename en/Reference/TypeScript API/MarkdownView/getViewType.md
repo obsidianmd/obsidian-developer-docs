@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownView.getViewType"
+description: "The getViewType() method of the MarkdownView class."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "NullValue"
+description: "Value which represents null."
 cssclasses: hide-title
 ---
 

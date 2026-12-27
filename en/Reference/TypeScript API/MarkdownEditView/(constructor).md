@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownEditView.(constructor)"
+description: "Constructs a new instance of the MarkdownEditView class."
 cssclasses: hide-title
 ---
 

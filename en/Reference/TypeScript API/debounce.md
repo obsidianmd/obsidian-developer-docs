@@ -1,5 +1,6 @@
 ---
 aliases: "debounce"
+description: "A standard debounce function."
 cssclasses: hide-title
 ---
 

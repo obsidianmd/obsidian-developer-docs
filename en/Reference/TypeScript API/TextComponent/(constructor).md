@@ -1,5 +1,6 @@
 ---
 aliases: "TextComponent.(constructor)"
+description: "Constructs a new instance of the TextComponent class."
 cssclasses: hide-title
 ---
 

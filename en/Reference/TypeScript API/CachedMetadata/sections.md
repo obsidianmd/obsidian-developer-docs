@@ -1,5 +1,6 @@
 ---
 aliases: "CachedMetadata.sections"
+description: "Sections are root level markdown blocks, which can be used to divide the document up."
 cssclasses: hide-title
 ---
 

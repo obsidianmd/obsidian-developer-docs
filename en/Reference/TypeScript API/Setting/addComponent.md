@@ -1,5 +1,6 @@
 ---
 aliases: "Setting.addComponent"
+description: "The addComponent() method of the Setting class."
 cssclasses: hide-title
 ---
 

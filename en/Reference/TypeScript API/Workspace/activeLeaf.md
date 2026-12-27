@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.activeLeaf"
+description: "Deprecated. Indicates the currently focused leaf, if one exists."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "FileView.allowNoFile"
+description: "The allowNoFile property of the FileView class."
 cssclasses: hide-title
 ---
 

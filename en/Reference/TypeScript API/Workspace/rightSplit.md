@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.rightSplit"
+description: "The rightSplit property of the Workspace class."
 cssclasses: hide-title
 ---
 

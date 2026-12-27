@@ -1,5 +1,6 @@
 ---
 aliases: "MomentFormatComponent.setDefaultFormat"
+description: "Sets the default format when input is cleared."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "Plugin.registerCliHandler"
+description: "Register a CLI handler to handle a command from the CLI."
 cssclasses: hide-title
 ---
 

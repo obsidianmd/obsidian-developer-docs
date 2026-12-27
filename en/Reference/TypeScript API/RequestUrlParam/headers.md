@@ -1,5 +1,6 @@
 ---
 aliases: "RequestUrlParam.headers"
+description: "The headers property of the RequestUrlParam interface."
 cssclasses: hide-title
 ---
 

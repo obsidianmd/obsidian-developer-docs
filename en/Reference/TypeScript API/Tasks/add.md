@@ -1,5 +1,6 @@
 ---
 aliases: "Tasks.add"
+description: "The add() method of the Tasks class."
 cssclasses: hide-title
 ---
 

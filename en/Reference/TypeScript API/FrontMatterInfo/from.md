@@ -1,5 +1,6 @@
 ---
 aliases: "FrontMatterInfo.from"
+description: "Start of the frontmatter contents (excluding the ---)."
 cssclasses: hide-title
 ---
 

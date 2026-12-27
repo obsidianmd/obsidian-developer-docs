@@ -1,5 +1,6 @@
 ---
 aliases: "Plugin.addSettingTab"
+description: "Register a settings tab, which allows users to change settings."
 cssclasses: hide-title
 ---
 

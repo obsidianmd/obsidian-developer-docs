@@ -1,5 +1,6 @@
 ---
 aliases: "ColorComponent.getValue"
+description: "The getValue() method of the ColorComponent class."
 cssclasses: hide-title
 ---
 

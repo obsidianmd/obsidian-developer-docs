@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.on('window-open')"
+description: "Triggered when a new popout window is created."
 cssclasses: hide-title
 ---
 

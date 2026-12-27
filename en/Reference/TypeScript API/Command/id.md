@@ -1,5 +1,6 @@
 ---
 aliases: "Command.id"
+description: "Globally unique ID to identify this command."
 cssclasses: hide-title
 ---
 

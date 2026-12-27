@@ -1,5 +1,6 @@
 ---
 aliases: "parseFrontMatterAliases"
+description: "The parseFrontMatterAliases() function in the Obsidian API."
 cssclasses: hide-title
 ---
 

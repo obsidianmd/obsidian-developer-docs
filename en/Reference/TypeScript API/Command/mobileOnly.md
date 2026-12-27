@@ -1,5 +1,6 @@
 ---
 aliases: "Command.mobileOnly"
+description: "The mobileOnly property of the Command interface."
 cssclasses: hide-title
 ---
 

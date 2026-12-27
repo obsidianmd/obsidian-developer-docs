@@ -1,5 +1,6 @@
 ---
 aliases: "CapacitorAdapter.write"
+description: "The write() method of the CapacitorAdapter class."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.on('quit')"
+description: "Triggered when the app is about to quit."
 cssclasses: hide-title
 ---
 

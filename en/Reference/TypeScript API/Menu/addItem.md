@@ -1,5 +1,6 @@
 ---
 aliases: "Menu.addItem"
+description: "Adds a menu item."
 cssclasses: hide-title
 ---
 

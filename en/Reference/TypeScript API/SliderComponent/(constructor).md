@@ -1,5 +1,6 @@
 ---
 aliases: "SliderComponent.(constructor)"
+description: "Constructs a new instance of the SliderComponent class."
 cssclasses: hide-title
 ---
 

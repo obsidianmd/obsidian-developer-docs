@@ -1,5 +1,6 @@
 ---
 aliases: "App.vault"
+description: "The vault property of the App class."
 cssclasses: hide-title
 ---
 

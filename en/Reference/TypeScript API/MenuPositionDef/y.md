@@ -1,5 +1,6 @@
 ---
 aliases: "MenuPositionDef.y"
+description: "The y property of the MenuPositionDef interface."
 cssclasses: hide-title
 ---
 

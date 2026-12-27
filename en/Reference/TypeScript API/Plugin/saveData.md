@@ -1,5 +1,6 @@
 ---
 aliases: "Plugin.saveData"
+description: "Write settings data to disk."
 cssclasses: hide-title
 ---
 

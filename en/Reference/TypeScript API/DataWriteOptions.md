@@ -1,5 +1,6 @@
 ---
 aliases: "DataWriteOptions"
+description: "The DataWriteOptions interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "loadPrism"
+description: "Load Prism.js and return a promise to the global Prism object."
 cssclasses: hide-title
 ---
 

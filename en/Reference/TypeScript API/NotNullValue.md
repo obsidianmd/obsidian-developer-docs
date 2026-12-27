@@ -1,5 +1,6 @@
 ---
 aliases: "NotNullValue"
+description: "Base type for all non-null ."
 cssclasses: hide-title
 ---
 

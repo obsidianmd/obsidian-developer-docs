@@ -1,5 +1,6 @@
 ---
 aliases: "ColorComponent"
+description: "Color picker component."
 cssclasses: hide-title
 ---
 

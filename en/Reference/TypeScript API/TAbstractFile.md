@@ -1,5 +1,6 @@
 ---
 aliases: "TAbstractFile"
+description: "This can be either a TFile or a TFolder."
 cssclasses: hide-title
 ---
 

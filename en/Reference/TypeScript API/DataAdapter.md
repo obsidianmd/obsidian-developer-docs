@@ -1,5 +1,6 @@
 ---
 aliases: "DataAdapter"
+description: "Work directly with files and folders inside a vault."
 cssclasses: hide-title
 ---
 

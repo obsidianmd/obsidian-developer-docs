@@ -1,5 +1,6 @@
 ---
 aliases: "PaneType"
+description: "The PaneType type in the Obsidian API."
 cssclasses: hide-title
 ---
 

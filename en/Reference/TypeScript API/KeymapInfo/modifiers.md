@@ -1,5 +1,6 @@
 ---
 aliases: "KeymapInfo.modifiers"
+description: "The modifiers property of the KeymapInfo interface."
 cssclasses: hide-title
 ---
 

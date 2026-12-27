@@ -1,5 +1,6 @@
 ---
 aliases: "BasesTextOption.placeholder"
+description: "The placeholder property of the BasesTextOption interface."
 cssclasses: hide-title
 ---
 

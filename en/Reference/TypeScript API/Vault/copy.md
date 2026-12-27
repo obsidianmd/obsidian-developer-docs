@@ -1,5 +1,6 @@
 ---
 aliases: "Vault.copy"
+description: "Create a copy of a file or folder."
 cssclasses: hide-title
 ---
 

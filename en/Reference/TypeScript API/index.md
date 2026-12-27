@@ -1,5 +1,6 @@
 ---
 aliases: ""
+description: "The classes, interfaces, functions, types and variables of the obsidian package."
 cssclasses: hide-title
 ---
 

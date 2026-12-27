@@ -1,5 +1,6 @@
 ---
 aliases: "TFile"
+description: "The TFile class in the Obsidian API."
 cssclasses: hide-title
 ---
 

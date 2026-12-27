@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.getRightLeaf"
+description: "Create a new leaf inside the right sidebar."
 cssclasses: hide-title
 ---
 

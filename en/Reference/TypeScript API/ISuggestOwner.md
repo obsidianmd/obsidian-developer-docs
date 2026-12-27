@@ -1,5 +1,6 @@
 ---
 aliases: "ISuggestOwner"
+description: "The ISuggestOwner interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

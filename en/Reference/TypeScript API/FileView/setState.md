@@ -1,5 +1,6 @@
 ---
 aliases: "FileView.setState"
+description: "The setState() method of the FileView class."
 cssclasses: hide-title
 ---
 

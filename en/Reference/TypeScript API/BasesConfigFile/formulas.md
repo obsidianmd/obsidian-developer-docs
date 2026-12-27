@@ -1,5 +1,6 @@
 ---
 aliases: "BasesConfigFile.formulas"
+description: "Configuration for formulas used in this Base."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "CapacitorAdapter.remove"
+description: "The remove() method of the CapacitorAdapter class."
 cssclasses: hide-title
 ---
 

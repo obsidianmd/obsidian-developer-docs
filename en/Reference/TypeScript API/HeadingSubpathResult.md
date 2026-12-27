@@ -1,5 +1,6 @@
 ---
 aliases: "HeadingSubpathResult"
+description: "The HeadingSubpathResult interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

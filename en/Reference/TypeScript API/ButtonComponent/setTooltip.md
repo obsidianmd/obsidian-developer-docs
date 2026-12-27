@@ -1,5 +1,6 @@
 ---
 aliases: "ButtonComponent.setTooltip"
+description: "The setTooltip() method of the ButtonComponent class."
 cssclasses: hide-title
 ---
 

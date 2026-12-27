@@ -1,5 +1,6 @@
 ---
 aliases: "DropdownComponent.selectEl"
+description: "The selectEl property of the DropdownComponent class."
 cssclasses: hide-title
 ---
 

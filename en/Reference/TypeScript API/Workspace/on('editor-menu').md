@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.on('editor-menu')"
+description: "Triggered when the user opens the context menu on an editor."
 cssclasses: hide-title
 ---
 

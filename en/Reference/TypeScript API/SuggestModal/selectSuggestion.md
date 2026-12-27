@@ -1,5 +1,6 @@
 ---
 aliases: "SuggestModal.selectSuggestion"
+description: "The selectSuggestion() method of the SuggestModal class."
 cssclasses: hide-title
 ---
 

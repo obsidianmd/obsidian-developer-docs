@@ -1,5 +1,6 @@
 ---
 aliases: "HSL.l"
+description: "Lightness integer value between 0 and 100."
 cssclasses: hide-title
 ---
 

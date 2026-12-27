@@ -1,5 +1,6 @@
 ---
 aliases: "BasesFolderOption.type"
+description: "The type property of the BasesFolderOption interface."
 cssclasses: hide-title
 ---
 

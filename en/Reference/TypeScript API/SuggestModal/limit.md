@@ -1,5 +1,6 @@
 ---
 aliases: "SuggestModal.limit"
+description: "The limit property of the SuggestModal class."
 cssclasses: hide-title
 ---
 

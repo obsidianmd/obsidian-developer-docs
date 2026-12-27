@@ -1,5 +1,6 @@
 ---
 aliases: "FileManager"
+description: "Manage the creation, deletion and renaming of files from the UI."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "RequestUrlParam.contentType"
+description: "The contentType property of the RequestUrlParam interface."
 cssclasses: hide-title
 ---
 

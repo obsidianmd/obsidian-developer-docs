@@ -1,5 +1,6 @@
 ---
 aliases: "stringifyYaml"
+description: "The stringifyYaml() function in the Obsidian API."
 cssclasses: hide-title
 ---
 

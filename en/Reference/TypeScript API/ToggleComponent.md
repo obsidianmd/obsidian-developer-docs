@@ -1,5 +1,6 @@
 ---
 aliases: "ToggleComponent"
+description: "The ToggleComponent class in the Obsidian API."
 cssclasses: hide-title
 ---
 

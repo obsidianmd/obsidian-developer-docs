@@ -1,5 +1,6 @@
 ---
 aliases: "CloseableComponent"
+description: "A closeable component that can get dismissed via the Android 'back' button."
 cssclasses: hide-title
 ---
 

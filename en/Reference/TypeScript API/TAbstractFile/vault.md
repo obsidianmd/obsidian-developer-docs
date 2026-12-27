@@ -1,5 +1,6 @@
 ---
 aliases: "TAbstractFile.vault"
+description: "The vault property of the TAbstractFile class."
 cssclasses: hide-title
 ---
 

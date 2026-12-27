@@ -1,5 +1,6 @@
 ---
 aliases: "Workspace.duplicateLeaf_1"
+description: "The duplicateLeaf() method of the Workspace class."
 cssclasses: hide-title
 ---
 

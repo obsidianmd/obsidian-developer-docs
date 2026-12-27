@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownPreviewRenderer.registerPostProcessor"
+description: "The registerPostProcessor() method of the MarkdownPreviewRenderer class."
 cssclasses: hide-title
 ---
 

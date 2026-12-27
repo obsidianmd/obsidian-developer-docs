@@ -1,5 +1,6 @@
 ---
 aliases: "UrlValue"
+description: "Value wrapping an external link."
 cssclasses: hide-title
 ---
 

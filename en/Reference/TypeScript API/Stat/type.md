@@ -1,5 +1,6 @@
 ---
 aliases: "Stat.type"
+description: "The type property of the Stat interface."
 cssclasses: hide-title
 ---
 

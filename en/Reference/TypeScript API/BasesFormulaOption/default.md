@@ -1,5 +1,6 @@
 ---
 aliases: "BasesFormulaOption.default"
+description: "The default property of the BasesFormulaOption interface."
 cssclasses: hide-title
 ---
 

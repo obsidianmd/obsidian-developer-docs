@@ -1,5 +1,6 @@
 ---
 aliases: "BasesQueryResult.data"
+description: "An ungrouped version of the data, with user-configured sort and limit applied."
 cssclasses: hide-title
 ---
 

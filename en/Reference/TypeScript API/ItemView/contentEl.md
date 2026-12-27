@@ -1,5 +1,6 @@
 ---
 aliases: "ItemView.contentEl"
+description: "The contentEl property of the ItemView class."
 cssclasses: hide-title
 ---
 

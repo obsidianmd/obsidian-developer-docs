@@ -1,5 +1,6 @@
 ---
 aliases: "FileManager.getAvailablePathForAttachment"
+description: "Resolves a unique path for the attachment file being saved."
 cssclasses: hide-title
 ---
 

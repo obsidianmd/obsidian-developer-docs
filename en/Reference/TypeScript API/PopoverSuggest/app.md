@@ -1,5 +1,6 @@
 ---
 aliases: "PopoverSuggest.app"
+description: "The app property of the PopoverSuggest class."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "View.setState"
+description: "The setState() method of the View class."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "MarkdownView.showSearch"
+description: "The showSearch() method of the MarkdownView class."
 cssclasses: hide-title
 ---
 

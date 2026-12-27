@@ -1,5 +1,6 @@
 ---
 aliases: "Hotkey"
+description: "The Hotkey interface in the Obsidian API."
 cssclasses: hide-title
 ---
 

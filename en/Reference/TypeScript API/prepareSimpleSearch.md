@@ -1,5 +1,6 @@
 ---
 aliases: "prepareSimpleSearch"
+description: "Construct a simple search callback that runs on a target string."
 cssclasses: hide-title
 ---
 

@@ -1,5 +1,6 @@
 ---
 aliases: "Setting.descEl"
+description: "The descEl property of the Setting class."
 cssclasses: hide-title
 ---
 

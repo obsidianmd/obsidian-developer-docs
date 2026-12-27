@@ -1,5 +1,6 @@
 ---
 aliases: "BaseComponent.setDisabled"
+description: "The setDisabled() method of the BaseComponent class."
 cssclasses: hide-title
 ---
 

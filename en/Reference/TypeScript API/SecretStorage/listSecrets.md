@@ -1,5 +1,6 @@
 ---
 aliases: "SecretStorage.listSecrets"
+description: "Lists all secrets in storage."
 cssclasses: hide-title
 ---
 

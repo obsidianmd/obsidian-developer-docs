@@ -1,5 +1,6 @@
 ---
 aliases: "Plugin.registerBasesView"
+description: "Register a Base view handler that can be used to render data from property queries."
 cssclasses: hide-title
 ---
 

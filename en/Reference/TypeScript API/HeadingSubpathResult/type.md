@@ -1,5 +1,6 @@
 ---
 aliases: "HeadingSubpathResult.type"
+description: "The type property of the HeadingSubpathResult interface."
 cssclasses: hide-title
 ---
 

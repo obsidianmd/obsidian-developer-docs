@@ -1,5 +1,6 @@
 ---
 aliases: "SearchMatchPart"
+description: "Text position offsets within text file."
 cssclasses: hide-title
 ---
 

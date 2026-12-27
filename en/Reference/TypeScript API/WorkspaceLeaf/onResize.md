@@ -1,5 +1,6 @@
 ---
 aliases: "WorkspaceLeaf.onResize"
+description: "The onResize() method of the WorkspaceLeaf class."
 cssclasses: hide-title
 ---
 

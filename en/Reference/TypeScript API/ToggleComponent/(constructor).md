@@ -1,5 +1,6 @@
 ---
 aliases: "ToggleComponent.(constructor)"
+description: "The constructor of the ToggleComponent class."
 cssclasses: hide-title
 ---
 

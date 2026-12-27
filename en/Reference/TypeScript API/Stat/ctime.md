@@ -1,5 +1,6 @@
 ---
 aliases: "Stat.ctime"
+description: "Time of creation, represented as a unix timestamp."
 cssclasses: hide-title
 ---
 
