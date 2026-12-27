@@ -41,9 +41,33 @@ Your description should:
 
 ## Node.js and Electron APIs are only allowed on desktop
 
-The Node.js and Electron APIs are only available in the desktop version of Obsidian. For example, Node.js packages like `fs`, `crypto`, and `os`, are only available on desktop.
+The Node.js and Electron APIs are only available in the desktop version of Obsidian. For example, Node.js modules like `node:fs`, `node:crypto`, and `node:os`, are only available on desktop.
 
-If your plugin uses any of these APIs, you **must** set `isDesktopOnly` to `true` in the `manifest.json`.
+If your plugin uses any of these APIs, you **must** do one of the following:
+
+- If your plugin can't work without them, set `isDesktopOnly` to `true` in the `manifest.json`.
+- If only some features need them and the rest of your plugin works on mobile, keep `isDesktopOnly` set to `false`, and load the module only after checking `Platform.isDesktop`.
+
+For example, this function loads `node:os` on desktop, and returns `null` on mobile:
+
+```ts
+import { Platform } from 'obsidian';
+
+function getTempFolder(): string | null {
+	if (!Platform.isDesktop) {
+		return null;
+	}
+
+	const os = require('node:os') as typeof import('node:os');
+	return os.tmpdir();
+}
+```
+
+Don't import these modules at the top of a file, such as `import * as os from 'node:os'`. A top-level import runs as soon as your plugin loads, so you can't put a platform check around it. Type-only imports, such as `import type { Stats } from 'node:fs'`, are fine, because they're removed when your plugin is built.
+
+If esbuild reports that it can't resolve `node:os`, add `'node:*'` to the `external` option in your `esbuild.config.mjs`.
+
+`Platform.isDesktop` is also `false` when you [[Mobile development#Emulate mobile device on desktop|emulate a mobile device on desktop]], so you can test how your plugin behaves without these APIs.
 
 > [!tip]
 > Many Node.js features have Web API alternatives:

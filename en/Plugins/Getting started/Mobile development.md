@@ -70,6 +70,8 @@ This section lists common issues when developing for mobile devices.
 
 The Node.js API, and the Electron API aren't available on mobile devices. Any calls to these libraries made by your plugin or it's dependencies can cause your plugin to crash.
 
+To use these APIs for desktop-only features in a plugin that also supports mobile, refer to [[Submission requirements for plugins#Node.js and Electron APIs are only allowed on desktop]].
+
 ### Lookbehind in regular expressions
 
 Lookbehind in regular expressions is only supported on iOS 16.4 and above, and some iPhone and iPad users may still use earlier versions. To implement a fallback for iOS users, either refer to [[#Platform-specific features]], or use a JavaScript library to detect specific browser versions.
