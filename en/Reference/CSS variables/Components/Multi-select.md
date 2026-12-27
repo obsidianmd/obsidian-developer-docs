@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style multi-select inputs and their pills, such as the ones in list properties.
 permalink: css/multi-select
 ---
 

@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style color inputs, such as the accent color picker, including the swatch size, radius, and shadow.
 permalink: css/color-input
 ---
 

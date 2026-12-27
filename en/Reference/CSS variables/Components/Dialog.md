@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style dialogs, the smaller modals Obsidian mostly uses for confirmation, such as their width and maximum height.
 permalink: css/dialog
 ---
 

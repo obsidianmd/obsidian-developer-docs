@@ -1,4 +1,5 @@
 ---
+description: How Obsidian uses CSS to style its interface, and how plugins, themes, and CSS snippets should change the look of the app.
 permalink: css/about
 ---
 The Obsidian app uses [Cascading Style Sheets](https://en.wikipedia.org/wiki/CSS) (CSS) to control the design of the user interface. CSS is the same markup language used for websites and web-based apps, which means you can find many resources online to help you learn how to use and edit CSS.

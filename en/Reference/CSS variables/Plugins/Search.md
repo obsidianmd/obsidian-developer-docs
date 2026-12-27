@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style the Search core plugin, such as its search icon and clear button.
 permalink: css/search
 ---
 

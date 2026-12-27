@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style the Sync core plugin, namely the colors of the user avatars.
 permalink: css/sync
 ---
 

@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style the File explorer core plugin, which shares its variables with the vault profile.
 permalink: css/file-explorer
 ---
 

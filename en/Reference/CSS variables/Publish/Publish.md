@@ -1,4 +1,5 @@
 ---
+description: CSS variables specific to Obsidian Publish sites, for the pages, header, footer, navigation, sidebars, fonts, and components.
 permalink: css/publish
 ---
 ### Introduction

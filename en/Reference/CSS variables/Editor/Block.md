@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style rendered blocks in Live Preview, such as the shadow of an embedded block on hover.
 permalink: css/block
 ---
 

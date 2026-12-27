@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: How minAppVersion and versions.json keep users on older Obsidian versions on a release of your plugin that their version supports.
 permalink: versions
 ---
 

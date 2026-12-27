@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables for the cursor Obsidian shows on interactive elements and links, which follows operating system conventions.
 permalink: css/cursor
 ---
 

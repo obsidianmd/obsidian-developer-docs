@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style footnotes, such as their font size.
 permalink: css/footnote
 ---
 

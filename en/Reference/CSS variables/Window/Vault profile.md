@@ -1,5 +1,6 @@
 ---
 cssclasses: reference
+description: CSS variables that style the vault profile at the bottom of the primary sidebar, such as its display and font.
 permalink: css/vault-profile
 ---
 
