@@ -51,8 +51,10 @@ Imagine that you want to build an editor extension that replaces the bullet list
 
 Both implementations share the same core logic:
 
-1. Use [syntaxTree](https://codemirror.net/docs/ref/#language.syntaxTree) to find list items.
-2. For every list item, replace leading hyphens, `-`, with a _widget_.
+1. Use [syntaxTree](https://codemirror.net/docs/ref/#language.syntaxTree) to find the bullets in lists.
+2. Replace each bullet, `-`, `*`, or `+`, with a _widget_.
+
+A single list item produces several nodes in the syntax tree. For example, `- See [Obsidian](https://obsidian.md)` has separate nodes for the bullet, the text, and each part of the link, and most of their names contain `list-1`. To replace only the bullet, the examples look for the node whose name contains `formatting-list-ul`. The marker of a numbered list item has `formatting-list-ol` in its name instead.
 
 ### Widgets
 
@@ -120,13 +122,11 @@ export const emojiListField = StateField.define<DecorationSet>({
 
     syntaxTree(transaction.state).iterate({
       enter(node) {
-        if (node.type.name.startsWith('list')) {
-          // Position of the '-' or the '*'.
-          const listCharFrom = node.from - 2;
-
+        if (node.type.name.includes('formatting-list-ul')) {
+          // The node starts at the '-', '*', or '+'.
           builder.add(
-            listCharFrom,
-            listCharFrom + 1,
+            node.from,
+            node.from + 1,
             Decoration.replace({
               widget: new EmojiWidget(),
             })
@@ -192,13 +192,11 @@ class EmojiListPlugin implements PluginValue {
         from,
         to,
         enter(node) {
-          if (node.type.name.startsWith('list')) {
-            // Position of the '-' or the '*'.
-            const listCharFrom = node.from - 2;
-
+          if (node.type.name.includes('formatting-list-ul')) {
+            // The node starts at the '-', '*', or '+'.
             builder.add(
-              listCharFrom,
-              listCharFrom + 1,
+              node.from,
+              node.from + 1,
               Decoration.replace({
                 widget: new EmojiWidget(),
               })
