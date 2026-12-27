@@ -61,11 +61,11 @@ In this step, you'll rename the theme by updating the manifest, `manifest.json`.
    mv "Sample Theme" "Disco Lights"
    ```
 
-4. Restart Obsidian to load the new changes to the manifest.
+4. In the **Command palette**, select **Reload app without saving** to load the new changes to the manifest.
+5. Go back to **Settings → Appearance → Themes** and notice that the name of the theme has been changed.
+6. Select the renamed theme from the dropdown list to enable it again.
 
-Go back to **Settings → Appearance → Themes** and notice that the name of the theme has been changed.
-
-Remember to restart Obsidian whenever you make changes to `manifest.json`.
+Remember to reload the app whenever you make changes to `manifest.json`.
 
 ## Step 4: Change the font
 

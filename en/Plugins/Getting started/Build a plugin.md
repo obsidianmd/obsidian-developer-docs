@@ -95,11 +95,11 @@ In this step, you'll rename the plugin by updating the plugin manifest, `manifes
 2. Change `id` to a unique identifier, such as `"hello-world"`.
 3. Change `name` to a human-friendly name, such as `"Hello world"`.
 4. Rename the plugin folder to match the plugin's `id`.
-5. Restart Obsidian to load the new changes to the plugin manifest.
+5. In the **Command palette**, select **Reload app without saving** to load the new changes to the plugin manifest.
+6. Go back to **Installed plugins** and notice that the name of the plugin has been updated to reflect the changes you made.
+7. Enable the plugin again. Obsidian treats it as a new plugin because its `id` changed.
 
-Go back to **Installed plugins** and notice that the name of the plugin has been updated to reflect the changes you made.
-
-Remember to restart Obsidian whenever you make changes to `manifest.json`.
+Remember to reload the app whenever you make changes to `manifest.json`. Disabling and enabling the plugin doesn't reload the manifest.
 
 ## Step 5: Update the source code
 
