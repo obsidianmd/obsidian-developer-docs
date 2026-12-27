@@ -29,11 +29,13 @@ If the user runs version 1.1.0 of the Obsidian app, Obsidian then consults the `
 ```json
 {
   "0.1.0": "1.0.0",
-  "0.12.0": "1.1.0",
+  "0.12.0": "1.1.0"
 }
 ```
 
 In this case, the most recent plugin version for 1.1.0 is 0.12.0.
+
+The same applies to themes. For the full process, including what happens when no version matches, refer to [[Release selection]].
 
 > [!important]
 > You don't need to list every plugin release in the `versions.json`. You only need to update `versions.json` if you change the `minAppVersion` for your plugin.
