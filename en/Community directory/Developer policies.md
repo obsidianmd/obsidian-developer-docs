@@ -79,3 +79,40 @@ We may immediately remove a plugin or theme if:
 - This is a repeated violation.
 
 In addition, we may also remove plugins or themes that have become unmaintained or severely broken.
+
+### What gets a plugin delisted
+
+The directory regularly checks the repository of every listed plugin, and reviews each new release. If a check finds one of the problems below, the plugin is removed from the directory until you resolve it. In a review, only results rated as an error remove a plugin. Warnings and recommendations don't.
+
+To see the results for your plugin and request a new review, refer to [[Manage your plugin or theme#Fix a failed review|Fix a failed review]].
+
+#### Problems you can detect before a release
+
+The [Obsidian Workflows](https://github.com/obsidianmd/obsidian-workflows) GitHub Action can detect the following problems in your own repository:
+
+- `manifest.json` is missing from the root of the repository, or isn't valid JSON.
+- `manifest.json` is missing a required property, or a property has an invalid value. For the requirements, refer to [[Reference/Manifest|Manifest]].
+- The `version` in `manifest.json` doesn't match the tag of any release.
+- `main.js` or `manifest.json` is missing from the release.
+- The repository has no README, or the README is still the one from the sample plugin.
+- The source code has a problem that the [ESLint plugin](https://github.com/obsidianmd/eslint-plugin) rules used in the review rate as an error.
+- A CSS file has a problem that the Stylelint rules used in the review rate as an error.
+- The lockfile is out of sync with `package.json`.
+
+The action checks the release tag, the release files, and the review's lint rules when you run it with `mode: release`. To check the lint rules on pull requests too, set `scanner-lint: true`.
+
+> [!warning]
+> By default, the action reports most of these problems as warnings and still succeeds. Set `strict: true` to make it fail on errors, and read the warnings as well. For example, a version that doesn't match the release tag is always reported as a warning.
+
+#### Problems only the directory detects
+
+The action doesn't detect the following problems:
+
+- The repository is archived, deleted, or private.
+- The release for the `version` in `manifest.json` is a draft or a pre-release. The action creates a draft release, which you need to publish yourself.
+- The release tag was deleted or moved to another commit after the release was published. Publish a new version instead.
+- A release file has an [artifact attestation](https://docs.github.com/en/actions/concepts/security/artifact-attestations) that has an invalid signature or doesn't match the repository. A missing attestation doesn't remove a plugin.
+- The `id` in `manifest.json` is different from the ID the plugin was published with.
+- The repository contains no source files. If your source code is in a private repository, refer to [[Manage your plugin or theme#Add a private source repository|Add a private source repository]].
+- The plugin disables and re-enables itself.
+- The review reports any other error, such as code that these policies don't allow.
