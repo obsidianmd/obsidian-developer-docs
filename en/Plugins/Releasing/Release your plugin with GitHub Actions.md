@@ -1,4 +1,5 @@
 ---
+description: Set up a GitHub Actions workflow that creates a draft release with your plugin's files whenever you push a new tag.
 permalink: plugins/releasing/github-actions
 ---
 Manually releasing your plugin can be time-consuming and error-prone. In this guide, you'll configure your plugin to use [GitHub Actions](https://github.com/features/actions) to automatically create a release when you create a new tag.

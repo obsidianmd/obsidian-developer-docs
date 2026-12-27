@@ -1,4 +1,5 @@
 ---
+description: Add an action to the ribbon, the sidebar on the left of the Obsidian window, with addRibbonIcon().
 permalink: plugins/ui/ribbon
 ---
 The sidebar on the left side of the Obsidian interface is mainly known as the _ribbon_. The purpose of the ribbon is to host actions defined by plugins.

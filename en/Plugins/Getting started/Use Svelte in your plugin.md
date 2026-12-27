@@ -1,4 +1,5 @@
 ---
+description: Configure your plugin to use Svelte, a compiler-based alternative to React and Vue, then create a Svelte component and mount it in a view.
 permalink: plugins/svelte
 ---
 This guide explains how to configure your plugin to use [Svelte](https://svelte.dev/), a light-weight alternative to traditional frameworks like React and Vue.

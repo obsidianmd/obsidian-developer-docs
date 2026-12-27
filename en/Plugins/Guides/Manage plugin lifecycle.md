@@ -1,4 +1,5 @@
 ---
+description: Clean up event listeners, DOM elements, intervals, and other resources when your plugin unloads, and use Component and its hierarchy to avoid leaks.
 permalink: plugins/guides/lifecycle-management
 ---
 

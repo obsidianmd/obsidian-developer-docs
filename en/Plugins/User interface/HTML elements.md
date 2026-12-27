@@ -1,4 +1,5 @@
 ---
+description: Build custom interfaces inside container elements with createEl() and related methods, and style the elements you create with CSS.
 permalink: plugins/ui/html-elements
 ---
 Several components in the Obsidian API, such as the [[Settings]], expose _container elements_:

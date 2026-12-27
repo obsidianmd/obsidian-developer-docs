@@ -1,4 +1,5 @@
 ---
+description: Reach a CodeMirror 6 editor extension from outside the editor, such as from a command or a ribbon action, through its view plugin or state field.
 permalink: plugins/editor/communicating
 ---
 Once you've built your editor extension, you might want to communicate with it from outside the editor. For example, through a [[Commands|command]], or a [[Ribbon actions|ribbon action]].

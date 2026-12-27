@@ -1,4 +1,5 @@
 ---
+description: An overview of the parts of the Obsidian interface your plugin can add to or change, such as ribbon actions, views, and the status bar.
 permalink: plugins/ui
 ---
 This page gives you an overview of how to add or change the Obsidian user interface.

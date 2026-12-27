@@ -1,4 +1,5 @@
 ---
+description: Develop your plugin for mobile by emulating a mobile device on desktop, inspecting the webview on a real device, and handling platform differences.
 permalink: plugins/mobile
 ---
 Learn how you can develop your plugin for mobile devices.

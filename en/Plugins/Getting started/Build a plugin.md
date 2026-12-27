@@ -1,4 +1,5 @@
 ---
+description: Set up a development environment, compile the sample plugin from source, load it into Obsidian, and update its manifest in this tutorial.
 permalink: plugins/build
 ---
 Plugins let you extend Obsidian with your own features to create a custom note-taking experience.

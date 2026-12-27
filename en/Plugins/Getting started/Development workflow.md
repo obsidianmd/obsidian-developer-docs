@@ -1,4 +1,5 @@
 ---
+description: Reload your plugin after each change to its source code, by turning it off and on again in Obsidian or automatically when its files change.
 permalink: plugins/workflow
 ---
 Whenever you make a change to the plugin source code, the plugin needs to be reloaded. You can reload the plugin by quitting Obsidian and starting it again, but that gets tiring quickly.

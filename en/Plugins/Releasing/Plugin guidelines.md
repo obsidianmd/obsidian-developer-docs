@@ -1,4 +1,5 @@
 ---
+description: Common review comments on submitted plugins, covering mobile, UI text, security, resource management, commands, the workspace, the vault, and styling.
 permalink: plugins/releasing/guidelines
 ---
 This page lists common review comments plugin authors get when submitting their plugin.
