@@ -1,4 +1,5 @@
 ---
+description: Build a theme for your Obsidian Publish site with the same CSS variables as the app plus the Publish-specific ones, by publishing a publish.css file.
 permalink: themes/publish/build
 ---
 You can build themes for your [Obsidian Publish](https://help.obsidian.md/Obsidian+Publish/Introduction+to+Obsidian+Publish) site. Themes for Obsidian Publish use the same [[CSS variables]] as the Obsidian app along with [[CSS variables#Obsidian Publish|Publish-specific CSS variables]].
