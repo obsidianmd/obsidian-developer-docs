@@ -125,6 +125,9 @@ To let the user interact with your plugin, add a _ribbon icon_ that greets the u
 
 You can now see a dice icon in the ribbon on the left side of the Obsidian window. Select it to display a message in the upper-right corner.
 
+> [!note]
+> New vaults hide the ribbon. If you don't see the dice icon, open **Settings** → **Interface**, and turn on **Show ribbon**.
+
 Remember, you need to **reload your plugin after changing the source code**, either by disabling it then enabling it again in the community plugins panel, or using the command palette as detailed in part 5 of this step.  
 
 > [!tip] Hot reloading
