@@ -27,6 +27,7 @@ The following properties are only available to plugins.
 | `description`   | `string`  | **Yes**  | A description of your plugin.                                                                                                          |
 | `id`            | `string`  | **Yes**  | The ID of your plugin. The ID must contain only lowercase letters and hyphens, can't end with `plugin`, and can't contain `obsidian`.  |
 | `isDesktopOnly` | `boolean` | **Yes**  | Whether the plugin can only be used on the desktop app, for example because it uses NodeJS or Electron APIs.                          |
+| `helpUrl`       | `string`  | No       | A URL to your plugin's documentation. Obsidian doesn't currently show this link to users.                                              |
 
 > [!note]
 > For local development, the `id` should match the plugin's folder name; otherwise some methods, such as `onExternalSettingsChange`, won't be called.
