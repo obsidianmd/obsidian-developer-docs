@@ -119,7 +119,7 @@ export default class ExamplePlugin extends Plugin {
 
 Plugins can add leaves of any type to the workspace, as well as define new leaf types through [[Views|custom views]]. Here are a few ways to add a leaf to the workspace. For more information, refer to [[Reference/TypeScript API/Workspace|Workspace]].
 
-- If you want to add a new leaf in the root split, use [[getLeaf|getLeaf(true)]].
+- If you want to add a new leaf in the root split, use [[Reference/TypeScript API/Workspace/getLeaf_1|getLeaf(true)]].
 - If you want to add a new leaf in any of the side bars, use [[getLeftLeaf|getLeftLeaf()]] and [[getRightLeaf|getRightLeaf()]]. Both let you decide whether to add the leaf to a new split.
 
 You can also explicitly add the leaf in the split of your choice, using [[createLeafInParent|createLeafInParent()]].
